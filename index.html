@@ -229,6 +229,70 @@
   </button>
 
   <!-- ========================================================================= -->
+  <!-- 5. HERO LANDING SPACE: #FA9500 POSTER WITH LEFT-SHIFTED "ALTHAF AMEER."   -->
+  <!-- ========================================================================= -->
+  <div class="w-full p-3 sm:p-5 md:p-6 lg:p-8">
+    <div id="hero-card" class="relative w-full min-h-[720px] sm:min-h-[760px] lg:min-h-[800px] xl:min-h-[860px] h-[92vh] max-h-[980px] rounded-[24px] sm:rounded-[36px] lg:rounded-[44px] bg-[#FA9500] text-white overflow-hidden shadow-2xl shadow-orange-500/10 flex flex-col justify-between">
+
+      <!-- ========================================================= -->
+      <!-- TOP NAVIGATION BAR                                        -->
+      <!-- ========================================================= -->
+      <nav class="relative z-30 w-full px-6 sm:px-10 lg:px-14 pt-5 sm:pt-6 pb-2 sm:pb-3 flex items-center justify-between">
+        
+        <!-- Left: Handwritten Signature Brand Name -->
+        <a href="#hero-card" class="group flex items-center gap-1 select-none py-1">
+          <span class="signature-font text-3xl sm:text-4xl text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.18)] -rotate-3 group-hover:rotate-0 group-hover:scale-105 transition-all duration-300 tracking-wide font-normal">
+            Althaf Ameer
+          </span>
+        </a>
+
+        <!-- Center: Floating Pill Navigation with Dynamic Spotlight Glow & Selection Box -->
+        <div id="nav-pill-wrapper" class="relative hidden md:flex items-center p-1 rounded-full bg-white/20 backdrop-blur-xl border border-white/30 shadow-sm font-sans text-xs font-semibold text-white overflow-hidden">
+          
+          <!-- Circular Shaped Glow that follows cursor -->
+          <div id="nav-circular-glow" class="pointer-events-none absolute w-28 h-28 rounded-full bg-white/40 blur-md -translate-x-1/2 -translate-y-1/2 opacity-0 transition-opacity duration-200"></div>
+
+          <!-- Sliding Selection Box / Pill Highlight -->
+          <div id="nav-selection-box" class="pointer-events-none absolute rounded-full bg-white shadow-[0_2px_15px_rgba(0,0,0,0.15)] transition-all duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] opacity-0"></div>
+
+          <!-- Navigation Links -->
+          <a href="#hero-card" class="nav-link-item relative z-10 px-4 py-1.5 rounded-full transition-colors duration-200 text-white">Home</a>
+          <a href="#about" class="nav-link-item relative z-10 px-4 py-1.5 rounded-full transition-colors duration-200 text-white">About Me</a>
+          <a href="#projects" class="nav-link-item relative z-10 px-4 py-1.5 rounded-full transition-colors duration-200 text-white">Projects</a>
+          <a href="#skills" class="nav-link-item relative z-10 px-4 py-1.5 rounded-full transition-colors duration-200 text-white">Skills</a>
+          <a href="#recognition" class="nav-link-item relative z-10 px-4 py-1.5 rounded-full transition-colors duration-200 text-white">Honors</a>
+        </div>
+
+        <!-- Right: Crisp White Pill Contact Button -->
+        <div class="flex items-center gap-3">
+          <a href="#contact" class="px-6 py-2 rounded-full bg-white text-[#0A0A0C] font-sans font-extrabold text-xs uppercase tracking-wider hover:bg-neutral-100 transition-colors shadow-lg">
+            CONTACT
+          </a>
+
+          <!-- Mobile Menu Hamburger -->
+          <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-white hover:bg-white/10 transition-colors" aria-label="Toggle Navigation">
+            <i data-lucide="menu" id="menu-icon-open" class="w-6 h-6"></i>
+            <i data-lucide="x" id="menu-icon-close" class="w-6 h-6 hidden"></i>
+          </button>
+        </div>
+
+      </nav>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobile-menu" class="hidden md:hidden relative z-40 bg-white/95 backdrop-blur-xl border-b border-black/10 px-6 py-4 space-y-3 font-sans text-sm font-bold text-[#0A0A0C]">
+        <a href="#hero-card" onclick="toggleMobileMenu()" class="block py-1 border-b border-black/5">Home</a>
+        <a href="#about" onclick="toggleMobileMenu()" class="block py-1 border-b border-black/5">About Me</a>
+        <a href="#projects" onclick="toggleMobileMenu()" class="block py-1 border-b border-black/5">Projects</a>
+        <a href="#skills" onclick="toggleMobileMenu()" class="block py-1 border-b border-black/5">Skills</a>
+        <a href="#recognition" onclick="toggleMobileMenu()" class="block py-1 border-b border-black/5">Honors & Certs</a>
+        <a href="#contact" onclick="toggleMobileMenu()" class="block py-1 text-[#FA9500]">Contact Me</a>
+      </div>
+
+
+    </div>
+  </div>
+
+  <!-- ========================================================================= -->
   <!-- JAVASCRIPT: PRELOADER, 3D TILT, BLACK DOT CURSOR, REVEAL & AVATAR         -->
   <!-- ========================================================================= -->
   <script>
@@ -307,6 +371,68 @@
         el.addEventListener('mouseleave', () => cursorDot.classList.remove('cursor-hover'));
       });
     }
+
+    // -------------------------------------------------------------
+    // 9. INTERACTIVE HEADER NAVIGATION: CIRCULAR GLOW & SELECTION BOX
+    // -------------------------------------------------------------
+    const navWrapper = document.getElementById('nav-pill-wrapper');
+    const circularGlow = document.getElementById('nav-circular-glow');
+    const selectionBox = document.getElementById('nav-selection-box');
+    const navItems = document.querySelectorAll('.nav-link-item');
+
+    if (navWrapper && circularGlow && selectionBox) {
+      navWrapper.addEventListener('mousemove', (e) => {
+        const rect = navWrapper.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+
+        circularGlow.style.left = `${x}px`;
+        circularGlow.style.top = `${y}px`;
+        circularGlow.style.opacity = '1';
+      });
+
+      navWrapper.addEventListener('mouseleave', () => {
+        circularGlow.style.opacity = '0';
+        selectionBox.style.opacity = '0';
+        navItems.forEach(item => {
+          item.style.color = '';
+        });
+      });
+
+      navItems.forEach(item => {
+        item.addEventListener('mouseenter', () => {
+          selectionBox.style.width = `${item.offsetWidth}px`;
+          selectionBox.style.height = `${item.offsetHeight}px`;
+          selectionBox.style.left = `${item.offsetLeft}px`;
+          selectionBox.style.top = `${item.offsetTop}px`;
+          selectionBox.style.opacity = '1';
+
+          navItems.forEach(i => i.style.color = 'rgba(255, 255, 255, 0.7)');
+          item.style.color = '#0A0A0C';
+        });
+      });
+    }
+
+    // -------------------------------------------------------------
+    // 10. MOBILE NAVIGATION MENU TOGGLE
+    // -------------------------------------------------------------
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const openIcon = document.getElementById('menu-icon-open');
+      const closeIcon = document.getElementById('menu-icon-close');
+      const isHidden = menu.classList.contains('hidden');
+
+      if (isHidden) {
+        menu.classList.remove('hidden');
+        openIcon.classList.add('hidden');
+        closeIcon.classList.remove('hidden');
+      } else {
+        menu.classList.add('hidden');
+        openIcon.classList.remove('hidden');
+        closeIcon.classList.add('hidden');
+      }
+    }
+    document.getElementById('mobile-menu-btn')?.addEventListener('click', toggleMobileMenu);
 
   </script>
 </body>
