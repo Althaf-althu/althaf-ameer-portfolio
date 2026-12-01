@@ -1842,6 +1842,76 @@ insights = groq_client.chat.completions.create(
       e.target.reset();
     }
 
+    // -------------------------------------------------------------
+    // 12. DOWNLOAD RESUME FUNCTION
+    // -------------------------------------------------------------
+    function downloadResume() {
+      const resumeContent = `ALTHAF AMEER
+AI & Data Science Engineer
+Thiruvananthapuram, Kerala | althaf.ameer786@gmail.com
+LinkedIn: https://in.linkedin.com/in/althaf-007-althu
+GitHub: https://github.com/Althaf-althu
+
+PROFESSIONAL SUMMARY
+Data Science and Artificial Intelligence Engineering student passionate about developing practical AI solutions, intelligent applications, and data-driven systems. Interests span Machine Learning, Generative AI, Agentic AI, Natural Language Processing, Computer Vision, and full-stack AI development. Taking ideas beyond experimentation — designing architectures, developing models, integrating APIs, and building usable applications that solve real-world problems.
+
+EDUCATION
+- B.Tech in Artificial Intelligence & Data Science | KTU, CE Karunagapally (2023 - 2027)
+- DHSE Biological Sciences (92.9% Distinction) | Kulathoor Govt. HSS (2021 - 2022)
+- Secondary School Diploma (87.2%) | Indian School Sohar, Oman (2009 - 2020)
+
+TECHNICAL SKILLS & ENGINEERING ARSENAL
+- 01. Programming Languages: Python, JavaScript, TypeScript, HTML5, CSS3, R, Jupyter Notebook
+- 02. Frontend Development: React.js, Next.js, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Vite, React Flow
+- 03. Backend Development & APIs: FastAPI, Node.js, Express.js, Uvicorn, REST APIs, Python
+- 04. AI & Machine Learning: PyTorch, Scikit-learn, TensorFlow.js, Torchvision, ResNet50, YOLOv8, Logistic Regression, Random Forest, KNN, NLP, TF-IDF, VADER
+- 05. Generative AI & RAG: Hugging Face, Groq, OpenRouter, LLMs, RAG, ChromaDB, Sentence Transformers
+- 06. Databases & Data Engineering: PostgreSQL, PostGIS, SQLAlchemy, Celery, Pandas, NumPy
+- 07. Data Analytics & Visualization: R Shiny, R Markdown, Jupyter Notebook, Matplotlib, Seaborn, Exploratory Data Analysis, Survival Analysis
+- 08. Cybersecurity & Geospatial: MITRE ATT&CK, STIX 2.1, Threat Intelligence, IOC Extraction, Sigma Rules, Leaflet
+
+SELECTED PROJECTS
+1. Autonomous AI Workflow Orchestration Platform
+   - AI-powered workflow orchestration translating natural language into executable DAGs with task dependencies and human-in-the-loop approval.
+2. TRINETRA — Cyber Threat Intelligence Platform
+   - MITRE ATT&CK mapping, IOC analysis, attack-flow generation, and AI-assisted investigation (Collaborative Hackathon Project).
+3. RAG-Based Document Intelligence System
+   - PDF ingestion, vector embeddings, semantic retrieval, and context-aware responses with grounded hallucination-free generation.
+4. MediCascade — AI Disease Prediction System
+   - Clinical healthcare diagnostic ML models. Awarded 2nd Prize at National-Level Conference.
+5. Revox — Indian Political Sentiment Analysis
+   - NLP sentiment analyzer across 22+ Indian political entities using TF-IDF, Logistic Regression, and Groq LLaMA 3.3.
+6. Smart Factory AI — Predictive Maintenance
+   - Machine anomaly detection using temporal attention autoencoders, explainable AI, and actionable maintenance triggers.
+
+ADDITIONAL PROJECTS
+- Road Damage Detection (Computer Vision Object Detection)
+- Face Recognition Application (Client-Side TensorFlow.js)
+- Document Classification System (Semantic Text Classifier)
+- Image Prediction using ResNet50 (Deep CNN Transfer Learning)
+- Customer Churn Prediction (Predictive Analytics)
+- Netflix Exploratory Data Analysis (Data Analytics & Seaborn)
+- Heart Disease Prediction (Clinical Supervised Classification)
+
+RECOGNITION, HONORS & CERTIFICATIONS
+- Second Prize — National Conference, MediCascade AI Disease Prediction Project.
+- Active Member — Bureau of Indian Standards (BIS) Student Club.
+- Hackathon Contributor — TRINETRA Cybersecurity Intelligence.
+- Magazine Editorial Involvement — CE Karunagapally.
+- Anthropic Certified: Model Context Protocol (MCP) [ID: p2g5huo7riza]
+- Anthropic Certified: AI Fluency Framework & Foundations [ID: 7t73unmxzyvq]
+- Anthropic Certified: AI Capabilities and Limitations [ID: gv78ywz58rap]
+- Anthropic Certified: Claude 101 System Architectures [ID: 2u3ogr7q924e]
+`;
+      const blob = new Blob([resumeContent], { type: 'text/plain' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'Althaf_Ameer_Resume.txt';
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('Resume downloaded successfully');
+    }
   </script>
 </body>
 </html>
