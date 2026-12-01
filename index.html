@@ -217,6 +217,11 @@
   <div id="scroll-progress-bar" class="fixed top-0 left-0 h-[3px] bg-gradient-to-r from-[#FA9500] via-yellow-400 to-[#FA9500] z-[90] w-0 transition-all duration-75 ease-out shadow-[0_0_12px_#FA9500]"></div>
 
   <!-- ========================================================================= -->
+  <!-- 3. SIMPLE BLACK DOT CUSTOM CURSOR (Desktop Only)                          -->
+  <!-- ========================================================================= -->
+  <div id="cursor-dot" class="opacity-0 hidden md:block"></div>
+
+  <!-- ========================================================================= -->
   <!-- 4. FLOATING BACK TO TOP BUTTON                                            -->
   <!-- ========================================================================= -->
   <button id="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Back to top" class="fixed bottom-6 left-6 z-40 p-3.5 rounded-full bg-[#181820]/90 backdrop-blur-md border border-[#FA9500]/30 text-[#FA9500] shadow-[0_0_20px_rgba(0,0,0,0.6)] opacity-0 translate-y-6 pointer-events-none transition-all duration-300 hover:scale-110 hover:border-[#FA9500] group">
@@ -280,6 +285,28 @@
         backToTopBtn.classList.remove('opacity-100', 'translate-y-0');
       }
     });
+
+    // -------------------------------------------------------------
+    // 3. SIMPLE BLACK DOT CUSTOM CURSOR (Desktop Only)
+    // -------------------------------------------------------------
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      document.body.classList.add('custom-cursor-active');
+      const cursorDot = document.getElementById('cursor-dot');
+
+      cursorDot.classList.remove('opacity-0');
+
+      window.addEventListener('mousemove', (e) => {
+        cursorDot.style.left = `${e.clientX}px`;
+        cursorDot.style.top = `${e.clientY}px`;
+      });
+
+      // Subtle scale effect on interactive elements
+      const interactives = document.querySelectorAll('a, button, input, textarea, .bumble-card, [onclick]');
+      interactives.forEach(el => {
+        el.addEventListener('mouseenter', () => cursorDot.classList.add('cursor-hover'));
+        el.addEventListener('mouseleave', () => cursorDot.classList.remove('cursor-hover'));
+      });
+    }
 
   </script>
 </body>
