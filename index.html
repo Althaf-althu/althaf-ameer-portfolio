@@ -349,6 +349,20 @@
 
         </div>
 
+        <!-- RIGHT SIDE: ENLARGED AVATAR CUTOUT WITH 3D DEPTH OF FIELD                 -->
+        <!-- Anchored flush to the bottom right, reaching high up under the header     -->
+        <div class="absolute bottom-0 right-0 sm:right-2 lg:right-4 xl:right-8 z-10 flex items-end justify-end pointer-events-none h-[88%] sm:h-[92%] lg:h-[95%] xl:h-[98%] max-w-[50vw] lg:max-w-[540px] xl:max-w-[640px]">
+          
+          <!-- Depth of Field Ambient Lighting / Subtle Rim Backlight Behind Silhouette -->
+          <div class="absolute w-[360px] sm:w-[460px] h-[360px] sm:h-[460px] -right-10 top-1/4 rounded-full bg-amber-400/20 blur-3xl pointer-events-none -z-10"></div>
+          <div class="absolute w-full h-[60%] bottom-0 right-0 rounded-full bg-black/15 blur-2xl pointer-events-none -z-10"></div>
+
+          <div class="relative h-full w-auto max-w-full flex items-end justify-end">
+            <!-- Cutout with Multi-Stop 3D Depth of Field Directional Shadows -->
+            <img id="avatar-hero-img" src="assets/althaf_avatar_isolated.png" alt="Althaf Ameer 3D Avatar" class="avatar-depth-field h-full w-auto max-h-full object-contain object-bottom select-none pointer-events-none" />
+          </div>
+        </div>
+
       </div>
 
     </div>
@@ -433,6 +447,11 @@
         el.addEventListener('mouseleave', () => cursorDot.classList.remove('cursor-hover'));
       });
     }
+
+    // -------------------------------------------------------------
+    // 6. STATIC HERO AVATAR
+    // Pre-processed transparent PNG cutout is loaded directly via <img>
+    // -------------------------------------------------------------
 
     // -------------------------------------------------------------
     // 9. INTERACTIVE HEADER NAVIGATION: CIRCULAR GLOW & SELECTION BOX
