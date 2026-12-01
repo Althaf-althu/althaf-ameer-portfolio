@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Althaf Ameer . </title>
+  
+  <!-- Fonts: Caveat (for signature logo), Newsreader (editorial serif), Inter (clean sans-serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@300;400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            signature: ['Caveat', 'cursive'],
+            serif: ['Newsreader', 'Georgia', 'serif'],
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          },
+          colors: {
+            warm: {
+              50: '#FBFBF9',
+              100: '#F7F6F1',
+              150: '#F2F0E8',
+              200: '#EBE8DC',
+              300: '#D9D5C4',
+              700: '#524F44',
+              800: '#38362F',
+              900: '#21201C',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Warm editorial aesthetic matching abhijithb.vercel.app */
+    body {
+      background-color: #FBFBF9;
+      color: #21201C;
+      font-family: 'Newsreader', Georgia, serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    ::selection {
+      background: #EBE8DC;
+      color: #21201C;
+    }
+
+    /* Subtle hairline border matching warm palette */
+    .hairline-warm {
+      border-color: rgba(56, 54, 47, 0.12);
+    }
+
+    /* Clean navigation transition */
+    .nav-btn {
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased">
+
+  <header class="w-full max-w-4xl mx-auto px-6 sm:px-10 pt-10 pb-16 flex flex-col sm:flex-row items-center justify-between gap-6">
+    <!-- Signature brand name -->
+    <a href="#about" onclick="navigateTo('about')" class="font-signature text-3xl sm:text-4xl text-neutral-900 tracking-wide hover:opacity-80 transition-opacity">
+      Althaf Ameer
+    </a>
+
+    <!-- Pill Navigation Bar (Omits blog as requested) -->
+    <nav class="flex items-center p-1.5 rounded-full bg-[#EBE8DC]/70 border border-[#D9D5C4]/60 backdrop-blur-md shadow-sm">
+      <button id="nav-btn-about" onclick="navigateTo('about')" class="nav-btn flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs font-sans font-medium bg-[#21201C] text-[#FBFBF9] shadow-sm">
+        <i data-lucide="smile" class="w-3.5 h-3.5"></i>
+        <span>About</span>
+      </button>
+      <button id="nav-btn-projects" onclick="navigateTo('projects')" class="nav-btn flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs font-sans font-medium text-[#524F44] hover:text-[#21201C]">
+        <i data-lucide="briefcase" class="w-3.5 h-3.5"></i>
+        <span>Projects</span>
+      </button>
+      <button id="nav-btn-contact" onclick="navigateTo('contact')" class="nav-btn flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs font-sans font-medium text-[#524F44] hover:text-[#21201C]">
+        <i data-lucide="mail" class="w-3.5 h-3.5"></i>
+        <span>Contact</span>
+      </button>
+      <button id="nav-btn-profile" onclick="navigateTo('profile')" class="nav-btn flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs font-sans font-medium text-[#524F44] hover:text-[#21201C]">
+        <i data-lucide="user" class="w-3.5 h-3.5"></i>
+        <span>Profile</span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="flex-1 w-full max-w-3xl mx-auto px-6 sm:px-10 pb-24">
+
+    <!-- ========================================== -->
+    <!-- TAB 1: ABOUT (Exact layout from screenshot) -->
+    <!-- ========================================== -->
+    <section id="tab-about" class="space-y-12">
+      
+      <!-- Section Title & Context Subtitle -->
+      <div class="space-y-2">
+        <p class="italic text-base sm:text-lg text-[#737064] font-serif">A little context</p>
+        <h1 class="text-3xl sm:text-4xl font-serif font-medium tracking-tight text-[#21201C]">About</h1>
+      </div>
+
+      <!-- Editorial Prose matching the screenshot's tone and styling -->
+      <div class="space-y-6 text-base sm:text-lg font-serif text-[#38362F] leading-relaxed">
+        <p>
+          I believe technology is most meaningful when it creates a real impact on people.
+        </p>
+        <p>
+          'm someone who enjoys exploring ideas, understanding how things work, and turning those ideas into something useful. My journey in technology has been driven less by simply learning new tools and more by the curiosity to understand problems and build solutions around them.
+        </p>
+        <p>
+          I'm particularly drawn to Artificial Intelligence and intelligent systems, but what interests me most is the possibility behind them — how technology can simplify challenges, create new opportunities, and help people in meaningful ways.
+        </p>
+        <p>
+          Beyond building projects, I enjoy learning through experimentation, sharing knowledge, and growing alongside people who are equally curious and passionate about creating something new. I believe some of the best learning happens through conversations, collaboration, failed experiments, and the process of building something from scratch.
+        </p>
+        <p>
+          My approach is simple: stay curious, keep building, and focus on creating things that matter.
+        </p>
+        <p>
+          For me, technology is not just about writing code or following the latest trend. It's about curiosity, creativity, and the opportunity to turn an idea into something that can make a difference.
+        </p>     
+      </div>
+
+      <!-- Hairline divider -->
+      <hr class="border-t hairline-warm pt-4">
+
+      <!-- THINGS I BELIEVE IN -->
+      <div class="space-y-6">
+        <h2 class="text-xs font-sans font-semibold tracking-[0.2em] text-[#737064] uppercase">
+          Things I Believe In
+        </h2>
+
+        <div class="space-y-5 text-base sm:text-lg font-serif text-[#38362F] leading-relaxed">
+          <div class="space-y-1">
+            <h3 class="font-serif font-medium text-lg text-[#21201C]">1. Exploring ideas, building with purpose, and using technology to create meaningful impact.</h3>
+            <!-- <p class="text-[#524F44] text-base">
+              Frameworks and libraries fluctuate every season. Deep grasp of linear algebra, loss functions, statistical inference, and clean architecture endures.
+            </p>-->
+          </div>
+
+          <div class="space-y-1">
+            <h3 class="font-serif font-medium text-lg text-[#21201C]">2.Curiosity is more valuable than knowing everything.</h3>
+            <!--<p class="text-[#524F44] text-base">
+              Bringing machine learning directly to browser runtimes empowers user privacy, eliminates expensive API round-trips, and democratizes access.
+            </p>-->
+          </div>
+
+          <div class="space-y-1">
+            <h3 class="font-serif font-medium text-lg text-[#21201C]">3.Stay humble, keep learning, and let your work speak for you.</h3>
+            <!--<p class="text-[#524F44] text-base">
+              Serving as Treasurer for CERA and College Magazine Editor has taught me that code without empathy and articulate communication remains half-built.
+            </p>-->
+          </div>
+          <div class="space-y-1">
+            <h3 class="font-serif font-medium text-lg text-[#21201C]">4.Failure is part of figuring things out.</h3>
+        </div>
+      </div>
+
+      <!-- Hairline divider -->
+      <hr class="border-t hairline-warm pt-4">
+
+      <!-- BACKGROUND & ROOTS -->
+      <div class="space-y-6">
+        <h2 class="text-xs font-sans font-semibold tracking-[0.2em] text-[#737064] uppercase">
+          Roots & Journey
+        </h2>
+
+        <p class="text-base sm:text-lg font-serif text-[#38362F] leading-relaxed">
+          Raised between Sohar, Oman and Thiruvananthapuram, Kerala, I grew up navigating diverse cultures, languages, and perspectives. This multicultural upbringing sparked my interest in linguistics and human behavior—culminating in my current pursuit of applied AI.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2 font-sans text-xs">
+          <div class="p-4 rounded-xl bg-[#F2F0E8]/70 border border-[#D9D5C4]/50">
+            <div class="font-medium text-[#21201C]">Oman to Kerala</div>
+            <div class="text-[#737064] mt-1">Cross-cultural perspective & multilingual foundation</div>
+          </div>
+          <div class="p-4 rounded-xl bg-[#F2F0E8]/70 border border-[#D9D5C4]/50">
+            <div class="font-medium text-[#21201C]">APJ KTU • CEK</div>
+            <div class="text-[#737064] mt-1">B.Tech AI & Data Science (2023–2027)</div>
+          </div>
+          <div class="p-4 rounded-xl bg-[#F2F0E8]/70 border border-[#D9D5C4]/50">
+            <div class="font-medium text-[#21201C]">Anthropic Certified</div>
+            <div class="text-[#737064] mt-1">MCP & AI Fluency Foundations</div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TAB 2: PROJECTS                            -->
+    <!-- ========================================== -->
+    <section id="tab-projects" class="space-y-12 hidden">
+      
+      <div class="space-y-2">
+        <p class="italic text-base sm:text-lg text-[#737064] font-serif">Selected creations</p>
+        <h1 class="text-3xl sm:text-4xl font-serif font-medium tracking-tight text-[#21201C]">Projects</h1>
+      </div>
+
+      <p class="text-base sm:text-lg font-serif text-[#38362F] leading-relaxed">
+        A selection of software, NLP models, and web applications I've engineered. Built with an emphasis on speed, mathematical rigor, and client ergonomics.
+      </p>
+
+      <div class="space-y-10 pt-4">
+
+        <!-- Project 1: Indian Political Sentiment Analyzer -->
+        <article class="space-y-3 group">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+            <a href="https://github.com/Althaf-althu/Sentimental-Analysis-of-Indian-Politics" target="_blank" class="text-xl font-serif font-medium text-[#21201C] hover:underline underline-offset-4 flex items-center gap-1.5">
+              <span>Indian Political Sentiment Analyzer (Revox)</span>
+              <i data-lucide="arrow-up-right" class="w-4 h-4 text-[#737064] group-hover:text-[#21201C] transition-colors"></i>
+            </a>
+            <span class="text-xs font-sans text-[#737064]">Mini Project • CE Karunagapally</span>
+          </div>
+
+          <p class="text-base font-serif text-[#524F44] leading-relaxed">
+            Full-stack governance sentiment analysis web platform evaluating 22+ Indian political parties across governance sectors. Implemented TF-IDF vectorization with a Logistic Regression classifier, combined with NLTK VADER for dual rule-based cross-validation. Integrated Groq-powered AI chatbot (LLAMA 3.3 70B) for multi-turn conversational insights.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-2 pt-1 font-sans text-xs text-[#524F44]">
+            <span class="px-2.5 py-1 rounded-md bg-[#EBE8DC] text-[#38362F]">Python</span>
+            <span class="px-2.5 py-1 rounded-md bg-[#EBE8DC] text-[#38362F]">FastAPI</span>
+            <span class="px-2.5 py-1 rounded-md bg-[#EBE8DC] text-[#38362F]">React</span>
+            <span class="px-2.5 py-1 rounded-md bg-[#EBE8DC] text-[#38362F]">scikit-learn</span>
+            <span class="px-2.5 py-1 rounded-md bg-[#EBE8DC] text-[#38362F]">NLTK</span>
+            <span class="px-2.5 py-1 rounded-md bg-[#EBE8DC] text-[#38362F]">Groq LLAMA 3.3</span>
+          </div>
+        </article>
+
+        <hr class="border-t hairline-warm">
+
+        <!-- Project 2: CelebDetect -->
+        <article class="space-y-3 group">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+            <a href="https://github.com/Althaf-althu/whose-that-face" target="_blank" class="text-xl font-serif font-medium text-[#21201C] hover:underline underline-offset-4 flex items-center gap-1.5">
+              <span>CelebDetect — Client-Side Face Recognition</span>
+              <i data-lucide="arrow-up-right" class="w-4 h-4 text-[#737064] group-hover:text-[#21201C] transition-colors"></i>
+            </a>
+            <span class="text-xs font-sans text-[#737064]">Personal Project • GitHub</span>
+          </div>
+
+          <p class="text-base font-serif text-[#524F44] leading-relaxed">
+            Real-time celebrity face recognition running directly in the browser runtime with zero server round-trips. Uses Tiny Face Detector CNN for lightweight facial localization and 128-dimensional descriptor extraction. Built a Face Matcher with Euclidean distance matching across 68 facial landmark coordinates with HTML Canvas overlays.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-2 pt-1 font-sans text-xs text-[#524F44]">
+            <span class="px-2.5 py-1 rounded-md bg-[#EBE8DC] text-[#38362F]">React</span>
+            <span class="px-2.5 py-1 rounded-md bg-[#EBE8DC] text-[#38362F]">TensorFlow.js</span>
+            <span class="px-2.5 py-1 rounded-md bg-[#EBE8DC] text-[#38362F]">face-api.js</span>
+            <span class="px-2.5 py-1 rounded-md bg-[#EBE8DC] text-[#38362F]">Canvas API</span>
+            <span class="px-2.5 py-1 rounded-md bg-[#EBE8DC] text-[#38362F]">Node.js</span>
+          </div>
+        </article>
+
+        <hr class="border-t hairline-warm">
+
+        <!-- Project 3: The Dream Finder -->
+        <article class="space-y-3 group">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+            <a href="https://github.com/Althaf-althu/dream_finder.co" target="_blank" class="text-xl font-serif font-medium text-[#21201C] hover:underline underline-offset-4 flex items-center gap-1.5">
+              <span>The Dream Finder — Dream Psychology Explorer</span>
+              <i data-lucide="arrow-up-right" class="w-4 h-4 text-[#737064] group-hover:text-[#21201C] transition-colors"></i>
+            </a>
+            <span class="text-xs font-sans text-[#737064]">Personal Project • GitHub</span>
+          </div>
+
+          <p class="text-base font-serif text-[#524F44] leading-relaxed">
+            Interactive cognitive exploration platform combining dream psychology, neuroscience, and natural language interpretation. Features a conversational AI chatbot synthesizing Freudian and Jungian archetypes, alongside an interactive 3D holographic neural brain visualization built with Canvas.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-2 pt-1 font-sans text-xs text-[#524F44]">
+            <span class="px-2.5 py-1 rounded-md bg-[#EBE8DC] text-[#38362F]">JavaScript ES6</span>
+            <span class="px-2.5 py-1 rounded-md bg-[#EBE8DC] text-[#38362F]">HTML5 Canvas</span>
+            <span class="px-2.5 py-1 rounded-md bg-[#EBE8DC] text-[#38362F]">Vite</span>
+            <span class="px-2.5 py-1 rounded-md bg-[#EBE8DC] text-[#38362F]">Neuroscience & NLP</span>
+          </div>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TAB 3: CONTACT                             -->
+    <!-- ========================================== -->
+    <section id="tab-contact" class="space-y-12 hidden">
+      
+      <div class="space-y-2">
+        <p class="italic text-base sm:text-lg text-[#737064] font-serif">Say hello</p>
+        <h1 class="text-3xl sm:text-4xl font-serif font-medium tracking-tight text-[#21201C]">Contact</h1>
+      </div>
+
+      <p class="text-base sm:text-lg font-serif text-[#38362F] leading-relaxed">
+        I’m always glad to talk about machine learning projects, engineering roles, open source collaboration, or book recommendations. Feel free to drop me a note.
+      </p>
+
+      <!-- Direct Contact Details -->
+      <div class="space-y-6 pt-2 font-serif text-lg text-[#38362F]">
+        <div class="flex items-start gap-4">
+          <div class="w-8 h-8 rounded-full bg-[#EBE8DC] flex items-center justify-center text-[#21201C] shrink-0 mt-0.5">
+            <i data-lucide="mail" class="w-4 h-4"></i>
+          </div>
+          <div>
+            <div class="text-xs font-sans uppercase tracking-widest text-[#737064]">Email</div>
+            <a href="mailto:althaf.ameer786@gmail.com" class="text-[#21201C] hover:underline underline-offset-4 font-medium">
+              althaf.ameer786@gmail.com
+            </a>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-4">
+          <div class="w-8 h-8 rounded-full bg-[#EBE8DC] flex items-center justify-center text-[#21201C] shrink-0 mt-0.5">
+            <i data-lucide="phone" class="w-4 h-4"></i>
+          </div>
+          <div>
+            <div class="text-xs font-sans uppercase tracking-widest text-[#737064]">Phone</div>
+            <a href="tel:+918590696554" class="text-[#21201C] hover:underline underline-offset-4">
+              +91 85906 96554
+            </a>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-4">
+          <div class="w-8 h-8 rounded-full bg-[#EBE8DC] flex items-center justify-center text-[#21201C] shrink-0 mt-0.5">
+            <i data-lucide="map-pin" class="w-4 h-4"></i>
+          </div>
+          <div>
+            <div class="text-xs font-sans uppercase tracking-widest text-[#737064]">Location</div>
+            <div class="text-[#21201C]">
+              Thiruvananthapuram, Kerala, India
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <hr class="border-t hairline-warm">
+
+      <!-- Social and Repositories -->
+      <div class="space-y-4">
+        <h2 class="text-xs font-sans font-semibold tracking-[0.2em] text-[#737064] uppercase">
+          Online Presence
+        </h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 font-sans text-sm">
+          <a href="https://linkedin.com/in/althaf-ameer-aa7226241" target="_blank" class="p-4 rounded-xl bg-[#F2F0E8]/70 border border-[#D9D5C4]/50 flex items-center justify-between hover:bg-[#EBE8DC] transition-colors group">
+            <span class="font-medium text-[#21201C]">LinkedIn</span>
+            <span class="text-xs text-[#737064] flex items-center gap-1 group-hover:text-[#21201C]">
+              <span>in/althaf-ameer</span>
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+            </span>
+          </a>
+
+          <a href="https://github.com/Althaf-althu" target="_blank" class="p-4 rounded-xl bg-[#F2F0E8]/70 border border-[#D9D5C4]/50 flex items-center justify-between hover:bg-[#EBE8DC] transition-colors group">
+            <span class="font-medium text-[#21201C]">GitHub</span>
+            <span class="text-xs text-[#737064] flex items-center gap-1 group-hover:text-[#21201C]">
+              <span>@Althaf-althu</span>
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick Note form -->
+      <div class="space-y-4 pt-4">
+        <h2 class="text-xs font-sans font-semibold tracking-[0.2em] text-[#737064] uppercase">
+          Send a Direct Message
+        </h2>
+
+        <form onsubmit="handleContactSubmit(event)" class="space-y-3 font-sans text-sm">
+          <div>
+            <label class="block text-xs text-[#737064] mb-1">Your Name</label>
+            <input type="text" id="form-name" required class="w-full px-3.5 py-2.5 rounded-lg bg-[#F2F0E8]/80 border border-[#D9D5C4] focus:outline-none focus:border-[#21201C] text-[#21201C] placeholder-[#9E9B8F]">
+          </div>
+          <div>
+            <label class="block text-xs text-[#737064] mb-1">Email</label>
+            <input type="email" id="form-email" required class="w-full px-3.5 py-2.5 rounded-lg bg-[#F2F0E8]/80 border border-[#D9D5C4] focus:outline-none focus:border-[#21201C] text-[#21201C] placeholder-[#9E9B8F]">
+          </div>
+          <div>
+            <label class="block text-xs text-[#737064] mb-1">Message</label>
+            <textarea id="form-message" rows="4" required class="w-full px-3.5 py-2.5 rounded-lg bg-[#F2F0E8]/80 border border-[#D9D5C4] focus:outline-none focus:border-[#21201C] text-[#21201C] placeholder-[#9E9B8F] resize-none"></textarea>
+          </div>
+          <button type="submit" class="px-5 py-2.5 rounded-full bg-[#21201C] text-[#FBFBF9] font-medium text-xs hover:bg-[#38362F] transition-colors flex items-center gap-2">
+            <span>Send Message</span>
+            <i data-lucide="send" class="w-3.5 h-3.5"></i>
+          </button>
+        </form>
+      </div>
+
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TAB 4: PROFILE                             -->
+    <!-- ========================================== -->
+    <section id="tab-profile" class="space-y-12 hidden">
+      
+      <div class="space-y-2">
+        <p class="italic text-base sm:text-lg text-[#737064] font-serif">Curriculum Vitae</p>
+        <h1 class="text-3xl sm:text-4xl font-serif font-medium tracking-tight text-[#21201C]">Profile</h1>
+      </div>
+
+      <!-- Quick Bio Summary -->
+      <div class="space-y-4">
+        <div class="flex items-center justify-between">
+          <h2 class="text-xs font-sans font-semibold tracking-[0.2em] text-[#737064] uppercase">
+            Education
+          </h2>
+          <button onclick="downloadResumeText()" class="text-xs font-sans text-[#21201C] hover:underline flex items-center gap-1 font-medium">
+            <i data-lucide="download" class="w-3.5 h-3.5"></i>
+            <span>Export Resume (.txt)</span>
+          </button>
+        </div>
+
+        <div class="space-y-6 font-serif">
+          <div class="space-y-1">
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between">
+              <h3 class="text-lg font-medium text-[#21201C]">College of Engineering Karunagapally</h3>
+              <span class="text-xs font-sans text-[#737064]">Sep 2023 – Jun 2027 (Expected)</span>
+            </div>
+            <p class="text-base text-[#524F44]">
+              Bachelor of Technology (B.Tech) in Artificial Intelligence and Data Science
+            </p>
+            <p class="text-xs font-sans text-[#737064]">APJ Abdul Kalam Technological University (KTU), Thiruvananthapuram</p>
+          </div>
+
+          <div class="space-y-1">
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between">
+              <h3 class="text-lg font-medium text-[#21201C]">Kulathoor Govt. Higher Secondary School</h3>
+              <span class="text-xs font-sans text-[#737064]">2021 – 2022</span>
+            </div>
+            <p class="text-base text-[#524F44]">
+              Higher Secondary Education (DHSE) — Biology, Biological Sciences
+            </p>
+            <p class="text-xs font-sans text-[#737064]">Grade: 92.9%</p>
+          </div>
+
+          <div class="space-y-1">
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between">
+              <h3 class="text-lg font-medium text-[#21201C]">Indian School Sohar, Oman</h3>
+              <span class="text-xs font-sans text-[#737064]">2009 – 2020</span>
+            </div>
+            <p class="text-base text-[#524F44]">
+              Middle School Diploma — English Language & Literature, Science, Mathematics
+            </p>
+            <p class="text-xs font-sans text-[#737064]">Grade: 87.2%</p>
+          </div>
+        </div>
+      </div>
+
+      <hr class="border-t hairline-warm">
+
+      <!-- Technical Skills Matrix -->
+      <div class="space-y-6">
+        <h2 class="text-xs font-sans font-semibold tracking-[0.2em] text-[#737064] uppercase">
+          Technical Arsenal
+        </h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 font-sans text-sm">
+          <div class="p-4 rounded-xl bg-[#F2F0E8]/70 border border-[#D9D5C4]/50 space-y-1.5">
+            <div class="text-xs uppercase tracking-wider text-[#737064] font-medium">Programming Languages</div>
+            <div class="font-serif text-base text-[#21201C]">Python, JavaScript, Java, C++, R, SQL</div>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[#F2F0E8]/70 border border-[#D9D5C4]/50 space-y-1.5">
+            <div class="text-xs uppercase tracking-wider text-[#737064] font-medium">AI & ML Frameworks</div>
+            <div class="font-serif text-base text-[#21201C]">TensorFlow, PyTorch, scikit-learn, NLTK, Keras</div>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[#F2F0E8]/70 border border-[#D9D5C4]/50 space-y-1.5">
+            <div class="text-xs uppercase tracking-wider text-[#737064] font-medium">Data Science & Analytics</div>
+            <div class="font-serif text-base text-[#21201C]">Pandas, NumPy, Matplotlib, Seaborn</div>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[#F2F0E8]/70 border border-[#D9D5C4]/50 space-y-1.5">
+            <div class="text-xs uppercase tracking-wider text-[#737064] font-medium">Web & Backend</div>
+            <div class="font-serif text-base text-[#21201C]">React, FastAPI, Flask, Node.js, HTML/CSS, Express</div>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[#F2F0E8]/70 border border-[#D9D5C4]/50 space-y-1.5">
+            <div class="text-xs uppercase tracking-wider text-[#737064] font-medium">Tools & Environments</div>
+            <div class="font-serif text-base text-[#21201C]">Git/GitHub, VS Code, PyCharm, Jupyter, Colab, Vite</div>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[#F2F0E8]/70 border border-[#D9D5C4]/50 space-y-1.5">
+            <div class="text-xs uppercase tracking-wider text-[#737064] font-medium">Databases</div>
+            <div class="font-serif text-base text-[#21201C]">MySQL, Relational Design</div>
+          </div>
+        </div>
+      </div>
+
+      <hr class="border-t hairline-warm">
+
+      <!-- Certifications -->
+      <div class="space-y-6">
+        <h2 class="text-xs font-sans font-semibold tracking-[0.2em] text-[#737064] uppercase">
+          Verified Certifications
+        </h2>
+
+        <div class="space-y-3 font-sans text-xs">
+          <!-- Anthropic 1 -->
+          <div class="p-3.5 rounded-xl bg-[#F2F0E8]/60 border border-[#D9D5C4]/50 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <div class="font-serif text-base font-medium text-[#21201C]">Introduction to Model Context Protocol (MCP)</div>
+              <div class="text-[#737064]">Anthropic • Issued May 2026</div>
+            </div>
+            <div class="font-mono text-[11px] text-[#524F44] bg-[#EBE8DC] px-2.5 py-1 rounded">
+              ID: p2g5huo7riza
+            </div>
+          </div>
+
+          <!-- Anthropic 2 -->
+          <div class="p-3.5 rounded-xl bg-[#F2F0E8]/60 border border-[#D9D5C4]/50 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <div class="font-serif text-base font-medium text-[#21201C]">AI Fluency Framework & Foundations</div>
+              <div class="text-[#737064]">Anthropic • Issued May 2026</div>
+            </div>
+            <div class="font-mono text-[11px] text-[#524F44] bg-[#EBE8DC] px-2.5 py-1 rounded">
+              ID: 7t73unmxzyvq
+            </div>
+          </div>
+
+          <!-- Anthropic 3 -->
+          <div class="p-3.5 rounded-xl bg-[#F2F0E8]/60 border border-[#D9D5C4]/50 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <div class="font-serif text-base font-medium text-[#21201C]">AI Capabilities and Limitations</div>
+              <div class="text-[#737064]">Anthropic • Issued May 2026</div>
+            </div>
+            <div class="font-mono text-[11px] text-[#524F44] bg-[#EBE8DC] px-2.5 py-1 rounded">
+              ID: gv78ywz58rap
+            </div>
+          </div>
+
+          <!-- Anthropic 4 -->
+          <div class="p-3.5 rounded-xl bg-[#F2F0E8]/60 border border-[#D9D5C4]/50 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <div class="font-serif text-base font-medium text-[#21201C]">Claude 101</div>
+              <div class="text-[#737064]">Anthropic • Issued May 2026</div>
+            </div>
+            <div class="font-mono text-[11px] text-[#524F44] bg-[#EBE8DC] px-2.5 py-1 rounded">
+              ID: 2u3ogr7q924e
+            </div>
+          </div>
+
+          <!-- Transorze -->
+          <div class="p-3.5 rounded-xl bg-[#F2F0E8]/60 border border-[#D9D5C4]/50 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <div class="font-serif text-base font-medium text-[#21201C]">Certified Medical Coder (CMC)</div>
+              <div class="text-[#737064]">Transorze • Issued December 2022</div>
+            </div>
+            <div class="font-mono text-[11px] text-[#524F44] bg-[#EBE8DC] px-2.5 py-1 rounded">
+              ID: MC/TRV/3943
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <hr class="border-t hairline-warm">
+
+      <!-- Leadership & Extracurricular -->
+      <div class="space-y-6">
+        <h2 class="text-xs font-sans font-semibold tracking-[0.2em] text-[#737064] uppercase">
+          Leadership & Community
+        </h2>
+
+        <div class="space-y-4 font-serif">
+          <div class="space-y-0.5">
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between">
+              <h3 class="text-lg font-medium text-[#21201C]">Treasurer — CERA Ceknap</h3>
+              <span class="text-xs font-sans text-[#737064]">Feb 2026 – Present • Kollam, Kerala</span>
+            </div>
+            <p class="text-sm font-sans text-[#524F44]">
+              Overseeing student associations, annual budget distribution, and technical event financing.
+            </p>
+          </div>
+
+          <div class="space-y-0.5">
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between">
+              <h3 class="text-lg font-medium text-[#21201C]">Magazine Editor — CE Karunagapally</h3>
+              <span class="text-xs font-sans text-[#737064]">Feb 2026 – Present • Kollam, Kerala</span>
+            </div>
+            <p class="text-sm font-sans text-[#524F44]">
+              Directing editorial curation, writing, and production of the official college magazine.
+            </p>
+          </div>
+
+          <div class="space-y-0.5">
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between">
+              <h3 class="text-lg font-medium text-[#21201C]">Student Chapter Member — Bureau of Indian Standards (BIS)</h3>
+              <span class="text-xs font-sans text-[#737064]">Apr 2024 – Present • Kerala</span>
+            </div>
+            <p class="text-sm font-sans text-[#524F44]">
+              Advocating standardized technical methodologies and industrial safety frameworks.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <hr class="border-t hairline-warm">
+
+      <!-- Spoken Languages -->
+      <div class="space-y-4">
+        <h2 class="text-xs font-sans font-semibold tracking-[0.2em] text-[#737064] uppercase">
+          Spoken Languages
+        </h2>
+
+        <div class="flex flex-wrap gap-2 font-sans text-xs">
+          <span class="px-3 py-1.5 rounded-full bg-[#EBE8DC] text-[#21201C]">English (Fluent)</span>
+          <span class="px-3 py-1.5 rounded-full bg-[#EBE8DC] text-[#21201C]">Malayalam (Native)</span>
+          <span class="px-3 py-1.5 rounded-full bg-[#EBE8DC] text-[#21201C]">Hindi (Conversational)</span>
+          <span class="px-3 py-1.5 rounded-full bg-[#EBE8DC] text-[#21201C]">Arabic (Elementary)</span>
+          <span class="px-3 py-1.5 rounded-full bg-[#EBE8DC] text-[#21201C]">Tamil (Conversational)</span>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="w-full max-w-3xl mx-auto px-6 sm:px-10 pb-12 pt-6 border-t hairline-warm flex flex-col sm:flex-row items-center justify-between gap-4 font-sans text-xs text-[#737064]">
+    <div class="flex items-center gap-2">
+      <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+      <span>Althaf Ameer © <span id="current-year">2026</span></span>
+    </div>
+    <div class="flex items-center gap-4">
+      <a href="https://github.com/Althaf-althu" target="_blank" class="hover:text-[#21201C] transition-colors">GitHub</a>
+      <span>•</span>
+      <a href="https://linkedin.com/in/althaf-ameer-aa7226241" target="_blank" class="hover:text-[#21201C] transition-colors">LinkedIn</a>
+      <span>•</span>
+      <a href="mailto:althaf.ameer786@gmail.com" class="hover:text-[#21201C] transition-colors">Email</a>
+    </div>
+  </footer>
+
+  <!-- Notification Toast -->
+  <div id="toast" class="fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="bg-[#21201C] text-[#FBFBF9] px-4 py-2.5 rounded-full text-xs font-sans shadow-lg flex items-center gap-2">
+      <i data-lucide="check" class="w-3.5 h-3.5 text-emerald-400"></i>
+      <span id="toast-msg">Action completed</span>
+    </div>
+  </div>
+
+  <script>
+    // Tab switching and URL synchronizing
+    const tabs = ['about', 'projects', 'contact', 'profile'];
+
+    function navigateTo(targetTab) {
+      if (!tabs.includes(targetTab)) targetTab = 'about';
+
+      // Update page title
+      const tabTitle = targetTab.charAt(0).toUpperCase() + targetTab.slice(1);
+      document.title = `${tabTitle} | Althaf Ameer`;
+
+      // Update tab views
+      tabs.forEach(tab => {
+        const view = document.getElementById(`tab-${tab}`);
+        const btn = document.getElementById(`nav-btn-${tab}`);
+        
+        if (tab === targetTab) {
+          view.classList.remove('hidden');
+          btn.className = 'nav-btn flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs font-sans font-medium bg-[#21201C] text-[#FBFBF9] shadow-sm';
+        } else {
+          view.classList.add('hidden');
+          btn.className = 'nav-btn flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs font-sans font-medium text-[#524F44] hover:text-[#21201C]';
+        }
+      });
+
+      // Update URL hash without harsh reload
+      window.history.replaceState(null, '', `#${targetTab}`);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Handle hash on initial load
+    window.addEventListener('DOMContentLoaded', () => {
+      lucide.createIcons();
+      document.getElementById('current-year').textContent = new Date().getFullYear();
+
+      const initialHash = window.location.hash.replace('#', '');
+      if (tabs.includes(initialHash)) {
+        navigateTo(initialHash);
+      } else {
+        navigateTo('about');
+      }
+    });
+
+    // Handle back/forward navigation
+    window.addEventListener('hashchange', () => {
+      const hash = window.location.hash.replace('#', '');
+      if (tabs.includes(hash)) {
+        navigateTo(hash);
+      }
+    });
+
+    // Toast notification helper
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const msgElem = document.getElementById('toast-msg');
+      msgElem.textContent = message;
+      toast.classList.remove('translate-y-20', 'opacity-0');
+      toast.classList.add('translate-y-0', 'opacity-100');
+
+      setTimeout(() => {
+        toast.classList.remove('translate-y-0', 'opacity-100');
+        toast.classList.add('translate-y-20', 'opacity-0');
+      }, 2500);
+    }
+
+    // Contact form submission
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('form-name').value;
+      const email = document.getElementById('form-email').value;
+      const message = document.getElementById('form-message').value;
+
+      const subject = encodeURIComponent(`Message from ${name} via Portfolio`);
+      const body = encodeURIComponent(`Hi Althaf,\n\n${message}\n\nFrom: ${name} (${email})`);
+      window.location.href = `mailto:althaf.ameer786@gmail.com?subject=${subject}&body=${body}`;
+
+      showToast('Opening your email client...');
+      e.target.reset();
+    }
+
+    // Download resume text file
+    function downloadResumeText() {
+      const resumeContent = `ALTHAF AMEER
+B.Tech Data Science & Artificial Intelligence Student
+Thiruvananthapuram, Kerala | althaf.ameer786@gmail.com | +91 85906 96554
+LinkedIn: linkedin.com/in/althaf-ameer-aa7226241
+GitHub: github.com/Althaf-althu
+
+EDUCATION
+- B.Tech in Artificial Intelligence & Data Science | KTU, CE Karunagapally (2023 - 2027)
+- DHSE Biological Sciences (92.9%) | Kulathoor Govt. HSS (2021 - 2022)
+- Middle School Diploma (87.2%) | Indian School Sohar, Oman (2009 - 2020)
+
+TECHNICAL SKILLS
+- Programming: Python, JavaScript, Java, C++, R, SQL
+- AI/ML: TensorFlow, PyTorch, scikit-learn, NLTK, Keras
+- Data Science: Pandas, NumPy, Matplotlib, Seaborn
+- Web: React, FastAPI, Flask, Node.js, HTML/CSS, Express
+- Databases: MySQL
+
+PROJECTS
+1. Indian Political Sentiment Analyzer (Revox)
+2. CelebDetect - Real-Time Face Recognition (TensorFlow.js)
+3. The Dream Finder - Dream Psychology & 3D Neural Canvas
+
+CERTIFICATIONS
+- Introduction to Model Context Protocol | Anthropic (ID: p2g5huo7riza)
+- AI Fluency Framework & Foundations | Anthropic (ID: 7t73unmxzyvq)
+- AI Capabilities and Limitations | Anthropic (ID: gv78ywz58rap)
+- Claude 101 | Anthropic (ID: 2u3ogr7q924e)
+- Certified Medical Coder (CMC) | Transorze (ID: MC/TRV/3943)
+
+LEADERSHIP
+- Treasurer | CERA Ceknap (2026 - Present)
+- Magazine Editor | CE Karunagapally (2026 - Present)
+- BIS Student Chapter Member (2024 - Present)
+`;
+      const blob = new Blob([resumeContent], { type: 'text/plain' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'Althaf_Ameer_Resume.txt';
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('Resume downloaded');
+    }
+  </script>
+</body>
+</html>
