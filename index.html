@@ -1520,8 +1520,42 @@ insights = groq_client.chat.completions.create(
 
       </div>
 
+      <!-- Direct Message Form (7 Cols) -->
+      <div class="lg:col-span-7">
+        <div class="bumble-card p-8 sm:p-10 rounded-3xl space-y-6 reveal-item" data-delay="200">
+          <div class="border-b border-white/[0.08] pb-4">
+            <h3 class="font-editorial text-2xl font-bold text-white">Start a Collaboration</h3>
+            <p class="text-xs font-sans text-neutral-400 mt-1">Directly routes to althaf.ameer786@gmail.com</p>
+          </div>
+
+          <form onsubmit="handleContactSubmit(event)" class="space-y-5">
+            <div>
+              <label class="block font-sans text-xs uppercase tracking-wider text-[#FA9500] font-bold mb-2">Your Name</label>
+              <input type="text" id="form-name" required placeholder="Dr. Sarah Chen / Alex Mercer" class="w-full px-4 py-3.5 rounded-xl bg-black/60 border border-white/10 focus:border-[#FA9500] focus:outline-none text-white text-sm placeholder-neutral-600 transition-colors">
+            </div>
+
+            <div>
+              <label class="block font-sans text-xs uppercase tracking-wider text-[#FA9500] font-bold mb-2">Your Email</label>
+              <input type="email" id="form-email" required placeholder="collaborator@organization.com" class="w-full px-4 py-3.5 rounded-xl bg-black/60 border border-white/10 focus:border-[#FA9500] focus:outline-none text-white text-sm placeholder-neutral-600 transition-colors">
+            </div>
+
+            <div>
+              <label class="block font-sans text-xs uppercase tracking-wider text-[#FA9500] font-bold mb-2">Project or Inquiry Details</label>
+              <textarea id="form-message" rows="4" required placeholder="Hi Althaf, let's collaborate on an autonomous AI / RAG system..." class="w-full px-4 py-3.5 rounded-xl bg-black/60 border border-white/10 focus:border-[#FA9500] focus:outline-none text-white text-sm placeholder-neutral-600 transition-colors resize-none"></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-4 rounded-xl bg-[#FA9500] hover:bg-orange-400 text-[#0A0A0C] font-sans font-black text-xs uppercase tracking-[0.2em] flex items-center justify-center gap-2 transition-all shadow-lg shadow-orange-500/10 hover:scale-[1.01] active:scale-95">
+              <span>SEND INQUIRY</span>
+              <i data-lucide="send" class="w-4 h-4"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+
     </div>
+
   </section>
+
   <!-- ========================================================================= -->
   <!-- TOAST NOTIFICATION                                                        -->
   <!-- ========================================================================= -->
@@ -1762,6 +1796,23 @@ insights = groq_client.chat.completions.create(
       }
     }
     document.getElementById('mobile-menu-btn')?.addEventListener('click', toggleMobileMenu);
+
+    // -------------------------------------------------------------
+    // 11. CONTACT FORM SUBMIT HANDLER
+    // -------------------------------------------------------------
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('form-name').value;
+      const email = document.getElementById('form-email').value;
+      const message = document.getElementById('form-message').value;
+
+      const subject = encodeURIComponent(`Portfolio Inquiry / Project Collaboration from ${name}`);
+      const body = encodeURIComponent(`Hi Althaf,\n\n${message}\n\nFrom: ${name} (${email})`);
+      window.location.href = `mailto:althaf.ameer786@gmail.com?subject=${subject}&body=${body}`;
+
+      showToast('Opening default mail client...');
+      e.target.reset();
+    }
 
   </script>
 </body>
