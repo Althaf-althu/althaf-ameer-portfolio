@@ -449,6 +449,54 @@
     }
 
     // -------------------------------------------------------------
+    // 4. 3D MOTION TILT ON BUMBLE CARDS (Hero avatar remains static!)
+    // -------------------------------------------------------------
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      const tiltCards = document.querySelectorAll('.bumble-card');
+      tiltCards.forEach(card => {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+          const centerX = rect.width / 2;
+          const centerY = rect.height / 2;
+
+          const rotateX = ((y - centerY) / centerY) * -6; // subtle realistic tilt
+          const rotateY = ((x - centerX) / centerX) * 6;
+
+          card.style.transform = `perspective(1000px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) scale3d(1.015, 1.015, 1.015)`;
+          card.style.backgroundImage = `radial-gradient(circle 300px at ${x}px ${y}px, rgba(250, 149, 0, 0.12), transparent 70%)`;
+        });
+
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)';
+          card.style.backgroundImage = 'none';
+        });
+      });
+    }
+
+    // -------------------------------------------------------------
+    // 5. SCROLL ENTRANCE REVEAL (IntersectionObserver)
+    // -------------------------------------------------------------
+    const revealItems = document.querySelectorAll('.reveal-item');
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const delay = entry.target.getAttribute('data-delay') || 0;
+          setTimeout(() => {
+            entry.target.classList.add('is-revealed');
+          }, delay);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.1,
+      rootMargin: '0px 0px -40px 0px'
+    });
+
+    revealItems.forEach(item => revealObserver.observe(item));
+
+    // -------------------------------------------------------------
     // 6. STATIC HERO AVATAR
     // Pre-processed transparent PNG cutout is loaded directly via <img>
     // -------------------------------------------------------------
