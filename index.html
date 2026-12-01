@@ -212,6 +212,18 @@
   </div>
 
   <!-- ========================================================================= -->
+  <!-- 2. SCROLL READING PROGRESS BAR                                            -->
+  <!-- ========================================================================= -->
+  <div id="scroll-progress-bar" class="fixed top-0 left-0 h-[3px] bg-gradient-to-r from-[#FA9500] via-yellow-400 to-[#FA9500] z-[90] w-0 transition-all duration-75 ease-out shadow-[0_0_12px_#FA9500]"></div>
+
+  <!-- ========================================================================= -->
+  <!-- 4. FLOATING BACK TO TOP BUTTON                                            -->
+  <!-- ========================================================================= -->
+  <button id="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Back to top" class="fixed bottom-6 left-6 z-40 p-3.5 rounded-full bg-[#181820]/90 backdrop-blur-md border border-[#FA9500]/30 text-[#FA9500] shadow-[0_0_20px_rgba(0,0,0,0.6)] opacity-0 translate-y-6 pointer-events-none transition-all duration-300 hover:scale-110 hover:border-[#FA9500] group">
+    <i data-lucide="arrow-up" class="w-5 h-5 group-hover:-translate-y-0.5 transition-transform"></i>
+  </button>
+
+  <!-- ========================================================================= -->
   <!-- JAVASCRIPT: PRELOADER, 3D TILT, BLACK DOT CURSOR, REVEAL & AVATAR         -->
   <!-- ========================================================================= -->
   <script>
@@ -247,6 +259,27 @@
         loaderBar.style.width = currentProgress + '%';
       }
     }, 45);
+
+    // -------------------------------------------------------------
+    // 2. SCROLL READING PROGRESS & BACK TO TOP BUTTON
+    // -------------------------------------------------------------
+    const progressBar = document.getElementById('scroll-progress-bar');
+    const backToTopBtn = document.getElementById('back-to-top');
+
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const scrollPercent = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      progressBar.style.width = `${scrollPercent}%`;
+
+      if (scrollTop > 450) {
+        backToTopBtn.classList.remove('opacity-0', 'translate-y-6', 'pointer-events-none');
+        backToTopBtn.classList.add('opacity-100', 'translate-y-0');
+      } else {
+        backToTopBtn.classList.add('opacity-0', 'translate-y-6', 'pointer-events-none');
+        backToTopBtn.classList.remove('opacity-100', 'translate-y-0');
+      }
+    });
 
   </script>
 </body>
