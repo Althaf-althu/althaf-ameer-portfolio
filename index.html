@@ -182,6 +182,72 @@
 
 <body class="min-h-screen bg-[#0A0A0C] text-white flex flex-col antialiased selection:bg-[#FA9500] selection:text-[#0A0A0C]">
 
+  <!-- ========================================================================= -->
+  <!-- 1. SMOOTH PRELOADER CURTAIN                                              -->
+  <!-- ========================================================================= -->
+  <div id="preloader" class="fixed inset-0 z-[100] bg-[#0A0A0C] flex flex-col items-center justify-center transition-transform duration-700 ease-[cubic-bezier(0.77,0,0.175,1)]">
+    <div class="relative flex flex-col items-center space-y-6">
+      
+      <!-- Glowing Monogram Ring -->
+      <div class="relative w-20 h-20 rounded-2xl bg-[#121216] border border-[#FA9500]/40 flex items-center justify-center shadow-[0_0_35px_rgba(250,149,0,0.25)]">
+        <span class="font-editorial text-3xl font-black text-[#FA9500]">A</span>
+        <div class="absolute inset-0 rounded-2xl border-2 border-[#FA9500] animate-ping opacity-20 pointer-events-none"></div>
+      </div>
+      
+      <!-- Live Progress Percentage -->
+      <div class="flex items-baseline space-x-1 font-mono">
+        <span id="loader-percent" class="text-3xl font-bold text-white tracking-tight">0</span>
+        <span class="text-xs text-[#FA9500] font-bold">%</span>
+      </div>
 
+      <!-- Minimal Progress Bar Line -->
+      <div class="w-48 h-1 bg-white/10 rounded-full overflow-hidden">
+        <div id="loader-bar" class="h-full bg-gradient-to-r from-[#FA9500] to-yellow-300 w-0 transition-all duration-100 ease-out"></div>
+      </div>
+
+      <div class="text-[11px] font-tech uppercase tracking-[0.25em] text-neutral-400">
+        Initializing Portfolio • Althaf Ameer
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================= -->
+  <!-- JAVASCRIPT: PRELOADER, 3D TILT, BLACK DOT CURSOR, REVEAL & AVATAR         -->
+  <!-- ========================================================================= -->
+  <script>
+    // Initialize icons and year
+    lucide.createIcons();
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // -------------------------------------------------------------
+    // 1. SMOOTH PRELOADER LOGIC
+    // Counts from 0 to 100%, then slides curtain up smoothly
+    // -------------------------------------------------------------
+    const preloader = document.getElementById('preloader');
+    const loaderPercent = document.getElementById('loader-percent');
+    const loaderBar = document.getElementById('loader-bar');
+
+    let currentProgress = 0;
+    const progressInterval = setInterval(() => {
+      currentProgress += Math.floor(Math.random() * 12) + 6;
+      if (currentProgress >= 100) {
+        currentProgress = 100;
+        clearInterval(progressInterval);
+        loaderPercent.textContent = '100';
+        loaderBar.style.width = '100%';
+
+        setTimeout(() => {
+          preloader.style.transform = 'translateY(-100%)';
+          setTimeout(() => {
+            preloader.style.display = 'none';
+          }, 700);
+        }, 250);
+      } else {
+        loaderPercent.textContent = currentProgress;
+        loaderBar.style.width = currentProgress + '%';
+      }
+    }, 45);
+
+  </script>
 </body>
 </html>
