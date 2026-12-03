@@ -124,13 +124,11 @@
       animation: floatBadge 4.5s ease-in-out infinite;
     }
 
-    /* Bumblebee Dark Cards with 3D Tilt capability */
+    /* Bumblebee Dark Cards */
     .bumble-card {
       background: #121216;
       border: 1px solid rgba(250, 149, 0, 0.14);
-      transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.15s ease-out;
-      transform-style: preserve-3d;
-      will-change: transform;
+      transition: border-color 0.3s ease, box-shadow 0.3s ease;
     }
     .bumble-card:hover {
       border-color: rgba(250, 149, 0, 0.45);
@@ -386,7 +384,7 @@
       </p>
     </div>
 
-    <!-- Bento Grid with Entrance Reveal & 3D Tilt -->
+    <!-- Bento Grid with Entrance Reveal -->
     <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
       
       <!-- Core Journey & Mission Card -->
@@ -1595,7 +1593,7 @@ insights = groq_client.chat.completions.create(
   </div>
 
   <!-- ========================================================================= -->
-  <!-- JAVASCRIPT: PRELOADER, 3D TILT, BLACK DOT CURSOR, REVEAL & AVATAR         -->
+  <!-- JAVASCRIPT: PRELOADER, SPOTLIGHT, BLACK DOT CURSOR, REVEAL & AVATAR       -->
   <!-- ========================================================================= -->
   <script>
     // Initialize icons and year
