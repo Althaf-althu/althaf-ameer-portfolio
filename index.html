@@ -1675,27 +1675,20 @@ insights = groq_client.chat.completions.create(
     }
 
     // -------------------------------------------------------------
-    // 4. 3D MOTION TILT ON BUMBLE CARDS (Hero avatar remains static!)
+    // 4. AMBIENT SPOTLIGHT ON BUMBLE CARDS (No 3D tilt)
     // -------------------------------------------------------------
     if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
-      const tiltCards = document.querySelectorAll('.bumble-card');
-      tiltCards.forEach(card => {
+      const hoverCards = document.querySelectorAll('.bumble-card');
+      hoverCards.forEach(card => {
         card.addEventListener('mousemove', (e) => {
           const rect = card.getBoundingClientRect();
           const x = e.clientX - rect.left;
           const y = e.clientY - rect.top;
-          const centerX = rect.width / 2;
-          const centerY = rect.height / 2;
 
-          const rotateX = ((y - centerY) / centerY) * -6; // subtle realistic tilt
-          const rotateY = ((x - centerX) / centerX) * 6;
-
-          card.style.transform = `perspective(1000px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) scale3d(1.015, 1.015, 1.015)`;
           card.style.backgroundImage = `radial-gradient(circle 300px at ${x}px ${y}px, rgba(250, 149, 0, 0.12), transparent 70%)`;
         });
 
         card.addEventListener('mouseleave', () => {
-          card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)';
           card.style.backgroundImage = 'none';
         });
       });
