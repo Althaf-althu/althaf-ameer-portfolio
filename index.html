@@ -2121,6 +2121,14 @@ insights = groq_client.chat.completions.create(
       <!-- Layer 4: Foreground Busts & Walkers -->
       <div id="city-crowd-front" class="absolute inset-0 pointer-events-none z-30" data-parallax="1.35"></div>
 
+      <!-- Secret Batman Easter Egg Speech Bubble ("I am Batman.") -->
+      <div id="batman-speech-bubble" role="status" aria-live="polite" class="absolute z-50 px-3.5 py-2 rounded-xl whitespace-nowrap">
+        <div class="flex items-center gap-1.5">
+          <span class="w-1.5 h-1.5 rounded-full bg-[#FA9500]"></span>
+          <span class="font-sans text-xs sm:text-sm font-black tracking-tight text-white">I am Batman.</span>
+        </div>
+      </div>
+
     </div>
   </section>
 
@@ -2489,7 +2497,7 @@ RECOGNITION, HONORS & CERTIFICATIONS
       if (!midContainer || !frontContainer) return;
 
       const midCast = [
-        { left: '1%', h: '48%', src: 'assets/crowd_1.png', flip: false, sway: 4.5, delay: 0.1 },
+        { id: 'easter-egg-batman-man', left: '1%', h: '48%', src: 'assets/crowd_1.png', flip: false, sway: 4.5, delay: 0.1 },
         { left: '9%', h: '50%', src: 'assets/crowd_2.png', flip: false, sway: 5.1, delay: 0.6 },
         { left: '17%', h: '47%', src: 'assets/crowd_3.png', flip: false, sway: 4.8, delay: 1.1 },
         { left: '25%', h: '51%', src: 'assets/crowd_4.png', flip: false, sway: 5.4, delay: 0.3 },
@@ -2512,7 +2520,9 @@ RECOGNITION, HONORS & CERTIFICATIONS
 
       function createSpriteEl(char, isFront) {
         const wrap = document.createElement('div');
-        wrap.className = `crowd-idle-sway absolute bottom-0 pointer-events-none ${isFront ? 'drop-shadow-[0_6px_14px_rgba(10,10,12,0.12)]' : 'opacity-90'}`;
+        const isBatmanHost = Boolean(char.id);
+        if (isBatmanHost) wrap.id = char.id;
+        wrap.className = `crowd-idle-sway absolute bottom-0 ${isBatmanHost ? 'pointer-events-auto cursor-pointer opacity-100' : 'pointer-events-none'} ${isFront ? 'drop-shadow-[0_6px_14px_rgba(10,10,12,0.12)]' : (isBatmanHost ? '' : 'opacity-90')}`;
         wrap.style.left = char.left;
         wrap.style.height = char.h;
         wrap.style.setProperty('--sway-dur', `${char.sway}s`);
@@ -2520,12 +2530,32 @@ RECOGNITION, HONORS & CERTIFICATIONS
 
         const img = document.createElement('img');
         img.src = char.src;
-        img.alt = 'Refined comic ink character';
+        img.alt = isBatmanHost ? 'Gentleman in glasses' : 'Refined comic ink character';
         img.loading = 'lazy';
         img.className = 'h-full w-auto object-contain object-bottom select-none';
         if (char.flip) img.style.transform = 'scaleX(-1)';
 
         wrap.appendChild(img);
+
+        // Attach precision comic Batman cowl SVG over the gentleman (crowd_1.png = 246x330)
+        if (isBatmanHost) {
+          const cowlSvg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+          cowlSvg.setAttribute('id', 'batman-cowl-svg');
+          cowlSvg.setAttribute('viewBox', '0 0 246 330');
+          cowlSvg.setAttribute('class', 'absolute inset-0 w-full h-full overflow-visible pointer-events-none');
+          cowlSvg.setAttribute('aria-hidden', 'true');
+          cowlSvg.innerHTML = `
+            <!-- Batman Cowl covering hair, crown, temples, both human ears, glasses & eyes -->
+            <path d="M 88,16 L 87,-30 L 106,8 Q 134,1 162,8 L 180,-30 L 180,16 Q 189,54 188,97 Q 182,107 173,104 L 160,94 Q 148,91 143,92 L 134,103 L 125,92 Q 120,91 108,94 L 94,104 Q 84,107 79,97 Q 78,54 88,16 Z" fill="#0A0A0C" stroke="#0A0A0C" stroke-width="1.5" stroke-linejoin="round" />
+            <!-- Comic white brow creases -->
+            <path d="M 96,62 L 126,69 M 172,62 L 142,69" fill="none" stroke="rgba(255,255,255,0.85)" stroke-width="2" stroke-linecap="round" />
+            <!-- Piercing white Batman cowl eyes -->
+            <polygon points="101,70 125,76 122,81 104,79" fill="#FFFFFF" />
+            <polygon points="167,70 143,76 146,81 164,79" fill="#FFFFFF" />
+          `;
+          wrap.appendChild(cowlSvg);
+        }
+
         return wrap;
       }
 
@@ -2663,6 +2693,52 @@ RECOGNITION, HONORS & CERTIFICATIONS
       });
     }
     initAlthafGreetingBubble();
+
+    // -------------------------------------------------------------
+    // 16. SECRET BATMAN EASTER EGG (Click the elder gentleman on left)
+    // Snaps a Batman cowl over his eyes & ears and pops up "I am Batman."
+    // -------------------------------------------------------------
+    function initBatmanEasterEgg() {
+      const batmanHost = document.getElementById('easter-egg-batman-man');
+      const bubble = document.getElementById('batman-speech-bubble');
+      const panorama = document.getElementById('city-panorama');
+      const dot = document.getElementById('cursor-dot');
+      if (!batmanHost || !bubble || !panorama) return;
+
+      function positionBatmanBubble() {
+        const panoRect = panorama.getBoundingClientRect();
+        const hostRect = batmanHost.getBoundingClientRect();
+        const leftPx = (hostRect.left - panoRect.left) + (hostRect.width * 0.78);
+        const bottomPx = (panoRect.bottom - hostRect.top) - (hostRect.height * 0.36);
+        bubble.style.left = `${Math.max(12, leftPx)}px`;
+        bubble.style.bottom = `${Math.max(24, bottomPx)}px`;
+      }
+
+      batmanHost.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const active = batmanHost.classList.toggle('is-batman');
+        if (active) {
+          positionBatmanBubble();
+          bubble.classList.add('batman-visible');
+        } else {
+          bubble.classList.remove('batman-visible');
+        }
+      });
+
+      batmanHost.addEventListener('mouseenter', () => {
+        if (dot) dot.classList.add('cursor-hover');
+      });
+      batmanHost.addEventListener('mouseleave', () => {
+        if (dot) dot.classList.remove('cursor-hover');
+      });
+
+      window.addEventListener('resize', () => {
+        if (batmanHost.classList.contains('is-batman')) {
+          positionBatmanBubble();
+        }
+      });
+    }
+    initBatmanEasterEgg();
   </script>
 </body>
 
