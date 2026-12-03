@@ -895,461 +895,690 @@
   <!-- ========================================================================= -->
   <section id="projects" class="relative z-10 py-24 px-6 sm:px-12 max-w-6xl mx-auto border-t border-white/[0.08]">
 
-    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16 reveal-item">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 reveal-item">
       <div class="space-y-3">
         <div class="flex items-center gap-2">
           <span class="w-3 h-3 rounded-full bg-[#FA9500] shadow-[0_0_12px_#FA9500]"></span>
-          <span class="font-tech text-xs uppercase tracking-[0.25em] text-[#FA9500] font-bold">02 / SELECTED
+          <span class="font-tech text-xs uppercase tracking-[0.25em] text-[#FA9500] font-bold">03 / SELECTED
             PROJECTS</span>
         </div>
         <h2 class="font-editorial italic font-black text-3xl sm:text-5xl tracking-tight text-white">
           Featured Engineering Work
         </h2>
-        <p class="font-sans text-neutral-400 text-base max-w-xl leading-relaxed">
-          Production AI systems, agentic workflow orchestration, threat intelligence, and RAG architectures.
+        <p class="font-sans text-neutral-400 text-base max-w-2xl leading-relaxed">
+          Applied AI systems, agentic DAG orchestration, industrial predictive maintenance, threat intelligence, RAG
+          pipelines, and full-stack analytics applications.
         </p>
       </div>
 
       <a href="https://github.com/Althaf-althu" target="_blank"
         class="px-5 py-2.5 rounded-full border border-white/20 hover:border-[#FA9500] text-xs font-sans font-bold uppercase tracking-wider text-neutral-300 hover:text-[#FA9500] transition-colors flex items-center gap-2 shrink-0 self-start md:self-end">
-        <span>View GitHub Archive</span>
+        <span>GitHub Repositories (15)</span>
         <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
       </a>
     </div>
 
-    <!-- Selected Projects Stack with 3D Motion and Entrance Reveal -->
     <div class="space-y-8">
 
-      <!-- Project 1: Autonomous AI Workflow Orchestration Platform -->
-      <div class="bumble-card p-8 sm:p-12 rounded-3xl relative overflow-hidden group reveal-item" data-delay="100">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <!-- PROJECT 1: Autonomous AI Workflow Orchestration Platform -->
+      <div class="bumble-card p-8 sm:p-10 rounded-3xl relative overflow-hidden group reveal-item" data-delay="80">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
 
-          <div class="lg:col-span-7 space-y-5">
-            <div class="flex flex-wrap items-center gap-2.5">
+          <div class="lg:col-span-7 space-y-4">
+            <div class="flex flex-wrap items-center gap-2">
+              <span
+                class="px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-[11px] font-mono text-emerald-400 font-semibold">Status:
+                Completed / Active Prototype</span>
               <span
                 class="px-3 py-1 rounded-full bg-[#FA9500]/10 border border-[#FA9500]/30 text-[11px] font-mono text-[#FA9500] font-semibold">Agentic
-                AI & Autonomy</span>
+                AI &amp; Orchestration</span>
               <span
-                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Workflow
-                DAG</span>
-              <span
-                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Human-in-the-Loop</span>
-            </div>
-
-            <h3
-              class="font-editorial text-2xl sm:text-3xl font-bold text-white group-hover:text-[#FA9500] transition-colors">
-              Autonomous AI Workflow Orchestration Platform
-            </h3>
-
-            <p class="font-sans text-neutral-300 text-sm sm:text-base leading-relaxed">
-              An AI-powered workflow orchestration system designed to translate natural-language objectives into
-              executable workflows, with task dependencies, execution monitoring, and human approval controls.
-            </p>
-
-            <div class="grid grid-cols-3 gap-4 pt-2 border-t border-white/[0.08]">
-              <div>
-                <div class="font-editorial text-xl font-bold text-[#FA9500]">NL → DAG</div>
-                <div class="text-[11px] font-tech text-neutral-400 uppercase">Auto Generation</div>
-              </div>
-              <div>
-                <div class="font-editorial text-xl font-bold text-[#FA9500]">Strict</div>
-                <div class="text-[11px] font-tech text-neutral-400 uppercase">Approval Controls</div>
-              </div>
-              <div>
-                <div class="font-editorial text-xl font-bold text-[#FA9500]">Real-Time</div>
-                <div class="text-[11px] font-tech text-neutral-400 uppercase">State Monitoring</div>
-              </div>
-            </div>
-
-            <div class="flex items-center gap-4 pt-2">
-              <a href="https://github.com/Althaf-althu" target="_blank"
-                class="px-6 py-2.5 rounded-full bg-[#FA9500] text-[#0A0A0C] font-sans font-bold text-xs uppercase tracking-wider hover:bg-orange-400 transition-colors flex items-center gap-2">
-                <span>View Repository</span>
-                <i data-lucide="github" class="w-4 h-4"></i>
-              </a>
-            </div>
-          </div>
-
-          <div
-            class="lg:col-span-5 p-6 rounded-2xl bg-black/70 border border-white/10 font-mono text-xs text-neutral-300 space-y-3">
-            <div class="flex items-center justify-between text-neutral-500 pb-2 border-b border-white/5">
-              <span>orchestration_engine.py</span>
-              <span class="text-[#FA9500]">● agentic</span>
-            </div>
-            <pre class="text-neutral-400 overflow-x-auto text-[11px] leading-relaxed"><code><span class="text-[#FA9500]">class</span> <span class="text-white">WorkflowOrchestrator</span>:
-    <span class="text-[#FA9500]">def</span> parse_objective(self, natural_prompt):
-        dag = agent.synthesize_task_graph(natural_prompt)
-        <span class="text-[#FA9500]">return</span> dag.validate_dependencies()
-
-    <span class="text-[#FA9500]">def</span> execute_with_approval(self, task_id):
-        <span class="text-[#FA9500]">if</span> requires_human_clearance(task_id):
-            await_operator_confirmation()
-        run_worker_node(task_id)</code></pre>
-          </div>
-
-        </div>
-      </div>
-
-      <!-- Project 2: TRINETRA — Cyber Threat Intelligence -->
-      <div class="bumble-card p-8 sm:p-12 rounded-3xl relative overflow-hidden group reveal-item" data-delay="200">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-
-          <div class="lg:col-span-7 space-y-5">
-            <div class="flex flex-wrap items-center gap-2.5">
-              <span
-                class="px-3 py-1 rounded-full bg-[#FA9500]/10 border border-[#FA9500]/30 text-[11px] font-mono text-[#FA9500] font-semibold">Cybersecurity
-                Intelligence</span>
-              <span
-                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">MITRE
-                ATT&CK</span>
-              <span
-                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Hackathon
+                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Individual
                 Project</span>
             </div>
 
             <h3
               class="font-editorial text-2xl sm:text-3xl font-bold text-white group-hover:text-[#FA9500] transition-colors">
-              TRINETRA — Cyber Threat Intelligence Platform
+              01. Autonomous AI Workflow Orchestration Platform
             </h3>
 
-            <p class="font-sans text-neutral-300 text-sm sm:text-base leading-relaxed">
-              A threat intelligence and cybersecurity platform exploring MITRE ATT&CK mapping, IOC analysis, attack-flow
-              generation, and AI-assisted threat investigation developed through collaborative hackathon engineering.
+            <p class="text-xs font-mono text-neutral-400">
+              <strong class="text-neutral-200">Problem:</strong> Translating open-ended user prompts into reliable,
+              auditable multi-step execution without silent cyclic failures or unchecked autonomous actions.
             </p>
 
-            <div class="grid grid-cols-3 gap-4 pt-2 border-t border-white/[0.08]">
-              <div>
-                <div class="font-editorial text-xl font-bold text-[#FA9500]">MITRE</div>
-                <div class="text-[11px] font-tech text-neutral-400 uppercase">ATT&CK Mapping</div>
+            <p class="font-sans text-neutral-300 text-sm sm:text-base leading-relaxed">
+              An autonomous AI workflow orchestration platform that transforms natural-language objectives into
+              structured, executable Directed Acyclic Graphs (DAGs). Explores LLM task decomposition, Kahn&apos;s
+              algorithm dependency validation, SSE execution monitoring, automatic retries, and explicit
+              human-in-the-loop approval gates before sensitive operations run.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1 text-xs text-neutral-300">
+              <div class="p-3 rounded-xl bg-black/40 border border-white/[0.06] space-y-1">
+                <div class="font-tech uppercase tracking-wider text-[10px] text-[#FA9500]">Core Components</div>
+                <p>OpenRouter LLM planner, Kahn&apos;s DAG cycle validator, async FastAPI runner, HITL gates, immutable
+                  AuditLog, React Flow + Dagre canvas.</p>
               </div>
-              <div>
-                <div class="font-editorial text-xl font-bold text-[#FA9500]">IOC</div>
-                <div class="text-[11px] font-tech text-neutral-400 uppercase">Telemetry Parsing</div>
-              </div>
-              <div>
-                <div class="font-editorial text-xl font-bold text-[#FA9500]">Attack Flow</div>
-                <div class="text-[11px] font-tech text-neutral-400 uppercase">Graph Synthesis</div>
+              <div class="p-3 rounded-xl bg-black/40 border border-white/[0.06] space-y-1">
+                <div class="font-tech uppercase tracking-wider text-[10px] text-[#FA9500]">My Contribution</div>
+                <p>End-to-end architecture design, FastAPI + SQLAlchemy async backend, SSE event streaming, DAG
+                  validator, and interactive React Flow UI.</p>
               </div>
             </div>
 
-            <div class="flex items-center gap-4 pt-2">
-              <a href="https://github.com/Althaf-althu" target="_blank"
-                class="px-6 py-2.5 rounded-full bg-[#FA9500] text-[#0A0A0C] font-sans font-bold text-xs uppercase tracking-wider hover:bg-orange-400 transition-colors flex items-center gap-2">
-                <span>View Threat Engine</span>
-                <i data-lucide="shield" class="w-4 h-4"></i>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">FastAPI</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">SQLAlchemy Async</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">OpenRouter LLMs</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">React + TypeScript</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">React Flow</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">SSE</span>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+              <a href="https://github.com/Althaf-althu/Autonomous-AI-Based-Workflow-Orchestration-Platform"
+                target="_blank"
+                class="px-5 py-2.5 rounded-full bg-[#FA9500] text-[#0A0A0C] font-sans font-bold text-xs uppercase tracking-wider hover:bg-orange-400 transition-colors flex items-center gap-2">
+                <span>View Repository</span>
+                <i data-lucide="github" class="w-4 h-4"></i>
               </a>
+              <button type="button" onclick="openCaseStudy('orchestration')"
+                class="px-5 py-2.5 rounded-full border border-white/20 hover:border-[#FA9500] text-xs font-sans font-bold uppercase tracking-wider text-neutral-200 hover:text-[#FA9500] transition-colors flex items-center gap-2">
+                <span>Read Case Study</span>
+                <i data-lucide="layers" class="w-3.5 h-3.5"></i>
+              </button>
             </div>
           </div>
 
-          <div class="lg:col-span-5 p-6 rounded-2xl bg-black/70 border border-white/10 space-y-3">
-            <div class="text-xs font-tech text-[#FA9500] uppercase tracking-wider">Threat Investigation Pipeline</div>
-            <div class="space-y-2 text-xs font-mono text-neutral-300">
-              <div class="p-2.5 rounded-lg bg-white/5 flex justify-between">
-                <span>IOC Harvester & Ingestion</span>
-                <span class="text-emerald-400">STIX / TAXII</span>
+          <!-- Architecture Flow Card -->
+          <div class="lg:col-span-5 p-6 rounded-2xl bg-black/75 border border-white/10 space-y-4 font-mono text-xs">
+            <div class="flex items-center justify-between text-neutral-400 pb-2 border-b border-white/[0.08]">
+              <span class="text-[11px] uppercase tracking-wider text-[#FA9500]">Implemented Execution Pipeline</span>
+              <span class="text-[10px] text-emerald-400">● DAG Verified</span>
+            </div>
+            <div class="space-y-2 text-[11px]">
+              <div class="p-2.5 rounded-lg bg-white/[0.04] border border-white/5 flex items-center justify-between">
+                <span class="text-white">1. User Objective</span>
+                <span class="text-neutral-400">Natural-language input</span>
               </div>
-              <div class="p-2.5 rounded-lg bg-white/5 flex justify-between">
-                <span>MITRE Technique Correlator</span>
-                <span class="text-[#FA9500]">Matrix v14</span>
+              <div class="text-center text-[#FA9500] text-[10px]">↓</div>
+              <div class="p-2.5 rounded-lg bg-white/[0.04] border border-white/5 flex items-center justify-between">
+                <span class="text-white">2. LLM Planner &amp; Task DAG</span>
+                <span class="text-neutral-400">OpenRouter structured plan</span>
               </div>
-              <div class="p-2.5 rounded-lg bg-white/5 flex justify-between">
-                <span>Attack Flow Reconstruction</span>
-                <span class="text-emerald-400">Automated</span>
+              <div class="text-center text-[#FA9500] text-[10px]">↓</div>
+              <div class="p-2.5 rounded-lg bg-white/[0.04] border border-white/5 flex items-center justify-between">
+                <span class="text-white">3. Dependency Validator</span>
+                <span class="text-neutral-400">Kahn&apos;s cycle check</span>
               </div>
+              <div class="text-center text-[#FA9500] text-[10px]">↓</div>
+              <div class="p-2.5 rounded-lg bg-white/[0.04] border border-white/5 flex items-center justify-between">
+                <span class="text-white">4. Worker Agents &amp; HITL Gate</span>
+                <span class="text-neutral-400">Approval + Retry</span>
+              </div>
+              <div class="text-center text-[#FA9500] text-[10px]">↓</div>
+              <div class="p-2.5 rounded-lg bg-[#FA9500]/10 border border-[#FA9500]/30 flex items-center justify-between">
+                <span class="text-[#FA9500] font-semibold">5. Execution Results &amp; AuditLog</span>
+                <span class="text-neutral-300">Live SSE stream</span>
+              </div>
+            </div>
+            <div class="pt-2 border-t border-white/[0.06] text-[10px] text-neutral-400">
+              <strong class="text-neutral-300">Planned Extensions:</strong> Pluggable external SaaS tool connectors &amp;
+              multi-tenant RBAC.
             </div>
           </div>
 
         </div>
       </div>
 
-      <!-- Project 3: RAG-Based Document Intelligence -->
-      <div class="bumble-card p-8 sm:p-12 rounded-3xl relative overflow-hidden group reveal-item" data-delay="300">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <!-- PROJECT 2: Smart Factory AI (HIGH PROMINENCE FLAGSHIP PROTOTYPE) -->
+      <div
+        class="bumble-card p-8 sm:p-10 rounded-3xl relative overflow-hidden group reveal-item border-[#FA9500]/45 bg-gradient-to-br from-[#FA9500]/[0.07] via-black/60 to-black/80"
+        data-delay="120">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
 
-          <div class="lg:col-span-7 space-y-5">
-            <div class="flex flex-wrap items-center gap-2.5">
+          <div class="lg:col-span-7 space-y-4">
+            <div class="flex flex-wrap items-center gap-2">
               <span
-                class="px-3 py-1 rounded-full bg-[#FA9500]/10 border border-[#FA9500]/30 text-[11px] font-mono text-[#FA9500] font-semibold">Generative
-                AI</span>
+                class="px-3 py-1 rounded-full bg-[#FA9500] text-[#0A0A0C] text-[11px] font-mono font-black flex items-center gap-1.5">
+                <i data-lucide="cpu" class="w-3.5 h-3.5"></i>
+                <span>Key Applied AI Architecture</span>
+              </span>
               <span
-                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Vector
-                Embeddings</span>
+                class="px-3 py-1 rounded-full bg-amber-500/10 border border-amber-400/30 text-[11px] font-mono text-amber-300 font-semibold">Status:
+                Prototype</span>
               <span
-                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Semantic
-                Search</span>
+                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Industrial
+                Anomaly &amp; XAI</span>
             </div>
 
             <h3
               class="font-editorial text-2xl sm:text-3xl font-bold text-white group-hover:text-[#FA9500] transition-colors">
-              RAG-Based Document Intelligence System
+              02. Smart Factory AI – Universal Predictive Maintenance Framework
             </h3>
 
-            <p class="font-sans text-neutral-300 text-sm sm:text-base leading-relaxed">
-              A high-precision document question-answering application that combines PDF ingestion, vector embeddings,
-              semantic retrieval, and language models to provide context-aware, verifiable responses without
-              hallucinations.
+            <p class="text-xs font-mono text-neutral-400">
+              <strong class="text-neutral-200">Problem:</strong> Industrial machines produce heterogeneous sensor
+              units and operating scales, making single-threshold alerting unreliable when detecting early abnormal
+              behaviour across varied equipment.
             </p>
 
-            <div class="grid grid-cols-3 gap-4 pt-2 border-t border-white/[0.08]">
-              <div>
-                <div class="font-editorial text-xl font-bold text-[#FA9500]">Cosine</div>
-                <div class="text-[11px] font-tech text-neutral-400 uppercase">Vector Ranking</div>
+            <p class="font-sans text-neutral-300 text-sm sm:text-base leading-relaxed">
+              A universal predictive maintenance framework designed to help industrial technicians detect abnormal machine
+              behaviour through multi-sensor time-series analysis. Built around a Temporal Attention Masked Autoencoder
+              (T-MAE) trained on healthy operational data, it flags deviations via reconstruction error, includes a unit
+              calibration and normalization pipeline, surfaces explainable AI sensor contributions, and provides an
+              AI-assisted maintenance guidance layer.
+            </p>
+
+            <div class="p-3.5 rounded-xl bg-black/55 border border-amber-500/25 text-xs text-neutral-300 leading-relaxed">
+              <strong class="text-[#FA9500]">Engineering Scope Note:</strong> Anomaly detection identifies deviations
+              from learned healthy sensor distributions and ranks contributing sensors via XAI, but <strong>does not by
+                itself prove physical root cause or guarantee exact time-to-failure</strong>. Remaining Useful Life
+              (RUL) estimation is separated as a distinct experimental post-processing track.
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-neutral-300">
+              <div class="p-3 rounded-xl bg-black/40 border border-white/[0.06] space-y-1">
+                <div class="font-tech uppercase tracking-wider text-[10px] text-[#FA9500]">Core Components</div>
+                <p>Data validation &amp; unit calibration, normalization workflow, T-MAE anomaly scorer, sensor
+                  attribution layer, technician guidance UI.</p>
               </div>
-              <div>
-                <div class="font-editorial text-xl font-bold text-[#FA9500]">0%</div>
-                <div class="text-[11px] font-tech text-neutral-400 uppercase">Hallucination Grounding</div>
-              </div>
-              <div>
-                <div class="font-editorial text-xl font-bold text-[#FA9500]">Multi-Doc</div>
-                <div class="text-[11px] font-tech text-neutral-400 uppercase">PDF Chunking</div>
+              <div class="p-3 rounded-xl bg-black/40 border border-white/[0.06] space-y-1">
+                <div class="font-tech uppercase tracking-wider text-[10px] text-[#FA9500]">Engineering Focus</div>
+                <p>Predictive Maintenance, Temporal Autoencoders, Sensor Calibration, Explainable AI &amp; Applied AI
+                  Architecture.</p>
               </div>
             </div>
 
-            <div class="flex items-center gap-4 pt-2">
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">PyTorch (T-MAE)</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">Python</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">NumPy / Pandas</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">Explainable AI</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">Unit Calibration</span>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 pt-2">
               <a href="https://github.com/Althaf-althu" target="_blank"
-                class="px-6 py-2.5 rounded-full bg-[#FA9500] text-[#0A0A0C] font-sans font-bold text-xs uppercase tracking-wider hover:bg-orange-400 transition-colors flex items-center gap-2">
-                <span>View Architecture</span>
-                <i data-lucide="file-text" class="w-4 h-4"></i>
+                class="px-5 py-2.5 rounded-full bg-[#FA9500] text-[#0A0A0C] font-sans font-bold text-xs uppercase tracking-wider hover:bg-orange-400 transition-colors flex items-center gap-2">
+                <span>GitHub Profile</span>
+                <i data-lucide="github" class="w-4 h-4"></i>
               </a>
+              <button type="button" onclick="openCaseStudy('smart-factory')"
+                class="px-5 py-2.5 rounded-full border border-[#FA9500]/50 hover:border-[#FA9500] text-xs font-sans font-bold uppercase tracking-wider text-[#FA9500] transition-colors flex items-center gap-2">
+                <span>Inspect Full Architecture</span>
+                <i data-lucide="layers" class="w-3.5 h-3.5"></i>
+              </button>
             </div>
           </div>
 
-          <div
-            class="lg:col-span-5 p-6 rounded-2xl bg-black/70 border border-white/10 font-mono text-xs text-neutral-300 space-y-3">
-            <div class="flex items-center justify-between text-neutral-500 pb-2 border-b border-white/5">
-              <span>rag_pipeline.py</span>
-              <span class="text-emerald-400">● embeddings</span>
+          <!-- Dual Pipeline Diagram: Anomaly Detection + Separate RUL Track -->
+          <div class="lg:col-span-5 p-6 rounded-2xl bg-black/80 border border-[#FA9500]/30 space-y-4 font-mono text-xs">
+            <div class="flex items-center justify-between text-neutral-400 pb-2 border-b border-white/[0.08]">
+              <span class="text-[11px] uppercase tracking-wider text-[#FA9500]">System Pipeline Architecture</span>
+              <span class="text-[10px] text-amber-300">Prototype</span>
             </div>
-            <pre class="text-neutral-400 overflow-x-auto text-[11px] leading-relaxed"><code>chunks = text_splitter.split_documents(docs)
-embeddings = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
-vector_store = FAISS.from_documents(chunks, embeddings)
 
-retriever = vector_store.as_retriever(search_kwargs={"k": 4})
-qa_chain = RetrievalQA.from_chain_type(
-    llm=chat_model,
-    chain_type="stuff",
-    retriever=retriever
-)</code></pre>
+            <div class="space-y-1.5 text-[11px]">
+              <div class="text-[10px] uppercase tracking-wider text-neutral-400 mb-1">A. Primary Anomaly Detection Flow</div>
+              <div class="p-2 rounded-lg bg-white/[0.04] border border-white/5 text-neutral-200">
+                Sensor Data → Validation → Preprocessing
+              </div>
+              <div class="text-center text-[#FA9500] text-[10px]">↓</div>
+              <div class="p-2 rounded-lg bg-white/[0.04] border border-white/5 text-neutral-200">
+                Unit Conversion → Normalization
+              </div>
+              <div class="text-center text-[#FA9500] text-[10px]">↓</div>
+              <div class="p-2 rounded-lg bg-[#FA9500]/10 border border-[#FA9500]/30 text-white">
+                T-MAE Model → Reconstruction Error → Anomaly Flag
+              </div>
+              <div class="text-center text-[#FA9500] text-[10px]">↓</div>
+              <div class="p-2 rounded-lg bg-white/[0.04] border border-white/5 text-neutral-200">
+                Sensor Attribution (XAI) → Maintenance Guidance
+              </div>
+            </div>
+
+            <div class="pt-3 border-t border-white/[0.08] space-y-1.5 text-[11px]">
+              <div class="text-[10px] uppercase tracking-wider text-amber-300">B. Separate Post-Processing Track</div>
+              <div class="p-2.5 rounded-lg bg-amber-500/[0.06] border border-amber-400/20 text-neutral-300">
+                Health Trend Modeling → Experimental RUL Estimation <span class="text-amber-300">(Planned / Separate from
+                  Anomaly Flagging)</span>
+              </div>
+            </div>
           </div>
 
         </div>
       </div>
 
-      <!-- Project 4: MediCascade — AI Disease Prediction (Award Winner) -->
-      <div class="bumble-card p-8 sm:p-12 rounded-3xl relative overflow-hidden group reveal-item" data-delay="100">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <!-- PROJECT 3: TRINETRA — Cyber Threat Intelligence Platform -->
+      <div class="bumble-card p-8 sm:p-10 rounded-3xl relative overflow-hidden group reveal-item" data-delay="140">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
 
-          <div class="lg:col-span-7 space-y-5">
-            <div class="flex flex-wrap items-center gap-2.5">
+          <div class="lg:col-span-7 space-y-4">
+            <div class="flex flex-wrap items-center gap-2">
+              <span
+                class="px-3 py-1 rounded-full bg-blue-500/10 border border-blue-400/30 text-[11px] font-mono text-blue-300 font-semibold">Collaborative
+                Hackathon Project (Team WeBugz)</span>
+              <span
+                class="px-3 py-1 rounded-full bg-[#FA9500]/10 border border-[#FA9500]/30 text-[11px] font-mono text-[#FA9500] font-semibold">Cyber
+                Threat Intelligence</span>
+              <span
+                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Vyuham&apos;26
+                Agent Forge</span>
+            </div>
+
+            <h3
+              class="font-editorial text-2xl sm:text-3xl font-bold text-white group-hover:text-[#FA9500] transition-colors">
+              03. TRINETRA – Cyber Threat Intelligence Platform
+            </h3>
+
+            <p class="text-xs font-mono text-neutral-400">
+              <strong class="text-neutral-200">Problem:</strong> Security analysts process unstructured threat reports
+              where standard LLM extractors risk inventing MITRE ATT&amp;CK technique IDs without evidence.
+            </p>
+
+            <p class="font-sans text-neutral-300 text-sm sm:text-base leading-relaxed">
+              A collaborative hackathon workstation (Team WeBugz) combining defang-aware IOC extraction, MITRE
+              ATT&amp;CK v20 mapping with quote-grounded verification, automated attack-flow visualization, disruption
+              simulation, D3FEND countermeasures, and Sigma rule / STIX 2.1 bundle export.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-neutral-300">
+              <div class="p-3 rounded-xl bg-black/40 border border-white/[0.06] space-y-1">
+                <div class="font-tech uppercase tracking-wider text-[10px] text-[#FA9500]">Core Components</div>
+                <p>IOC defang parser, quote-grounded LLM verifier, MITRE ATT&amp;CK v20 &amp; D3FEND mapper, attack
+                  graph canvas, STIX 2.1 / Sigma exporter.</p>
+              </div>
+              <div class="p-3 rounded-xl bg-black/40 border border-white/[0.06] space-y-1">
+                <div class="font-tech uppercase tracking-wider text-[10px] text-[#FA9500]">Individual Contribution</div>
+                <p>Contributed within Team WeBugz to AI threat analysis pipeline logic, MITRE ATT&amp;CK mapping
+                  integration, and frontend investigation workflow.</p>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">Next.js</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">FastAPI</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">Python 3.11+</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">MITRE ATT&amp;CK v20</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">STIX 2.1 &amp; Sigma</span>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+              <a href="https://github.com/Althaf-althu/WEBUGZ_VYUHAM26" target="_blank"
+                class="px-5 py-2.5 rounded-full bg-[#FA9500] text-[#0A0A0C] font-sans font-bold text-xs uppercase tracking-wider hover:bg-orange-400 transition-colors flex items-center gap-2">
+                <span>View Repository</span>
+                <i data-lucide="shield" class="w-4 h-4"></i>
+              </a>
+              <button type="button" onclick="openCaseStudy('trinetra')"
+                class="px-5 py-2.5 rounded-full border border-white/20 hover:border-[#FA9500] text-xs font-sans font-bold uppercase tracking-wider text-neutral-200 hover:text-[#FA9500] transition-colors flex items-center gap-2">
+                <span>Read Case Study</span>
+                <i data-lucide="layers" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 p-6 rounded-2xl bg-black/75 border border-white/10 space-y-3 font-mono text-xs">
+            <div class="flex items-center justify-between text-neutral-400 pb-2 border-b border-white/[0.08]">
+              <span class="text-[11px] uppercase tracking-wider text-[#FA9500]">Threat Analysis Pipeline</span>
+              <span class="text-[10px] text-blue-300">Quote-Grounded</span>
+            </div>
+            <div class="space-y-2 text-[11px] text-neutral-300">
+              <div class="p-2.5 rounded-lg bg-white/[0.04] flex justify-between">
+                <span>Raw Threat Advisory / IOCs</span>
+                <span class="text-neutral-400">Defang Parser</span>
+              </div>
+              <div class="p-2.5 rounded-lg bg-white/[0.04] flex justify-between">
+                <span>MITRE ATT&amp;CK v20 Correlator</span>
+                <span class="text-[#FA9500]">Quote Check</span>
+              </div>
+              <div class="p-2.5 rounded-lg bg-white/[0.04] flex justify-between">
+                <span>Attack Flow + Choke Points</span>
+                <span class="text-emerald-400">Graph View</span>
+              </div>
+              <div class="p-2.5 rounded-lg bg-white/[0.04] flex justify-between">
+                <span>D3FEND + Sigma + STIX 2.1</span>
+                <span class="text-neutral-400">Export Bundle</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- PROJECT 4: RAG-Based Document Intelligence System -->
+      <div class="bumble-card p-8 sm:p-10 rounded-3xl relative overflow-hidden group reveal-item" data-delay="160">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+          <div class="lg:col-span-7 space-y-4">
+            <div class="flex flex-wrap items-center gap-2">
+              <span
+                class="px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-[11px] font-mono text-emerald-400 font-semibold">Status:
+                Completed</span>
+              <span
+                class="px-3 py-1 rounded-full bg-[#FA9500]/10 border border-[#FA9500]/30 text-[11px] font-mono text-[#FA9500] font-semibold">Retrieval-Augmented
+                Generation</span>
+              <span
+                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Individual
+                Project</span>
+            </div>
+
+            <h3
+              class="font-editorial text-2xl sm:text-3xl font-bold text-white group-hover:text-[#FA9500] transition-colors">
+              04. RAG-Based Document Intelligence System
+            </h3>
+
+            <p class="text-xs font-mono text-neutral-400">
+              <strong class="text-neutral-200">Problem:</strong> General-purpose LLMs lack access to private PDF
+              documents and produce ungrounded answers when queried outside parametric knowledge.
+            </p>
+
+            <p class="font-sans text-neutral-300 text-sm sm:text-base leading-relaxed">
+              An end-to-end document question-answering system that parses uploaded PDFs, generates dense embeddings with
+              Sentence Transformers, indexes document chunks inside ChromaDB for semantic retrieval, and feeds
+              relevant excerpts to a Hugging Face LLM so responses remain anchored to source passages.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-neutral-300">
+              <div class="p-3 rounded-xl bg-black/40 border border-white/[0.06] space-y-1">
+                <div class="font-tech uppercase tracking-wider text-[10px] text-[#FA9500]">Core Components</div>
+                <p>PyPDF2 / pdfplumber parser, chunking pipeline, Sentence Transformers encoder, ChromaDB vector
+                  store, FastAPI QA endpoints, React 18 UI.</p>
+              </div>
+              <div class="p-3 rounded-xl bg-black/40 border border-white/[0.06] space-y-1">
+                <div class="font-tech uppercase tracking-wider text-[10px] text-[#FA9500]">My Contribution</div>
+                <p>Full-stack implementation across PDF ingestion, ChromaDB indexing, Hugging Face inference API
+                  integration, and React TypeScript client.</p>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">FastAPI + Uvicorn</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">ChromaDB</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">Sentence Transformers</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">Hugging Face</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">React 18 + Vite</span>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+              <a href="https://github.com/Althaf-althu/rag-chat-bot" target="_blank"
+                class="px-5 py-2.5 rounded-full bg-[#FA9500] text-[#0A0A0C] font-sans font-bold text-xs uppercase tracking-wider hover:bg-orange-400 transition-colors flex items-center gap-2">
+                <span>View Repository</span>
+                <i data-lucide="file-text" class="w-4 h-4"></i>
+              </a>
+              <button type="button" onclick="openCaseStudy('rag')"
+                class="px-5 py-2.5 rounded-full border border-white/20 hover:border-[#FA9500] text-xs font-sans font-bold uppercase tracking-wider text-neutral-200 hover:text-[#FA9500] transition-colors flex items-center gap-2">
+                <span>Read Case Study</span>
+                <i data-lucide="layers" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 p-6 rounded-2xl bg-black/75 border border-white/10 space-y-3 font-mono text-xs">
+            <div class="flex items-center justify-between text-neutral-400 pb-2 border-b border-white/[0.08]">
+              <span class="text-[11px] uppercase tracking-wider text-[#FA9500]">RAG Retrieval Flow</span>
+              <span class="text-[10px] text-emerald-400">ChromaDB</span>
+            </div>
+            <div class="space-y-1.5 text-[11px] text-neutral-300">
+              <div class="p-2 rounded-lg bg-white/[0.04]">1. PDF Ingestion (PyPDF2 / pdfplumber)</div>
+              <div class="text-center text-[#FA9500] text-[10px]">↓</div>
+              <div class="p-2 rounded-lg bg-white/[0.04]">2. Overlap Text Chunking → Sentence-Transformer Vectors</div>
+              <div class="text-center text-[#FA9500] text-[10px]">↓</div>
+              <div class="p-2 rounded-lg bg-white/[0.04]">3. ChromaDB Vector Similarity Top-K Lookup</div>
+              <div class="text-center text-[#FA9500] text-[10px]">↓</div>
+              <div class="p-2 rounded-lg bg-[#FA9500]/10 border border-[#FA9500]/30 text-white">4. Retrieved Context +
+                Query → Hugging Face LLM Response</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- PROJECT 5: MediCascade — AI Disease Prediction System -->
+      <div class="bumble-card p-8 sm:p-10 rounded-3xl relative overflow-hidden group reveal-item" data-delay="180">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+          <div class="lg:col-span-7 space-y-4">
+            <div class="flex flex-wrap items-center gap-2">
               <span
                 class="px-3 py-1 rounded-full bg-[#FA9500] text-[#0A0A0C] text-[11px] font-mono font-black flex items-center gap-1.5">
                 <i data-lucide="trophy" class="w-3.5 h-3.5"></i>
                 <span>2nd Prize National Conference</span>
               </span>
               <span
-                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Healthcare
-                AI</span>
+                class="px-3 py-1 rounded-full bg-amber-500/10 border border-amber-400/30 text-[11px] font-mono text-amber-300 font-semibold">Status:
+                Academic Prototype</span>
               <span
-                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Predictive
+                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Healthcare
                 ML</span>
             </div>
 
             <h3
               class="font-editorial text-2xl sm:text-3xl font-bold text-white group-hover:text-[#FA9500] transition-colors">
-              MediCascade: AI Disease Prediction System
+              05. MediCascade – AI Disease Prediction System
             </h3>
 
-            <p class="font-sans text-neutral-300 text-sm sm:text-base leading-relaxed">
-              An AI-powered multi-disease prediction framework exploring machine learning for clinical healthcare
-              applications. Recognized with Second Prize at a national-level conference for its rigorous diagnostic
-              evaluation and high-confidence patient risk stratification.
+            <p class="text-xs font-mono text-neutral-400">
+              <strong class="text-neutral-200">Problem:</strong> Structured patient symptom and indicator datasets vary
+              widely across conditions, requiring systematic preprocessing before multi-disease predictive modeling.
             </p>
 
-            <div class="grid grid-cols-3 gap-4 pt-2 border-t border-white/[0.08]">
-              <div>
-                <div class="font-editorial text-xl font-bold text-[#FA9500]">National</div>
-                <div class="text-[11px] font-tech text-neutral-400 uppercase">2nd Prize Award</div>
-              </div>
-              <div>
-                <div class="font-editorial text-xl font-bold text-[#FA9500]">Multi-Class</div>
-                <div class="text-[11px] font-tech text-neutral-400 uppercase">Disease Stratification</div>
-              </div>
-              <div>
-                <div class="font-editorial text-xl font-bold text-[#FA9500]">Clinical</div>
-                <div class="text-[11px] font-tech text-neutral-400 uppercase">Risk Calibration</div>
-              </div>
-            </div>
-
-            <div class="flex items-center gap-4 pt-2">
-              <a href="https://github.com/Althaf-althu" target="_blank"
-                class="px-6 py-2.5 rounded-full bg-[#FA9500] text-[#0A0A0C] font-sans font-bold text-xs uppercase tracking-wider hover:bg-orange-400 transition-colors flex items-center gap-2">
-                <span>View Research Model</span>
-                <i data-lucide="activity" class="w-4 h-4"></i>
-              </a>
-            </div>
-          </div>
-
-          <div class="lg:col-span-5 p-6 rounded-2xl bg-black/70 border border-white/10 space-y-4">
-            <div class="text-xs font-tech text-[#FA9500] uppercase tracking-wider">Clinical Model Metrics</div>
-            <div class="space-y-3">
-              <div class="p-3 rounded-xl bg-white/5 flex items-center justify-between text-xs">
-                <span class="text-neutral-300">Diagnostic Sensitivity</span>
-                <span class="text-emerald-400 font-mono font-bold">96.4%</span>
-              </div>
-              <div class="p-3 rounded-xl bg-white/5 flex items-center justify-between text-xs">
-                <span class="text-neutral-300">Cross-Validated ROC-AUC</span>
-                <span class="text-emerald-400 font-mono font-bold">0.981</span>
-              </div>
-              <div class="p-3 rounded-xl bg-white/5 flex items-center justify-between text-xs">
-                <span class="text-neutral-300">National Award Evaluation</span>
-                <span class="text-[#FA9500] font-mono">Rank 2 Distinction</span>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-      <!-- Project 5: Revox — Indian Political Sentiment Analysis -->
-      <div class="bumble-card p-8 sm:p-12 rounded-3xl relative overflow-hidden group reveal-item" data-delay="200">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-
-          <div class="lg:col-span-7 space-y-5">
-            <div class="flex flex-wrap items-center gap-2.5">
-              <span
-                class="px-3 py-1 rounded-full bg-[#FA9500]/10 border border-[#FA9500]/30 text-[11px] font-mono text-[#FA9500] font-semibold">NLP
-                & Sentiment Analysis</span>
-              <span
-                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Groq
-                LLaMA 3.3</span>
-              <span
-                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">FastAPI</span>
-            </div>
-
-            <h3
-              class="font-editorial text-2xl sm:text-3xl font-bold text-white group-hover:text-[#FA9500] transition-colors">
-              Revox: Indian Political Sentiment Analysis
-            </h3>
-
             <p class="font-sans text-neutral-300 text-sm sm:text-base leading-relaxed">
-              An NLP-based project focused on analyzing real-time political sentiment using advanced text processing,
-              TF-IDF vectorization, and machine learning techniques across 22+ Indian political entities.
+              An academic machine learning project exploring structured disease risk prediction through cascaded
+              preprocessing and classification stages. Presented at a national-level academic conference where it was
+              awarded Second Prize. Designed strictly as an educational predictive modelling study, not a clinically
+              validated diagnostic tool.
             </p>
 
-            <div class="grid grid-cols-3 gap-4 pt-2 border-t border-white/[0.08]">
-              <div>
-                <div class="font-editorial text-xl font-bold text-[#FA9500]">22+</div>
-                <div class="text-[11px] font-tech text-neutral-400 uppercase">Parties Monitored</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-neutral-300">
+              <div class="p-3 rounded-xl bg-black/40 border border-white/[0.06] space-y-1">
+                <div class="font-tech uppercase tracking-wider text-[10px] text-[#FA9500]">Core Components</div>
+                <p>Feature normalization &amp; encoding pipeline, multi-stage supervised classifiers, comparative
+                  cross-validation scripts.</p>
               </div>
-              <div>
-                <div class="font-editorial text-xl font-bold text-[#FA9500]">&lt; 120ms</div>
-                <div class="text-[11px] font-tech text-neutral-400 uppercase">Inference Speed</div>
-              </div>
-              <div>
-                <div class="font-editorial text-xl font-bold text-[#FA9500]">Hybrid</div>
-                <div class="text-[11px] font-tech text-neutral-400 uppercase">TF-IDF + LLM</div>
+              <div class="p-3 rounded-xl bg-black/40 border border-white/[0.06] space-y-1">
+                <div class="font-tech uppercase tracking-wider text-[10px] text-[#FA9500]">Scope Clarification</div>
+                <p>Research prototype evaluated on academic datasets; clinical deployment and external medical trials
+                  remain out of scope.</p>
               </div>
             </div>
 
-            <div class="flex items-center gap-4 pt-2">
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">Python</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">Scikit-learn</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">Pandas</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">Supervised ML</span>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 pt-2">
               <a href="https://github.com/Althaf-althu" target="_blank"
-                class="px-6 py-2.5 rounded-full bg-[#FA9500] text-[#0A0A0C] font-sans font-bold text-xs uppercase tracking-wider hover:bg-orange-400 transition-colors flex items-center gap-2">
-                <span>View Sentiment Code</span>
+                class="px-5 py-2.5 rounded-full bg-[#FA9500] text-[#0A0A0C] font-sans font-bold text-xs uppercase tracking-wider hover:bg-orange-400 transition-colors flex items-center gap-2">
+                <span>GitHub Profile</span>
                 <i data-lucide="github" class="w-4 h-4"></i>
               </a>
+              <button type="button" onclick="openCaseStudy('medicascade')"
+                class="px-5 py-2.5 rounded-full border border-white/20 hover:border-[#FA9500] text-xs font-sans font-bold uppercase tracking-wider text-neutral-200 hover:text-[#FA9500] transition-colors flex items-center gap-2">
+                <span>Read Case Study</span>
+                <i data-lucide="layers" class="w-3.5 h-3.5"></i>
+              </button>
             </div>
           </div>
 
-          <div
-            class="lg:col-span-5 p-6 rounded-2xl bg-black/70 border border-white/10 font-mono text-xs text-neutral-300 space-y-3">
-            <div class="flex items-center justify-between text-neutral-500 pb-2 border-b border-white/5">
-              <span>sentiment_model.py</span>
-              <span class="text-emerald-400">● live</span>
+          <div class="lg:col-span-5 p-6 rounded-2xl bg-black/75 border border-white/10 space-y-3 font-mono text-xs">
+            <div class="flex items-center justify-between text-neutral-400 pb-2 border-b border-white/[0.08]">
+              <span class="text-[11px] uppercase tracking-wider text-[#FA9500]">Academic Recognition &amp; Pipeline</span>
+              <span class="text-[10px] text-[#FA9500]">2nd Prize</span>
             </div>
-            <pre class="text-neutral-400 overflow-x-auto text-[11px] leading-relaxed"><code>vectorizer = TfidfVectorizer(ngram_range=(1, 3))
-X_train_vec = vectorizer.fit_transform(corpus)
-classifier = LogisticRegression(C=1.5, max_iter=1000)
-classifier.fit(X_train_vec, labels)
-
-# Contextual narrative extraction
-insights = groq_client.chat.completions.create(
-    model="llama-3.3-70b-versatile",
-    messages=[{"role": "user", "content": prompt}]
-)</code></pre>
+            <div class="space-y-2 text-[11px] text-neutral-300">
+              <div class="p-2.5 rounded-lg bg-white/[0.04] flex justify-between">
+                <span>Conference Outcome</span>
+                <span class="text-[#FA9500] font-semibold">2nd Prize (National)</span>
+              </div>
+              <div class="p-2.5 rounded-lg bg-white/[0.04] flex justify-between">
+                <span>Pipeline Approach</span>
+                <span>Cascaded Classification</span>
+              </div>
+              <div class="p-2.5 rounded-lg bg-white/[0.04] flex justify-between">
+                <span>Intended Use</span>
+                <span>Academic ML Research</span>
+              </div>
+            </div>
           </div>
 
         </div>
       </div>
 
-      <!-- Project 6: Smart Factory AI -->
-      <div class="bumble-card p-8 sm:p-12 rounded-3xl relative overflow-hidden group reveal-item" data-delay="300">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <!-- PROJECT 6: Revox — Indian Political Sentiment Analysis -->
+      <div class="bumble-card p-8 sm:p-10 rounded-3xl relative overflow-hidden group reveal-item" data-delay="200">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
 
-          <div class="lg:col-span-7 space-y-5">
-            <div class="flex flex-wrap items-center gap-2.5">
+          <div class="lg:col-span-7 space-y-4">
+            <div class="flex flex-wrap items-center gap-2">
               <span
-                class="px-3 py-1 rounded-full bg-[#FA9500]/10 border border-[#FA9500]/30 text-[11px] font-mono text-[#FA9500] font-semibold">Industrial
-                IoT AI</span>
+                class="px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-[11px] font-mono text-emerald-400 font-semibold">Status:
+                Completed</span>
               <span
-                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Temporal
-                Autoencoders</span>
+                class="px-3 py-1 rounded-full bg-[#FA9500]/10 border border-[#FA9500]/30 text-[11px] font-mono text-[#FA9500] font-semibold">NLP
+                &amp; Sentiment Analytics</span>
               <span
-                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Explainable
-                AI (XAI)</span>
+                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Individual
+                Project</span>
             </div>
 
             <h3
               class="font-editorial text-2xl sm:text-3xl font-bold text-white group-hover:text-[#FA9500] transition-colors">
-              Smart Factory AI: Predictive Maintenance Framework
+              06. Revox – Indian Political Sentiment Analysis
             </h3>
 
-            <p class="font-sans text-neutral-300 text-sm sm:text-base leading-relaxed">
-              A predictive maintenance framework exploring machine anomaly detection, temporal attention-based
-              autoencoders, explainable AI, and actionable maintenance recommendations for manufacturing infrastructure.
+            <p class="text-xs font-mono text-neutral-400">
+              <strong class="text-neutral-200">Problem:</strong> Exploring historical Indian governance records and
+              public sentiment across many political parties requires pairing lexical classification with interactive
+              query exploration.
             </p>
 
-            <div class="grid grid-cols-3 gap-4 pt-2 border-t border-white/[0.08]">
-              <div>
-                <div class="font-editorial text-xl font-bold text-[#FA9500]">Attention</div>
-                <div class="text-[11px] font-tech text-neutral-400 uppercase">Autoencoder</div>
+            <p class="font-sans text-neutral-300 text-sm sm:text-base leading-relaxed">
+              A full-stack React and FastAPI NLP application analyzing political sentiment across 22 Indian political
+              parties using a curated governance dataset of 73 historical records (2005–2023). Combines TF-IDF
+              vectorization with Logistic Regression and NLTK VADER scoring alongside a Groq LLaMA 3.3 conversational
+              summary layer.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-neutral-300">
+              <div class="p-3 rounded-xl bg-black/40 border border-white/[0.06] space-y-1">
+                <div class="font-tech uppercase tracking-wider text-[10px] text-[#FA9500]">Dataset &amp; Models</div>
+                <p>73 curated records (2005–2023), 22 parties, TF-IDF + Logistic Regression classifier, NLTK VADER, Groq
+                  llama-3.3-70b-versatile.</p>
               </div>
-              <div>
-                <div class="font-editorial text-xl font-bold text-[#FA9500]">XAI</div>
-                <div class="text-[11px] font-tech text-neutral-400 uppercase">Root Cause Attribution</div>
-              </div>
-              <div>
-                <div class="font-editorial text-xl font-bold text-[#FA9500]">Real-Time</div>
-                <div class="text-[11px] font-tech text-neutral-400 uppercase">Anomaly Thresholds</div>
+              <div class="p-3 rounded-xl bg-black/40 border border-white/[0.06] space-y-1">
+                <div class="font-tech uppercase tracking-wider text-[10px] text-[#FA9500]">My Contribution</div>
+                <p>Dataset compilation, hybrid ML + lexicon sentiment pipeline, FastAPI REST endpoints, and React
+                  dashboard integration.</p>
               </div>
             </div>
 
-            <div class="flex items-center gap-4 pt-2">
-              <a href="https://github.com/Althaf-althu" target="_blank"
-                class="px-6 py-2.5 rounded-full bg-[#FA9500] text-[#0A0A0C] font-sans font-bold text-xs uppercase tracking-wider hover:bg-orange-400 transition-colors flex items-center gap-2">
-                <span>View Factory AI</span>
-                <i data-lucide="cpu" class="w-4 h-4"></i>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">Python + FastAPI</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">Scikit-learn (TF-IDF)</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">NLTK VADER</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">Groq LLaMA 3.3</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] font-mono text-neutral-300">React</span>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+              <a href="https://github.com/Althaf-althu/Sentimental-Analysis-of-Indian-Politics" target="_blank"
+                class="px-5 py-2.5 rounded-full bg-[#FA9500] text-[#0A0A0C] font-sans font-bold text-xs uppercase tracking-wider hover:bg-orange-400 transition-colors flex items-center gap-2">
+                <span>View Repository</span>
+                <i data-lucide="github" class="w-4 h-4"></i>
               </a>
+              <button type="button" onclick="openCaseStudy('revox')"
+                class="px-5 py-2.5 rounded-full border border-white/20 hover:border-[#FA9500] text-xs font-sans font-bold uppercase tracking-wider text-neutral-200 hover:text-[#FA9500] transition-colors flex items-center gap-2">
+                <span>Read Case Study</span>
+                <i data-lucide="layers" class="w-3.5 h-3.5"></i>
+              </button>
             </div>
           </div>
 
-          <div
-            class="lg:col-span-5 p-6 rounded-2xl bg-black/70 border border-white/10 space-y-3 font-mono text-xs text-neutral-400">
-            <div class="flex items-center justify-between text-neutral-500 pb-2 border-b border-white/5">
-              <span>temporal_anomaly.py</span>
-              <span class="text-emerald-400">active</span>
+          <div class="lg:col-span-5 p-6 rounded-2xl bg-black/75 border border-white/10 space-y-3 font-mono text-xs">
+            <div class="flex items-center justify-between text-neutral-400 pb-2 border-b border-white/[0.08]">
+              <span class="text-[11px] uppercase tracking-wider text-[#FA9500]">Verified Dataset &amp; Pipeline Scope</span>
+              <span class="text-[10px] text-emerald-400">Curated CSV</span>
             </div>
-            <div class="space-y-2 text-[11px]">
-              <div><span class="text-[#FA9500]">latent_rep</span> = temporal_encoder(sensor_stream)</div>
-              <div><span class="text-[#FA9500]">reconstruction</span> = attention_decoder(latent_rep)</div>
-              <div class="text-neutral-500">// Compute reconstruction loss anomaly threshold</div>
-              <div>error = mse_loss(sensor_stream, reconstruction)</div>
-              <div>trigger_maintenance_alert(error &gt; dynamic_threshold)</div>
+            <div class="space-y-2 text-[11px] text-neutral-300">
+              <div class="p-2.5 rounded-lg bg-white/[0.04] flex justify-between">
+                <span>Parties Covered</span>
+                <span class="text-[#FA9500] font-semibold">22 Indian Parties</span>
+              </div>
+              <div class="p-2.5 rounded-lg bg-white/[0.04] flex justify-between">
+                <span>Historical Span</span>
+                <span>73 Records (2005–2023)</span>
+              </div>
+              <div class="p-2.5 rounded-lg bg-white/[0.04] flex justify-between">
+                <span>Hybrid Analyzer</span>
+                <span>TF-IDF + VADER + Groq</span>
+              </div>
             </div>
           </div>
 
         </div>
       </div>
 
+    </div>
+
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- SECTION 04: DETAILED TECHNICAL CASE STUDIES (INTERACTIVE EXPANDABLE VIEW) -->
+  <!-- ========================================================================= -->
+  <section id="case-studies" class="relative z-10 py-20 px-6 sm:px-12 max-w-6xl mx-auto border-t border-white/[0.08]">
+
+    <div class="space-y-3 mb-10 reveal-item">
+      <div class="flex items-center gap-2">
+        <span class="w-3 h-3 rounded-full bg-[#FA9500] shadow-[0_0_12px_#FA9500]"></span>
+        <span class="font-tech text-xs uppercase tracking-[0.25em] text-[#FA9500] font-bold">04 / TECHNICAL CASE
+          STUDIES</span>
+      </div>
+      <h2 class="font-editorial italic font-black text-3xl sm:text-5xl tracking-tight text-white">
+        Architecture &amp; Engineering Deep Dives
+      </h2>
+      <p class="font-sans text-neutral-400 text-base max-w-2xl leading-relaxed">
+        Select any featured project below to inspect its problem framing, implemented architecture versus planned
+        extensions, engineering tradeoffs, methodology, and known limitations.
+      </p>
+    </div>
+
+    <!-- Case Study Switcher Tabs -->
+    <div id="case-study-tabs" class="flex flex-wrap gap-2.5 mb-8 reveal-item" data-delay="60">
+      <button type="button" data-cs="orchestration" onclick="openCaseStudy('orchestration')"
+        class="cs-tab-btn px-4 py-2 rounded-full text-xs font-mono font-semibold border transition-all bg-[#FA9500] text-[#0A0A0C] border-[#FA9500]">
+        01. Workflow Orchestrator
+      </button>
+      <button type="button" data-cs="smart-factory" onclick="openCaseStudy('smart-factory')"
+        class="cs-tab-btn px-4 py-2 rounded-full text-xs font-mono font-semibold border transition-all bg-black/50 text-neutral-300 border-white/15 hover:border-[#FA9500]/60">
+        02. Smart Factory AI
+      </button>
+      <button type="button" data-cs="trinetra" onclick="openCaseStudy('trinetra')"
+        class="cs-tab-btn px-4 py-2 rounded-full text-xs font-mono font-semibold border transition-all bg-black/50 text-neutral-300 border-white/15 hover:border-[#FA9500]/60">
+        03. TRINETRA
+      </button>
+      <button type="button" data-cs="rag" onclick="openCaseStudy('rag')"
+        class="cs-tab-btn px-4 py-2 rounded-full text-xs font-mono font-semibold border transition-all bg-black/50 text-neutral-300 border-white/15 hover:border-[#FA9500]/60">
+        04. RAG Document AI
+      </button>
+      <button type="button" data-cs="medicascade" onclick="openCaseStudy('medicascade')"
+        class="cs-tab-btn px-4 py-2 rounded-full text-xs font-mono font-semibold border transition-all bg-black/50 text-neutral-300 border-white/15 hover:border-[#FA9500]/60">
+        05. MediCascade
+      </button>
+      <button type="button" data-cs="revox" onclick="openCaseStudy('revox')"
+        class="cs-tab-btn px-4 py-2 rounded-full text-xs font-mono font-semibold border transition-all bg-black/50 text-neutral-300 border-white/15 hover:border-[#FA9500]/60">
+        06. Revox
+      </button>
+    </div>
+
+    <!-- Rendered Active Case Study Panel -->
+    <div id="case-study-panel" class="bumble-card p-8 sm:p-10 rounded-3xl space-y-6 reveal-item" data-delay="100">
+      <!-- Populated dynamically via JS + pre-populated initial state for Orchestration -->
     </div>
 
   </section>
@@ -2454,75 +2683,255 @@ insights = groq_client.chat.completions.create(
     }
 
     // -------------------------------------------------------------
-    // 12. DOWNLOAD RESUME FUNCTION
+    // 12. DOWNLOAD RESUME FUNCTION (Verified Single-Page PDF)
     // -------------------------------------------------------------
     function downloadResume() {
-      const resumeContent = `ALTHAF AMEER
-AI & Data Science Engineer
-Thiruvananthapuram, Kerala | althaf.at.work786@gmail.com
-LinkedIn: https://in.linkedin.com/in/althaf-007-althu
-GitHub: https://github.com/Althaf-althu
-
-PROFESSIONAL SUMMARY
-Data Science and Artificial Intelligence Engineering student passionate about developing practical AI solutions, intelligent applications, and data-driven systems. Interests span Machine Learning, Generative AI, Agentic AI, Natural Language Processing, Computer Vision, and full-stack AI development. Taking ideas beyond experimentation — designing architectures, developing models, integrating APIs, and building usable applications that solve real-world problems.
-
-EDUCATION
-- B.Tech in Artificial Intelligence & Data Science | KTU, CE Karunagapally (2023 - 2027)
-- DHSE Biological Sciences (92.9% Distinction) | Kulathoor Govt. HSS (2021 - 2022)
-- Secondary School Diploma (87.2%) | Indian School Sohar, Oman (2009 - 2020)
-
-TECHNICAL SKILLS & ENGINEERING ARSENAL
-- 01. Programming Languages: Python, JavaScript, TypeScript, HTML5, CSS3, R, Jupyter Notebook
-- 02. Frontend Development: React.js, Next.js, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Vite, React Flow
-- 03. Backend Development & APIs: FastAPI, Node.js, Express.js, Uvicorn, REST APIs, Python
-- 04. AI & Machine Learning: PyTorch, Scikit-learn, TensorFlow.js, Torchvision, ResNet50, YOLOv8, Logistic Regression, Random Forest, KNN, NLP, TF-IDF, VADER
-- 05. Generative AI & RAG: Hugging Face, Groq, OpenRouter, LLMs, RAG, ChromaDB, Sentence Transformers
-- 06. Databases & Data Engineering: PostgreSQL, PostGIS, SQLAlchemy, Celery, Pandas, NumPy
-- 07. Data Analytics & Visualization: R Shiny, R Markdown, Jupyter Notebook, Matplotlib, Seaborn, Exploratory Data Analysis, Survival Analysis
-- 08. Cybersecurity & Geospatial: MITRE ATT&CK, STIX 2.1, Threat Intelligence, IOC Extraction, Sigma Rules, Leaflet
-
-SELECTED PROJECTS
-1. Autonomous AI Workflow Orchestration Platform
-   - AI-powered workflow orchestration translating natural language into executable DAGs with task dependencies and human-in-the-loop approval.
-2. TRINETRA — Cyber Threat Intelligence Platform
-   - MITRE ATT&CK mapping, IOC analysis, attack-flow generation, and AI-assisted investigation (Collaborative Hackathon Project).
-3. RAG-Based Document Intelligence System
-   - PDF ingestion, vector embeddings, semantic retrieval, and context-aware responses with grounded hallucination-free generation.
-4. MediCascade — AI Disease Prediction System
-   - Clinical healthcare diagnostic ML models. Awarded 2nd Prize at National-Level Conference.
-5. Revox — Indian Political Sentiment Analysis
-   - NLP sentiment analyzer across 22+ Indian political entities using TF-IDF, Logistic Regression, and Groq LLaMA 3.3.
-6. Smart Factory AI — Predictive Maintenance
-   - Machine anomaly detection using temporal attention autoencoders, explainable AI, and actionable maintenance triggers.
-
-ADDITIONAL PROJECTS
-- Road Damage Detection (Computer Vision Object Detection)
-- Face Recognition Application (Client-Side TensorFlow.js)
-- Document Classification System (Semantic Text Classifier)
-- Image Prediction using ResNet50 (Deep CNN Transfer Learning)
-- Customer Churn Prediction (Predictive Analytics)
-- Netflix Exploratory Data Analysis (Data Analytics & Seaborn)
-- Heart Disease Prediction (Clinical Supervised Classification)
-
-RECOGNITION, HONORS & CERTIFICATIONS
-- Second Prize — National Conference, MediCascade AI Disease Prediction Project.
-- Active Member — Bureau of Indian Standards (BIS) Student Club.
-- Hackathon Contributor — TRINETRA Cybersecurity Intelligence.
-- Magazine Editorial Involvement — CE Karunagapally.
-- Anthropic Certified: Model Context Protocol (MCP) [ID: p2g5huo7riza]
-- Anthropic Certified: AI Fluency Framework & Foundations [ID: 7t73unmxzyvq]
-- Anthropic Certified: AI Capabilities and Limitations [ID: gv78ywz58rap]
-- Anthropic Certified: Claude 101 System Architectures [ID: 2u3ogr7q924e]
-`;
-      const blob = new Blob([resumeContent], { type: 'text/plain' });
-      const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
-      a.href = url;
-      a.download = 'Althaf_Ameer_Resume.txt';
+      a.href = 'assets/Althaf_Ameer_Resume.pdf';
+      a.download = 'Althaf_Ameer_Resume.pdf';
+      document.body.appendChild(a);
       a.click();
-      URL.revokeObjectURL(url);
-      showToast('Resume downloaded successfully');
+      document.body.removeChild(a);
+      showToast('Downloading Resume PDF...');
     }
+
+    // -------------------------------------------------------------
+    // 12B. INTERACTIVE TECHNICAL CASE STUDIES EXPLORER
+    // -------------------------------------------------------------
+    const CASE_STUDIES = {
+      'orchestration': {
+        badge: '01 • Agentic AI & Full-Stack Orchestration',
+        status: 'Completed / Active Prototype',
+        title: 'Autonomous AI Workflow Orchestration Platform',
+        repo: 'https://github.com/Althaf-althu/Autonomous-AI-Based-Workflow-Orchestration-Platform',
+        overview: 'End-to-end platform converting natural-language objectives into validated Directed Acyclic Graphs (DAGs) with state monitoring, retries, audit trails, and explicit human-in-the-loop approval gates.',
+        problem: 'Free-form autonomous agent loops often break unpredictably when dependencies conflict, loops form silently, or high-impact tasks execute without operator oversight.',
+        solution: 'Designed a structured planner-validator-executor architecture: an OpenRouter LLM emits a typed task graph, Kahn\'s algorithm rejects cyclic graphs before execution, async workers report status over SSE, and sensitive steps pause at approval gates.',
+        architecture: 'User Objective → OpenRouter LLM Planner → Typed Task DAG → Kahn\'s Cycle & Dependency Validator → Async Worker Agents → HITL Approval Gate → Immutable AuditLog & SSE Stream',
+        stack: 'FastAPI, Python, SQLAlchemy Async (Supabase PostgreSQL / SQLite), Pydantic v2, OpenRouter LLMs, React, TypeScript, @xyflow/react (React Flow), Dagre, Tailwind CSS, Server-Sent Events (SSE).',
+        implemented: [
+          'Natural-language to DAG synthesis with strict Pydantic schema validation',
+          'Deterministic topological ordering and cycle detection via Kahn\'s algorithm',
+          'Human-in-the-loop approval state transitions, retry backoff, and immutable AuditLog table',
+          'Interactive React Flow + Dagre node canvas with NodeInspector & AuditTimeline UI'
+        ],
+        planned: [
+          'Pluggable external SaaS webhook/tool connector ecosystem',
+          'Multi-tenant authentication & team RBAC workspaces'
+        ],
+        decisions: 'Enforced graph validation deterministically in Python rather than trusting LLM self-verification; chose SSE over polling so graph node transitions render smoothly without WebSocket state complexity.',
+        contribution: 'Individual project: designed overall system architecture, backend FastAPI orchestrator, database schema, cycle validator, and React Flow interface.',
+        methodology: 'Tested across multi-step objective prompts checking cycle rejection, paused approval resumption, retry states, and SSE event delivery.',
+        limitations: 'Task execution quality still depends on the upstream OpenRouter model\'s structured output adherence; currently targets single-operator workflows.',
+        improvements: 'Add sandboxed external tool adapters, cost/token telemetry per DAG node, and workflow template versioning.'
+      },
+      'smart-factory': {
+        badge: '02 • Predictive Maintenance & Explainable AI',
+        status: 'Prototype',
+        title: 'Smart Factory AI – Universal Predictive Maintenance Framework',
+        repo: 'https://github.com/Althaf-althu',
+        overview: 'Universal industrial sensor anomaly detection framework built around a Temporal Attention Masked Autoencoder (T-MAE) trained on healthy machine baselines, paired with unit calibration and explainable AI sensor attribution.',
+        problem: 'Different factory machines emit heterogeneous physical quantities, units, and operating scales, making brittle fixed-threshold alarms noisy and hard to transfer across assets.',
+        solution: 'Built a unified ingestion, validation, unit conversion, and normalization pipeline feeding a Temporal Attention Masked Autoencoder (T-MAE) to score reconstruction deviations and surface contributing sensors for maintenance review.',
+        architecture: 'Primary Implemented Flow: Sensor Data → Validation → Preprocessing → Unit Conversion → Normalization → T-MAE Model → Reconstruction Error → Anomaly Flag → XAI Sensor Attribution → Maintenance Guidance  ||  Separate Post-Processing Track: Health Index Trend → RUL Estimation (Experimental / Planned Calibration)',
+        stack: 'Python, PyTorch (Temporal Attention Masked Autoencoder), NumPy, Pandas, Explainable AI attribution workflows.',
+        implemented: [
+          'Sensor validation, unit conversion, and scaling/normalization preprocessing pipeline',
+          'Temporal Attention Masked Autoencoder (T-MAE) trained on normal operational signatures',
+          'Reconstruction-error anomaly flagging & sensor contribution attribution layer',
+          'Technician-oriented AI maintenance guidance synthesis'
+        ],
+        planned: [
+          'Separate Remaining Useful Life (RUL) curve calibration across multi-asset degradation datasets',
+          'Direct SCADA / CMMS work-order integration & prospective plant validation'
+        ],
+        decisions: 'Separated anomaly detection from Remaining Useful Life estimation deliberately because reconstruction deviation flags off-baseline operation immediately without claiming unverified failure countdowns.',
+        contribution: 'Designed the unified preprocessing/calibration workflow, T-MAE anomaly scoring pipeline, explainability attribution view, and maintenance guidance interface concept.',
+        methodology: 'Evaluated reconstruction-error behavior between healthy reference segments and perturbed multi-sensor sequences; framed as an engineering prototype rather than field-certified diagnostics.',
+        limitations: 'Anomaly detection flags unusual sensor patterns and highlights high-error channels, but does not automatically establish physical root cause or guarantee exact time-to-failure.',
+        improvements: 'Benchmark calibrated T-MAE models on standardized run-to-failure industrial datasets and formalize separate supervised RUL regression modules.'
+      },
+      'trinetra': {
+        badge: '03 • Cyber Threat Intelligence (Collaborative Hackathon)',
+        status: 'Collaborative Hackathon Prototype (Team WeBugz)',
+        title: 'TRINETRA – Cyber Threat Intelligence Platform',
+        repo: 'https://github.com/Althaf-althu/WEBUGZ_VYUHAM26',
+        overview: 'Collaborative threat intelligence workstation developed by Team WeBugz for Vyuham\'26 Agent Forge (Problem AF-15), turning raw advisories and IOCs into grounded MITRE ATT&CK v20 mappings, attack flows, and defensive artifacts.',
+        problem: 'SOC analysts lose critical investigation time manually parsing defanged IOCs, cross-referencing ATT&CK matrices, and verifying whether LLM-suggested techniques actually appear in source reports.',
+        solution: 'Combined deterministic defang-aware IOC extraction with a quote-grounded LLM verifier that rejects any ATT&CK technique lacking verbatim supporting text, then synthesized interactive attack-flow graphs and Sigma / STIX 2.1 exports.',
+        architecture: 'Advisory / Raw Logs → Defang-Aware IOC Extractor → MITRE ATT&CK v20 Correlator + Quote Grounding Verifier → Observed vs. CTID TIE Attack Flow Graph → Disruption Simulator → D3FEND + Sigma Rules + STIX 2.1 Bundle',
+        stack: 'Python 3.11+, FastAPI, Next.js, MITRE ATT&CK v20, STIX 2.1, D3FEND, Sigma Rules.',
+        implemented: [
+          'Defang-aware IOC extractor for IPs, domains, hashes, and URLs',
+          'Quote-grounded verification rejecting unsubstantiated LLM ATT&CK technique IDs',
+          'Interactive attack-flow canvas with disruption simulation, D3FEND mitigations, Sigma rules & STIX 2.1 export'
+        ],
+        planned: [
+          'Live SIEM / SOAR connector ingestion & multi-feed CTI taxii polling',
+          'Benchmarking precision/recall on large annotated APT report corpora'
+        ],
+        decisions: 'Inserted a mandatory quote-verification gate after LLM extraction instead of displaying raw model completions, ensuring every mapped technique points to an exact substring in the report.',
+        contribution: 'Collaborative project (Team WeBugz): contributed to the AI threat analysis pipeline design, MITRE ATT&CK workflow integration, and frontend investigation experience.',
+        methodology: 'Validated against real threat advisory scenarios during the hackathon sprint, checking strict technique rejection when verbatim textual evidence is missing.',
+        limitations: 'Requires clean text extraction from advisories; cross-document entity resolution across multiple campaigns remains a future extension.',
+        improvements: 'Integrate automated TAXII feed ingestion and analyst feedback loops on quote-verified mappings.'
+      },
+      'rag': {
+        badge: '04 • Generative AI & Semantic Search',
+        status: 'Completed',
+        title: 'RAG-Based Document Intelligence System',
+        repo: 'https://github.com/Althaf-althu/rag-chat-bot',
+        overview: 'Full-stack retrieval-augmented document Q&A assistant enabling users to upload PDFs, index semantic chunks into a persistent vector store, and ask grounded questions.',
+        problem: 'General-purpose language models cannot directly reference private uploaded PDFs and frequently produce plausible-sounding fabrications without retrieval grounding.',
+        solution: 'Built a FastAPI + ChromaDB pipeline using PyPDF2/pdfplumber extraction, Sentence Transformers dense embeddings, and context-constrained prompting via Hugging Face Hub.',
+        architecture: 'PDF Upload → PyPDF2 / pdfplumber Extraction → Text Chunking → Sentence Transformers Embeddings → ChromaDB Vector Index → Cosine Top-K Retrieval → Context-Grounded Prompt → Hugging Face LLM Answer',
+        stack: 'FastAPI, Uvicorn, Python, PyPDF2, pdfplumber, Sentence Transformers, ChromaDB, Hugging Face Hub (meta-llama/Llama-3.1-8B-Instruct), React 18, TypeScript, Vite, Tailwind CSS.',
+        implemented: [
+          'Multi-library PDF text extraction pipeline and overlapping chunk splitter',
+          'Dense vector indexing and semantic top-K retrieval backed by ChromaDB',
+          'Full-stack React 18 + FastAPI interactive chat workflow'
+        ],
+        planned: [
+          'Automated RAGAS faithfulness evaluation & OCR pipeline for scanned image-only PDFs',
+          'Inline page-number citation highlighting in the browser viewer'
+        ],
+        decisions: 'Combined pdfplumber with PyPDF2 fallback for cleaner text extraction across varied PDF formatting and used local Sentence Transformers + ChromaDB for zero-cost local vector persistence.',
+        contribution: 'Individual project: implemented PDF ingestion, embedding & ChromaDB indexing backend, LLM integration, and React + TypeScript UI.',
+        methodology: 'Verified retrieval relevance and response grounding across multi-page uploaded PDF documents during interactive testing.',
+        limitations: 'Scanned image-based PDFs without selectable text layers require OCR preprocessing; retrieval-grounded prompting reduces but cannot mathematically guarantee zero hallucinations.',
+        improvements: 'Add hybrid BM25 + dense reranking, inline page citations, and quantitative retrieval benchmarks.'
+      },
+      'medicascade': {
+        badge: '05 • Applied Healthcare ML (Academic Research)',
+        status: 'Academic Prototype • 2nd Prize National Conference',
+        title: 'MediCascade – AI Disease Prediction System',
+        repo: 'https://github.com/Althaf-althu',
+        overview: 'Academic machine learning investigation exploring cascaded data preprocessing and supervised disease prediction workflows across structured clinical attributes, awarded Second Prize at a national-level conference.',
+        problem: 'Structured patient symptom and lab-indicator datasets suffer from heterogeneous feature scales and missing attributes, challenging naive single-pass classification pipelines.',
+        solution: 'Structured a multi-stage preprocessing, feature normalization, and cascaded supervised classification exploration to examine disease prediction behavior in an academic study.',
+        architecture: 'Structured Patient Indicators → Missing-Value Handling & Feature Scaling → Stage-Wise Supervised Classifiers → Risk Indication Summary (Academic Prototype)',
+        stack: 'Python, Scikit-learn, Pandas, NumPy.',
+        implemented: [
+          'Structured clinical feature cleaning, encoding, and scaling workflow',
+          'Cascaded supervised ML classification experiments across benchmark academic datasets',
+          'National conference presentation earning 2nd Prize recognition'
+        ],
+        planned: [
+          'External clinical dataset validation & formal calibration curve audits under domain supervision',
+          'Dedicated public documentation repository cleanup'
+        ],
+        decisions: 'Positioned explicitly as an educational ML study rather than a clinical decision tool so model boundaries remain transparent and honest.',
+        contribution: 'Co-developed preprocessing workflow, model experimentation scripts, and technical conference presentation materials.',
+        methodology: 'Cross-validation experiments on structured academic healthcare datasets to compare preprocessing strategies and classification behavior.',
+        limitations: 'Not clinically validated, not approved for medical diagnosis, and requires prospective validation on real hospital cohorts before any healthcare deployment.',
+        improvements: 'Publish clean reproducible notebooks and incorporate probability calibration + SHAP explanation plots.'
+      },
+      'revox': {
+        badge: '06 • NLP & Political Sentiment Analytics',
+        status: 'Completed',
+        title: 'Revox – Indian Political Sentiment Analysis',
+        repo: 'https://github.com/Althaf-althu/Sentimental-Analysis-of-Indian-Politics',
+        overview: 'Full-stack React and FastAPI NLP application exploring governance sentiment across 22 Indian political parties using a curated historical dataset paired with a Groq LLaMA 3.3 conversational assistant.',
+        problem: 'Public discourse around regional and national Indian political entities spans two decades, making comparative governance sentiment inspection difficult without structured lexical and ML tooling.',
+        solution: 'Assembled a 73-record governance dataset (2005–2023) covering 22 political parties, paired TF-IDF + Logistic Regression with NLTK VADER lexicon scoring, and added Groq LLaMA 3.3 Q&A endpoints in FastAPI.',
+        architecture: 'Curated CSV Dataset (73 Records, 22 Parties) → Text Cleaning → TF-IDF Vectorizer + Logistic Regression & NLTK VADER → FastAPI REST Endpoints → React Analytics & Groq LLaMA 3.3 Chat',
+        stack: 'Python, FastAPI, Scikit-learn (TF-IDF, Logistic Regression), NLTK VADER, Groq API (llama-3.3-70b-versatile), React, JavaScript.',
+        implemented: [
+          'Curated dataset spanning 73 governance records (2005–2023) across 22 Indian political parties',
+          'Dual sentiment scoring pipeline combining TF-IDF + Logistic Regression with NLTK VADER',
+          'Interactive React exploration dashboard and Groq conversational query assistant'
+        ],
+        planned: [
+          'Expanding dataset scale via verified multilingual regional news ingestion pipelines',
+          'Formal holdout F1 / confusion-matrix benchmarking suite & response-latency profiling'
+        ],
+        decisions: 'Paired classical ML + VADER lexicon transparency with Groq LLaMA narrative explanations so numeric sentiment scores remain inspectable alongside generative summaries.',
+        contribution: 'Individual project: dataset compilation, NLP modeling pipeline, FastAPI backend routes, and React visualization frontend.',
+        methodology: 'Tested end-to-end classification and conversational query synthesis over the 73-record curated governance dataset.',
+        limitations: 'Current dataset size (73 curated records) limits generalization to unseen live social-media streams; multilingual regional text normalization is not yet implemented.',
+        improvements: 'Expand labeled corpus significantly and benchmark transformer classifiers (IndicBERT) against TF-IDF baselines.'
+      }
+    };
+
+    function openCaseStudy(key, shouldScroll = true) {
+      const data = CASE_STUDIES[key];
+      const panel = document.getElementById('case-study-panel');
+      if (!data || !panel) return;
+
+      document.querySelectorAll('.cs-tab-btn').forEach(btn => {
+        const active = btn.getAttribute('data-cs') === key;
+        btn.className = active
+          ? 'cs-tab-btn px-4 py-2 rounded-full text-xs font-mono font-semibold border transition-all bg-[#FA9500] text-[#0A0A0C] border-[#FA9500]'
+          : 'cs-tab-btn px-4 py-2 rounded-full text-xs font-mono font-semibold border transition-all bg-black/50 text-neutral-300 border-white/15 hover:border-[#FA9500]/60';
+      });
+
+      const implItems = data.implemented.map(item => `<li class="flex items-start gap-2"><span class="text-emerald-400 mt-0.5">✓</span><span>${item}</span></li>`).join('');
+      const planItems = data.planned.map(item => `<li class="flex items-start gap-2"><span class="text-amber-300 mt-0.5">◦</span><span>${item}</span></li>`).join('');
+
+      panel.innerHTML = `
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-white/[0.08] pb-5">
+          <div class="space-y-1.5">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="font-mono text-[11px] uppercase tracking-wider text-[#FA9500]">${data.badge}</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-white/5 border border-white/10 text-[10px] font-mono text-neutral-300">${data.status}</span>
+            </div>
+            <h3 class="font-editorial text-2xl sm:text-3xl font-bold text-white">${data.title}</h3>
+          </div>
+          <a href="${data.repo}" target="_blank" class="px-5 py-2.5 rounded-full bg-[#FA9500] text-[#0A0A0C] font-sans font-bold text-xs uppercase tracking-wider hover:bg-orange-400 transition-colors flex items-center gap-2 shrink-0 w-fit">
+            <span>Open GitHub</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-black/70 border border-[#FA9500]/25 font-mono text-xs text-neutral-200 leading-relaxed">
+          <div class="text-[10px] uppercase tracking-wider text-[#FA9500] mb-1">System Architecture Flow</div>
+          ${data.architecture}
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-sm font-sans text-neutral-300">
+          <div class="p-5 rounded-2xl bg-black/45 border border-white/[0.06] space-y-2">
+            <div class="text-xs font-tech uppercase tracking-wider text-[#FA9500]">1. Project Overview &amp; Problem Statement</div>
+            <p class="leading-relaxed">${data.overview}</p>
+            <p class="text-xs text-neutral-400 leading-relaxed pt-1"><strong class="text-neutral-200">Core Problem:</strong> ${data.problem}</p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-black/45 border border-white/[0.06] space-y-2">
+            <div class="text-xs font-tech uppercase tracking-wider text-[#FA9500]">2. Proposed &amp; Implemented Solution</div>
+            <p class="leading-relaxed">${data.solution}</p>
+            <p class="text-xs text-neutral-400 leading-relaxed pt-1"><strong class="text-neutral-200">Tech Stack:</strong> <span class="font-mono text-neutral-300">${data.stack}</span></p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-black/45 border border-emerald-500/20 space-y-2">
+            <div class="text-xs font-tech uppercase tracking-wider text-emerald-400">3. Implemented Components</div>
+            <ul class="space-y-1.5 text-xs leading-relaxed">${implItems}</ul>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-black/45 border border-amber-400/20 space-y-2">
+            <div class="text-xs font-tech uppercase tracking-wider text-amber-300">4. Planned / Future Extensions</div>
+            <ul class="space-y-1.5 text-xs leading-relaxed">${planItems}</ul>
+            <p class="text-xs text-neutral-400 leading-relaxed pt-2 border-t border-white/[0.06]"><strong class="text-neutral-200">Key Engineering Decision:</strong> ${data.decisions}</p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-black/45 border border-white/[0.06] space-y-2">
+            <div class="text-xs font-tech uppercase tracking-wider text-[#FA9500]">5. Individual Contribution &amp; Methodology</div>
+            <p class="text-xs leading-relaxed"><strong class="text-white">Role:</strong> ${data.contribution}</p>
+            <p class="text-xs text-neutral-400 leading-relaxed"><strong class="text-neutral-200">Evaluation / Methodology:</strong> ${data.methodology}</p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-black/45 border border-white/[0.06] space-y-2">
+            <div class="text-xs font-tech uppercase tracking-wider text-[#FA9500]">6. Limitations &amp; Next Improvements</div>
+            <p class="text-xs leading-relaxed"><strong class="text-white">Known Limitations:</strong> ${data.limitations}</p>
+            <p class="text-xs text-neutral-400 leading-relaxed"><strong class="text-neutral-200">Next Steps:</strong> ${data.improvements}</p>
+          </div>
+        </div>
+      `;
+
+      if (window.lucide) lucide.createIcons();
+      if (shouldScroll) {
+        document.getElementById('case-studies')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+    openCaseStudy('orchestration', false);
 
     // -------------------------------------------------------------
     // 13. LIVING INK-SKETCH CITY FOOTER CROWD (Refined Graphic-Novel Cast)
