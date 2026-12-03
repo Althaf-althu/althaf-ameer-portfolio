@@ -1584,143 +1584,183 @@
   </section>
 
   <!-- ========================================================================= -->
-  <!-- SECTION 4: ADDITIONAL PROJECTS (EXPANDED PORTFOLIO ARCHIVE)               -->
+  <!-- SECTION 05: ADDITIONAL PROJECTS (CATEGORIZED ENGINEERING ARCHIVE)          -->
   <!-- ========================================================================= -->
-  <section class="relative z-10 py-16 px-6 sm:px-12 max-w-6xl mx-auto border-t border-white/[0.08]">
+  <section id="additional-projects" class="relative z-10 py-20 px-6 sm:px-12 max-w-6xl mx-auto border-t border-white/[0.08]">
 
     <div class="space-y-3 mb-12 reveal-item">
-      <span class="font-tech text-xs uppercase tracking-[0.25em] text-[#FA9500] font-bold">ADDITIONAL
-        REPOSITORIES</span>
-      <h3 class="font-editorial text-2xl sm:text-3xl font-bold text-white">
-        More Engineering & Research Projects
-      </h3>
+      <div class="flex items-center gap-2">
+        <span class="w-3 h-3 rounded-full bg-[#FA9500] shadow-[0_0_12px_#FA9500]"></span>
+        <span class="font-tech text-xs uppercase tracking-[0.25em] text-[#FA9500] font-bold">05 / ADDITIONAL
+          PROJECTS</span>
+      </div>
+      <h2 class="font-editorial italic font-black text-3xl sm:text-5xl tracking-tight text-white">
+        Focused Domain Repositories
+      </h2>
+      <p class="font-sans text-neutral-400 text-base max-w-2xl leading-relaxed">
+        Supporting computer vision, classical machine learning, NLP, and exploratory analytics builds organized by
+        engineering domain with direct source links.
+      </p>
     </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+    <div class="space-y-10">
 
-      <!-- 1. Road Damage Detection -->
-      <a href="https://github.com/Althaf-althu" target="_blank"
-        class="bumble-card p-6 rounded-2xl space-y-3 group block reveal-item" data-delay="50">
-        <div class="flex items-center justify-between">
-          <span
-            class="px-2.5 py-1 rounded bg-[#FA9500]/10 border border-[#FA9500]/20 text-[11px] font-mono text-[#FA9500]">Computer
-            Vision</span>
-          <i data-lucide="arrow-up-right"
-            class="w-4 h-4 text-neutral-500 group-hover:text-[#FA9500] transition-colors"></i>
+      <!-- Category 1: Computer Vision -->
+      <div class="space-y-4 reveal-item" data-delay="60">
+        <div class="flex items-center justify-between border-b border-white/[0.08] pb-2.5">
+          <h3 class="font-tech text-xs uppercase tracking-[0.2em] text-[#FA9500] font-bold">Computer Vision</h3>
+          <span class="font-mono text-[11px] text-neutral-400">03 Repositories</span>
         </div>
-        <h4 class="font-editorial text-lg font-bold text-white group-hover:text-[#FA9500] transition-colors">Road Damage
-          Detection</h4>
-        <p class="text-xs font-sans text-neutral-400 leading-relaxed">
-          Deep learning object detection model identifying structural potholes, asphalt fissures, and road surface
-          hazards from video feeds.
-        </p>
-      </a>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
 
-      <!-- 2. Face Recognition Application -->
-      <a href="https://github.com/Althaf-althu" target="_blank"
-        class="bumble-card p-6 rounded-2xl space-y-3 group block reveal-item" data-delay="100">
-        <div class="flex items-center justify-between">
-          <span
-            class="px-2.5 py-1 rounded bg-[#FA9500]/10 border border-[#FA9500]/20 text-[11px] font-mono text-[#FA9500]">TensorFlow.js</span>
-          <i data-lucide="arrow-up-right"
-            class="w-4 h-4 text-neutral-500 group-hover:text-[#FA9500] transition-colors"></i>
-        </div>
-        <h4 class="font-editorial text-lg font-bold text-white group-hover:text-[#FA9500] transition-colors">Face
-          Recognition Application</h4>
-        <p class="text-xs font-sans text-neutral-400 leading-relaxed">
-          Real-time, client-side biometrics matching in browser via 68 facial landmarks and zero server data transfer.
-        </p>
-      </a>
+          <!-- Road Damage Detection -->
+          <a href="https://github.com/Althaf-althu/Road-damage-detection" target="_blank"
+            class="bumble-card p-6 rounded-2xl space-y-3 group block">
+            <div class="flex items-center justify-between">
+              <span
+                class="px-2.5 py-1 rounded bg-[#FA9500]/10 border border-[#FA9500]/20 text-[11px] font-mono text-[#FA9500]">YOLOv8
+                + PostGIS</span>
+              <i data-lucide="arrow-up-right"
+                class="w-4 h-4 text-neutral-500 group-hover:text-[#FA9500] transition-colors"></i>
+            </div>
+            <h4 class="font-editorial text-lg font-bold text-white group-hover:text-[#FA9500] transition-colors">Road
+              Damage Detection</h4>
+            <p class="text-xs font-sans text-neutral-400 leading-relaxed">
+              Full-stack road defect detection and prioritization platform using YOLOv8, Depth Anything V2, FastAPI,
+              PostgreSQL/PostGIS, Celery, and Next.js + Leaflet.
+            </p>
+          </a>
 
-      <!-- 3. Document Classification System -->
-      <a href="https://github.com/Althaf-althu" target="_blank"
-        class="bumble-card p-6 rounded-2xl space-y-3 group block reveal-item" data-delay="150">
-        <div class="flex items-center justify-between">
-          <span
-            class="px-2.5 py-1 rounded bg-[#FA9500]/10 border border-[#FA9500]/20 text-[11px] font-mono text-[#FA9500]">NLP
-            Classifier</span>
-          <i data-lucide="arrow-up-right"
-            class="w-4 h-4 text-neutral-500 group-hover:text-[#FA9500] transition-colors"></i>
-        </div>
-        <h4 class="font-editorial text-lg font-bold text-white group-hover:text-[#FA9500] transition-colors">Document
-          Classification System</h4>
-        <p class="text-xs font-sans text-neutral-400 leading-relaxed">
-          Automated multi-class textual document categorization pipeline utilizing semantic embeddings and scikit-learn.
-        </p>
-      </a>
+          <!-- Face Recognition Application -->
+          <a href="https://github.com/Althaf-althu/whose-that-face" target="_blank"
+            class="bumble-card p-6 rounded-2xl space-y-3 group block">
+            <div class="flex items-center justify-between">
+              <span
+                class="px-2.5 py-1 rounded bg-[#FA9500]/10 border border-[#FA9500]/20 text-[11px] font-mono text-[#FA9500]">TensorFlow.js</span>
+              <i data-lucide="arrow-up-right"
+                class="w-4 h-4 text-neutral-500 group-hover:text-[#FA9500] transition-colors"></i>
+            </div>
+            <h4 class="font-editorial text-lg font-bold text-white group-hover:text-[#FA9500] transition-colors">Face
+              Recognition App (CelebDetect)</h4>
+            <p class="text-xs font-sans text-neutral-400 leading-relaxed">
+              Browser-side face landmark &amp; 128-d descriptor matching with React, Node.js, and @vladmandic/face-api
+              running locally with TinyFaceDetector.
+            </p>
+          </a>
 
-      <!-- 4. Image Prediction using ResNet50 -->
-      <a href="https://github.com/Althaf-althu" target="_blank"
-        class="bumble-card p-6 rounded-2xl space-y-3 group block reveal-item" data-delay="200">
-        <div class="flex items-center justify-between">
-          <span
-            class="px-2.5 py-1 rounded bg-[#FA9500]/10 border border-[#FA9500]/20 text-[11px] font-mono text-[#FA9500]">Deep
-            Learning</span>
-          <i data-lucide="arrow-up-right"
-            class="w-4 h-4 text-neutral-500 group-hover:text-[#FA9500] transition-colors"></i>
-        </div>
-        <h4 class="font-editorial text-lg font-bold text-white group-hover:text-[#FA9500] transition-colors">Image
-          Prediction with ResNet50</h4>
-        <p class="text-xs font-sans text-neutral-400 leading-relaxed">
-          Transfer learning architecture using residual networks (ResNet50) for high-accuracy multi-class visual
-          inference.
-        </p>
-      </a>
+          <!-- Image Prediction using ResNet50 -->
+          <a href="https://github.com/Althaf-althu/image_predictor" target="_blank"
+            class="bumble-card p-6 rounded-2xl space-y-3 group block">
+            <div class="flex items-center justify-between">
+              <span
+                class="px-2.5 py-1 rounded bg-[#FA9500]/10 border border-[#FA9500]/20 text-[11px] font-mono text-[#FA9500]">PyTorch
+                ResNet50</span>
+              <i data-lucide="arrow-up-right"
+                class="w-4 h-4 text-neutral-500 group-hover:text-[#FA9500] transition-colors"></i>
+            </div>
+            <h4 class="font-editorial text-lg font-bold text-white group-hover:text-[#FA9500] transition-colors">Image
+              Prediction (ResNet50)</h4>
+            <p class="text-xs font-sans text-neutral-400 leading-relaxed">
+              Transfer-learning image classification service built with PyTorch ResNet50 (1,000 ImageNet categories),
+              FastAPI backend, and interactive upload UI.
+            </p>
+          </a>
 
-      <!-- 5. Customer Churn Prediction -->
-      <a href="https://github.com/Althaf-althu" target="_blank"
-        class="bumble-card p-6 rounded-2xl space-y-3 group block reveal-item" data-delay="250">
-        <div class="flex items-center justify-between">
-          <span
-            class="px-2.5 py-1 rounded bg-[#FA9500]/10 border border-[#FA9500]/20 text-[11px] font-mono text-[#FA9500]">Predictive
-            Analytics</span>
-          <i data-lucide="arrow-up-right"
-            class="w-4 h-4 text-neutral-500 group-hover:text-[#FA9500] transition-colors"></i>
         </div>
-        <h4 class="font-editorial text-lg font-bold text-white group-hover:text-[#FA9500] transition-colors">Customer
-          Churn Prediction</h4>
-        <p class="text-xs font-sans text-neutral-400 leading-relaxed">
-          End-to-end churn risk modeling analyzing customer behavioral trends, retention drivers, and attrition
-          probabilities.
-        </p>
-      </a>
+      </div>
 
-      <!-- 6. Netflix Exploratory Data Analysis -->
-      <a href="https://github.com/Althaf-althu" target="_blank"
-        class="bumble-card p-6 rounded-2xl space-y-3 group block reveal-item" data-delay="300">
-        <div class="flex items-center justify-between">
-          <span
-            class="px-2.5 py-1 rounded bg-[#FA9500]/10 border border-[#FA9500]/20 text-[11px] font-mono text-[#FA9500]">EDA
-            & Seaborn</span>
-          <i data-lucide="arrow-up-right"
-            class="w-4 h-4 text-neutral-500 group-hover:text-[#FA9500] transition-colors"></i>
+      <!-- Category 2: Applied Machine Learning -->
+      <div class="space-y-4 reveal-item" data-delay="120">
+        <div class="flex items-center justify-between border-b border-white/[0.08] pb-2.5">
+          <h3 class="font-tech text-xs uppercase tracking-[0.2em] text-[#FA9500] font-bold">Applied Machine Learning</h3>
+          <span class="font-mono text-[11px] text-neutral-400">02 Repositories</span>
         </div>
-        <h4 class="font-editorial text-lg font-bold text-white group-hover:text-[#FA9500] transition-colors">Netflix
-          Exploratory Data Analysis</h4>
-        <p class="text-xs font-sans text-neutral-400 leading-relaxed">
-          In-depth content distribution analytics, geographical trends, and genre cluster visualization using Pandas and
-          Seaborn.
-        </p>
-      </a>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
 
-      <!-- 7. Heart Disease Prediction -->
-      <a href="https://github.com/Althaf-althu" target="_blank"
-        class="bumble-card p-6 rounded-2xl space-y-3 group block md:col-span-2 lg:col-span-3 reveal-item"
-        data-delay="350">
-        <div class="flex items-center justify-between">
-          <span
-            class="px-2.5 py-1 rounded bg-[#FA9500]/10 border border-[#FA9500]/20 text-[11px] font-mono text-[#FA9500]">Clinical
-            ML</span>
-          <i data-lucide="arrow-up-right"
-            class="w-4 h-4 text-neutral-500 group-hover:text-[#FA9500] transition-colors"></i>
+          <!-- Customer Churn Prediction -->
+          <a href="https://github.com/Althaf-althu/customer-churn-survival-analysis" target="_blank"
+            class="bumble-card p-6 rounded-2xl space-y-3 group block">
+            <div class="flex items-center justify-between">
+              <span
+                class="px-2.5 py-1 rounded bg-[#FA9500]/10 border border-[#FA9500]/20 text-[11px] font-mono text-[#FA9500]">R
+                Shiny • Survival ML</span>
+              <i data-lucide="arrow-up-right"
+                class="w-4 h-4 text-neutral-500 group-hover:text-[#FA9500] transition-colors"></i>
+            </div>
+            <h4 class="font-editorial text-lg font-bold text-white group-hover:text-[#FA9500] transition-colors">
+              Customer Churn Survival Analysis</h4>
+            <p class="text-xs font-sans text-neutral-400 leading-relaxed">
+              Interactive R Shiny analytics dashboard applying Kaplan–Meier survival curves and Cox proportional hazards
+              modeling on synthetic customer churn cohorts.
+            </p>
+          </a>
+
+          <!-- Heart Disease Prediction -->
+          <a href="https://github.com/Althaf-althu/heart-disease-prediction" target="_blank"
+            class="bumble-card p-6 rounded-2xl space-y-3 group block">
+            <div class="flex items-center justify-between">
+              <span
+                class="px-2.5 py-1 rounded bg-[#FA9500]/10 border border-[#FA9500]/20 text-[11px] font-mono text-[#FA9500]">Scikit-learn</span>
+              <i data-lucide="arrow-up-right"
+                class="w-4 h-4 text-neutral-500 group-hover:text-[#FA9500] transition-colors"></i>
+            </div>
+            <h4 class="font-editorial text-lg font-bold text-white group-hover:text-[#FA9500] transition-colors">Heart
+              Disease Prediction Study</h4>
+            <p class="text-xs font-sans text-neutral-400 leading-relaxed">
+              Supervised ML benchmark across 1,025 records and 14 physiological features (80/20 split, StandardScaler)
+              comparing Logistic Regression, Random Forest, and KNN.
+            </p>
+          </a>
+
         </div>
-        <h4 class="font-editorial text-lg font-bold text-white group-hover:text-[#FA9500] transition-colors">Heart
-          Disease Prediction Engine</h4>
-        <p class="text-xs font-sans text-neutral-400 leading-relaxed">
-          Supervised classification pipeline identifying cardiovascular risk indicators from clinical physiological
-          metrics.
-        </p>
-      </a>
+      </div>
+
+      <!-- Category 3: NLP & Data Analytics -->
+      <div class="space-y-4 reveal-item" data-delay="180">
+        <div class="flex items-center justify-between border-b border-white/[0.08] pb-2.5">
+          <h3 class="font-tech text-xs uppercase tracking-[0.2em] text-[#FA9500] font-bold">NLP &amp; Data Analytics</h3>
+          <span class="font-mono text-[11px] text-neutral-400">02 Repositories</span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+          <!-- Document Classification System -->
+          <a href="https://github.com/Althaf-althu/document_classification" target="_blank"
+            class="bumble-card p-6 rounded-2xl space-y-3 group block">
+            <div class="flex items-center justify-between">
+              <span
+                class="px-2.5 py-1 rounded bg-[#FA9500]/10 border border-[#FA9500]/20 text-[11px] font-mono text-[#FA9500]">NLP
+                Classifier</span>
+              <i data-lucide="arrow-up-right"
+                class="w-4 h-4 text-neutral-500 group-hover:text-[#FA9500] transition-colors"></i>
+            </div>
+            <h4 class="font-editorial text-lg font-bold text-white group-hover:text-[#FA9500] transition-colors">Document
+              Classification System</h4>
+            <p class="text-xs font-sans text-neutral-400 leading-relaxed">
+              Automated text categorization pipeline applying preprocessing and supervised classification techniques to
+              organize multi-category documents.
+            </p>
+          </a>
+
+          <!-- Netflix Exploratory Data Analysis -->
+          <a href="https://github.com/Althaf-althu/netflix_analysis" target="_blank"
+            class="bumble-card p-6 rounded-2xl space-y-3 group block">
+            <div class="flex items-center justify-between">
+              <span
+                class="px-2.5 py-1 rounded bg-[#FA9500]/10 border border-[#FA9500]/20 text-[11px] font-mono text-[#FA9500]">EDA
+                &amp; Visualization</span>
+              <i data-lucide="arrow-up-right"
+                class="w-4 h-4 text-neutral-500 group-hover:text-[#FA9500] transition-colors"></i>
+            </div>
+            <h4 class="font-editorial text-lg font-bold text-white group-hover:text-[#FA9500] transition-colors">Netflix
+              Exploratory Data Analysis</h4>
+            <p class="text-xs font-sans text-neutral-400 leading-relaxed">
+              Exploratory analysis of catalog growth, regional distribution, and genre composition on netflix_titles.csv
+              using Pandas, NumPy, Matplotlib, and Seaborn.
+            </p>
+          </a>
+
+        </div>
+      </div>
 
     </div>
 
