@@ -175,6 +175,76 @@
       border-color: #FA9500;
       box-shadow: 0 0 10px rgba(250, 149, 0, 0.6);
     }
+
+    /* Animated Ink-Sketch City Footer Panorama */
+    .city-watermark {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 900;
+      letter-spacing: -0.05em;
+      color: rgba(10, 10, 12, 0.065);
+      user-select: none;
+      pointer-events: none;
+    }
+
+    @keyframes crowdWalkRight {
+      0% { transform: translateX(-18vw); opacity: 0; }
+      6% { opacity: 1; }
+      94% { opacity: 1; }
+      100% { transform: translateX(118vw); opacity: 0; }
+    }
+
+    @keyframes crowdWalkLeft {
+      0% { transform: translateX(118vw); opacity: 0; }
+      6% { opacity: 1; }
+      94% { opacity: 1; }
+      100% { transform: translateX(-18vw); opacity: 0; }
+    }
+
+    @keyframes crowdStepBob {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      25% { transform: translateY(-4px) rotate(-0.8deg); }
+      50% { transform: translateY(0) rotate(0deg); }
+      75% { transform: translateY(-3.5px) rotate(0.8deg); }
+    }
+
+    @keyframes crowdIdleSway {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(-3px) rotate(0.9deg); }
+    }
+
+    @keyframes heroSketchBreathe {
+      0%, 100% { transform: translateY(0) scale(1); }
+      50% { transform: translateY(-3px) scale(1.006); }
+    }
+
+    .crowd-walker-right {
+      left: 0;
+      animation: crowdWalkRight var(--walk-dur, 36s) linear var(--walk-delay, 0s) infinite;
+      will-change: transform, opacity;
+    }
+    .crowd-walker-left {
+      left: 0;
+      animation: crowdWalkLeft var(--walk-dur, 40s) linear var(--walk-delay, 0s) infinite;
+      will-change: transform, opacity;
+    }
+    .crowd-step-bob {
+      animation: crowdStepBob var(--bob-dur, 0.72s) ease-in-out infinite;
+      transform-origin: bottom center;
+    }
+    .crowd-idle-sway {
+      animation: crowdIdleSway var(--sway-dur, 4.2s) ease-in-out var(--sway-delay, 0s) infinite;
+      transform-origin: bottom center;
+    }
+    .hero-sketch-idle {
+      animation: heroSketchBreathe 4.5s ease-in-out infinite;
+      transform-origin: bottom center;
+    }
+    .crowd-char {
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), filter 0.3s ease;
+    }
+    .crowd-char:hover {
+      filter: drop-shadow(0 6px 14px rgba(250, 149, 0, 0.35));
+    }
   </style>
 </head>
 
