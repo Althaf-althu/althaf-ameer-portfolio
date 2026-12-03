@@ -1625,7 +1625,59 @@ insights = groq_client.chat.completions.create(
   </section>
 
   <!-- ========================================================================= -->
-  <!-- FOOTER                                                                    -->
+  <!-- ANIMATED INK-SKETCH CITY FOOTER BANNER (ABOVE ORIGINAL FOOTER)            -->
+  <!-- ========================================================================= -->
+  <section id="city-footer" aria-label="Illustrated Footer Banner" class="relative z-10 w-full border-t border-white/[0.08] bg-[#0A0A0C] overflow-hidden">
+    
+    <!-- Editorial Bar Above Illustration -->
+    <div class="max-w-6xl mx-auto px-6 sm:px-12 py-8 sm:py-10 flex items-center justify-between gap-4">
+      <h2 class="font-sans font-bold text-2xl sm:text-3xl tracking-tight text-white">
+        See you around.
+      </h2>
+      <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="group inline-flex items-center gap-2 text-xs sm:text-sm font-mono text-neutral-400 hover:text-[#FA9500] transition-colors">
+        <span>Back to top</span>
+        <i data-lucide="arrow-up" class="w-4 h-4 group-hover:-translate-y-0.5 transition-transform"></i>
+      </button>
+    </div>
+
+    <!-- Panoramic White Ink-Sketch Canvas Strip -->
+    <div id="city-panorama" class="relative w-full h-[250px] sm:h-[310px] lg:h-[360px] bg-white text-[#0A0A0C] overflow-hidden select-none border-y border-black/10">
+      
+      <!-- Layer 0: Giant Pale Watermark Behind Crowd -->
+      <div class="absolute inset-0 flex items-center justify-center pointer-events-none overflow-hidden z-0">
+        <span class="city-watermark text-[22vw] sm:text-[18vw] lg:text-[15.5vw] leading-none tracking-tighter uppercase">
+          ALTHAF.
+        </span>
+      </div>
+
+      <!-- Layer 1: Background Walking Crowd Container -->
+      <div id="city-walkers-back" class="absolute inset-0 pointer-events-none z-10" data-parallax="0.3"></div>
+
+      <!-- Layer 2: Midground Standing/Chatting Ink-Sketch Crowd -->
+      <div id="city-crowd-mid" class="absolute inset-0 pointer-events-none z-10" data-parallax="0.6"></div>
+
+      <!-- Layer 3: Center Main Character — Althaf Ink Sketch -->
+      <div class="absolute inset-x-0 bottom-0 h-[92%] sm:h-[95%] flex items-end justify-center pointer-events-none z-20" data-parallax="1.0">
+        <img
+          src="assets/althaf_sketch_character.png"
+          alt="Althaf Ameer Ink Sketch Character"
+          class="hero-sketch-idle crowd-char h-full w-auto max-w-[70vw] object-contain object-bottom drop-shadow-[0_10px_24px_rgba(10,10,12,0.14)] pointer-events-auto"
+        />
+      </div>
+
+      <!-- Layer 4: Foreground Busts & Walkers -->
+      <div id="city-crowd-front" class="absolute inset-0 pointer-events-none z-30" data-parallax="1.35"></div>
+
+      <!-- Subtle Corner Credit Pill -->
+      <div class="absolute bottom-2.5 right-4 z-40 px-2.5 py-1 rounded-full bg-white/90 border border-black/10 text-[10px] font-mono text-neutral-500 tracking-wider uppercase shadow-sm">
+        Sketched from portrait • Living Footer
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- FOOTER (ORIGINAL)                                                         -->
   <!-- ========================================================================= -->
   <footer class="relative z-10 border-t border-white/[0.08] py-12 px-6 sm:px-12 bg-[#0A0A0C]">
     <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6">
