@@ -2027,211 +2027,57 @@ RECOGNITION, HONORS & CERTIFICATIONS
     }
 
     // -------------------------------------------------------------
-    // 13. LIVING INK-SKETCH CITY FOOTER CROWD (Mid & Foreground Cast)
-    // Generates crisp monochrome comic ink-sketch people matching Althaf's portrait
+    // 13. LIVING INK-SKETCH CITY FOOTER CROWD (Refined Graphic-Novel Cast)
+    // Uses crisp black-and-white comic ink PNG character sprites flanking Althaf
     // -------------------------------------------------------------
-    function buildSketchCharacterSVG(variant, inkColor = '#0A0A0C') {
-      const fillWhite = '#FFFFFF';
-      const fillHair = inkColor;
-
-      const hairStyles = {
-        bun: `
-          <circle cx="50" cy="18" r="11" fill="${fillHair}" stroke="${inkColor}" stroke-width="2.2"/>
-          <path d="M31 44 C30 24, 70 24, 69 44 C64 36, 54 33, 50 36 C45 33, 35 36, 31 44 Z" fill="${fillHair}" stroke="${inkColor}" stroke-width="2.2"/>
-        `,
-        wavy: `
-          <path d="M27 56 C24 34, 34 19, 50 19 C66 19, 76 34, 73 58 C69 54, 67 42, 65 38 C59 31, 41 31, 35 38 C33 42, 31 53, 27 56 Z" fill="${fillHair}" stroke="${inkColor}" stroke-width="2.2" stroke-linejoin="round"/>
-        `,
-        curls: `
-          <path d="M30 43 C27 32, 32 21, 40 21 C43 16, 55 16, 59 21 C68 21, 73 32, 70 43 C66 37, 58 34, 50 35 C42 34, 34 37, 30 43 Z" fill="${fillHair}" stroke="${inkColor}" stroke-width="2.2"/>
-          <circle cx="36" cy="24" r="5.5" fill="${fillHair}"/>
-          <circle cx="49" cy="20" r="6" fill="${fillHair}"/>
-          <circle cx="62" cy="24" r="5.5" fill="${fillHair}"/>
-        `,
-        hijab: `
-          <path d="M26 78 C24 44, 31 20, 50 20 C69 20, 76 44, 74 78 L66 84 L34 84 Z" fill="${fillWhite}" stroke="${inkColor}" stroke-width="2.4" stroke-linejoin="round"/>
-          <path d="M33 44 C33 28, 67 28, 67 44" fill="none" stroke="${inkColor}" stroke-width="2"/>
-          <path d="M31 66 C42 74, 58 74, 69 66" fill="none" stroke="${inkColor}" stroke-width="1.8"/>
-        `,
-        elder: `
-          <path d="M31 42 C31 27, 41 21, 50 21 C59 21, 69 27, 69 42 C64 35, 36 35, 31 42 Z" fill="${fillWhite}" stroke="${inkColor}" stroke-width="2.2"/>
-          <path d="M35 28 C44 25, 56 25, 65 28" fill="none" stroke="${inkColor}" stroke-width="1.6"/>
-        `,
-        bob: `
-          <path d="M28 62 C27 32, 36 20, 50 20 C64 20, 73 32, 72 62 C67 59, 66 43, 64 37 C55 34, 43 34, 36 37 C34 43, 33 59, 28 62 Z" fill="${fillHair}" stroke="${inkColor}" stroke-width="2.2"/>
-        `,
-        cap: `
-          <path d="M31 38 C32 23, 68 23, 69 38 Z" fill="${fillHair}" stroke="${inkColor}" stroke-width="2.2"/>
-          <path d="M30 37 L78 39 C79 42, 71 42, 30 40 Z" fill="${fillHair}" stroke="${inkColor}" stroke-width="2"/>
-        `,
-        shortPart: `
-          <path d="M31 43 C30 26, 40 20, 52 20 C65 20, 70 29, 69 43 C64 36, 56 32, 43 34 C37 35, 34 39, 31 43 Z" fill="${fillHair}" stroke="${inkColor}" stroke-width="2.2"/>
-        `
-      };
-
-      const glassesMap = {
-        round: `
-          <circle cx="42.5" cy="48" r="5.5" fill="none" stroke="${inkColor}" stroke-width="1.9"/>
-          <circle cx="57.5" cy="48" r="5.5" fill="none" stroke="${inkColor}" stroke-width="1.9"/>
-          <line x1="48" y1="48" x2="52" y2="48" stroke="${inkColor}" stroke-width="1.9"/>
-        `,
-        square: `
-          <rect x="36.5" y="43.5" width="11.5" height="8" rx="2" fill="none" stroke="${inkColor}" stroke-width="2"/>
-          <rect x="52" y="43.5" width="11.5" height="8" rx="2" fill="none" stroke="${inkColor}" stroke-width="2"/>
-          <line x1="48" y1="47" x2="52" y2="47" stroke="${inkColor}" stroke-width="2"/>
-        `,
-        shades: `
-          <rect x="36" y="43.5" width="12" height="8.5" rx="2.5" fill="${inkColor}" stroke="${inkColor}" stroke-width="1.8"/>
-          <rect x="52" y="43.5" width="12" height="8.5" rx="2.5" fill="${inkColor}" stroke="${inkColor}" stroke-width="1.8"/>
-          <line x1="48" y1="46.5" x2="52" y2="46.5" stroke="${inkColor}" stroke-width="2"/>
-        `,
-        none: ''
-      };
-
-      const outfits = {
-        hoodie: `
-          <path d="M22 160 L24 94 C26 81, 38 76, 50 76 C62 76, 74 81, 76 94 L78 160 Z" fill="${fillWhite}" stroke="${inkColor}" stroke-width="2.4" stroke-linejoin="round"/>
-          <path d="M36 78 C43 89, 57 89, 64 78" fill="none" stroke="${inkColor}" stroke-width="2.2"/>
-          <line x1="44" y1="87" x2="44" y2="108" stroke="${inkColor}" stroke-width="1.7"/>
-          <line x1="56" y1="87" x2="56" y2="108" stroke="${inkColor}" stroke-width="1.7"/>
-          <line x1="30" y1="112" x2="29" y2="158" stroke="${inkColor}" stroke-width="1.8"/>
-          <line x1="70" y1="112" x2="71" y2="158" stroke="${inkColor}" stroke-width="1.8"/>
-        `,
-        blackTee: `
-          <path d="M21 160 L24 94 C26 81, 37 76, 50 76 C63 76, 74 81, 76 94 L79 160 Z" fill="${inkColor}" stroke="${inkColor}" stroke-width="2.4" stroke-linejoin="round"/>
-          <path d="M39 77 C44 85, 56 85, 61 77" fill="none" stroke="${fillWhite}" stroke-width="2"/>
-        `,
-        jacket: `
-          <path d="M20 160 L24 94 C26 81, 37 76, 50 76 C63 76, 74 81, 76 94 L80 160 Z" fill="${fillWhite}" stroke="${inkColor}" stroke-width="2.4"/>
-          <path d="M40 77 L46 160 M60 77 L54 160" fill="none" stroke="${inkColor}" stroke-width="2.1"/>
-          <path d="M33 83 L42 97 M67 83 L58 97" fill="none" stroke="${inkColor}" stroke-width="2"/>
-        `,
-        striped: `
-          <path d="M22 160 L25 94 C27 81, 38 76, 50 76 C62 76, 73 81, 75 94 L78 160 Z" fill="${fillWhite}" stroke="${inkColor}" stroke-width="2.4"/>
-          <line x1="25" y1="100" x2="75" y2="100" stroke="${inkColor}" stroke-width="2"/>
-          <line x1="24" y1="116" x2="76" y2="116" stroke="${inkColor}" stroke-width="2"/>
-          <line x1="23" y1="132" x2="77" y2="132" stroke="${inkColor}" stroke-width="2"/>
-          <line x1="22" y1="148" x2="78" y2="148" stroke="${inkColor}" stroke-width="2"/>
-        `,
-        sweater: `
-          <path d="M22 160 L25 94 C27 81, 38 76, 50 76 C62 76, 73 81, 75 94 L78 160 Z" fill="${fillWhite}" stroke="${inkColor}" stroke-width="2.4"/>
-          <path d="M36 77 L50 93 L64 77" fill="none" stroke="${inkColor}" stroke-width="2.2"/>
-          <path d="M41 77 L50 87 L59 77" fill="${inkColor}" stroke="${inkColor}" stroke-width="1.5"/>
-        `
-      };
-
-      const accessories = {
-        headphones: `
-          <path d="M31 74 C31 85, 69 85, 69 74" fill="none" stroke="${inkColor}" stroke-width="3"/>
-          <rect x="27" y="72" width="7" height="12" rx="3" fill="${inkColor}"/>
-          <rect x="66" y="72" width="7" height="12" rx="3" fill="${inkColor}"/>
-        `,
-        coffee: `
-          <path d="M62 114 L76 114 L74 134 L64 134 Z" fill="${fillWhite}" stroke="${inkColor}" stroke-width="2.1"/>
-          <rect x="61" y="110" width="16" height="4" rx="1.5" fill="${inkColor}"/>
-        `,
-        backpack: `
-          <path d="M33 82 L31 138 M67 82 L69 138" fill="none" stroke="${inkColor}" stroke-width="3.2"/>
-        `,
-        mustache: `
-          <path d="M43 59 C47 56, 53 56, 57 59 C54 61, 46 61, 43 59 Z" fill="${inkColor}"/>
-        `,
-        beard: `
-          <path d="M36 53 C37 64, 43 68, 50 68 C57 68, 63 64, 64 53 C61 60, 56 63, 50 63 C44 63, 39 60, 36 53 Z" fill="${inkColor}"/>
-        `,
-        none: ''
-      };
-
-      const flipTransform = variant.flip ? 'transform="translate(100,0) scale(-1,1)"' : '';
-      const eyes = variant.smile ? `
-        <circle cx="42.5" cy="48" r="1.7" fill="${inkColor}"/>
-        <circle cx="57.5" cy="48" r="1.7" fill="${inkColor}"/>
-        <path d="M43 59 Q50 64 57 59" fill="none" stroke="${inkColor}" stroke-width="2"/>
-      ` : `
-        <circle cx="42.5" cy="48" r="1.7" fill="${inkColor}"/>
-        <circle cx="57.5" cy="48" r="1.7" fill="${inkColor}"/>
-        <path d="M45 60 Q50 61.5 55 60" fill="none" stroke="${inkColor}" stroke-width="1.9"/>
-      `;
-
-      return `
-        <svg viewBox="0 0 100 160" class="w-full h-full overflow-visible" aria-hidden="true">
-          <g ${flipTransform}>
-            <!-- Outfit / Torso -->
-            ${outfits[variant.outfit] || outfits.hoodie}
-            <!-- Neck -->
-            <rect x="44" y="62" width="12" height="17" rx="4" fill="${fillWhite}" stroke="${inkColor}" stroke-width="2.2"/>
-            <!-- Ears -->
-            <circle cx="33" cy="49" r="4" fill="${fillWhite}" stroke="${inkColor}" stroke-width="2"/>
-            <circle cx="67" cy="49" r="4" fill="${fillWhite}" stroke="${inkColor}" stroke-width="2"/>
-            <!-- Head -->
-            <path d="M34 40 C34 26, 66 26, 66 40 L65 53 C64 62, 57 67, 50 67 C43 67, 36 62, 35 53 Z" fill="${fillWhite}" stroke="${inkColor}" stroke-width="2.4" stroke-linejoin="round"/>
-            <!-- Eyebrows -->
-            <path d="M38.5 42.5 Q42.5 40.5 46.5 42.5" fill="none" stroke="${inkColor}" stroke-width="1.9"/>
-            <path d="M53.5 42.5 Q57.5 40.5 61.5 42.5" fill="none" stroke="${inkColor}" stroke-width="1.9"/>
-            <!-- Nose -->
-            <path d="M50 47 L49 54 L52 55" fill="none" stroke="${inkColor}" stroke-width="1.8"/>
-            ${eyes}
-            <!-- Facial Hair / Accessories behind hair -->
-            ${variant.facial ? accessories[variant.facial] : ''}
-            <!-- Hair / Headwear -->
-            ${hairStyles[variant.hair] || hairStyles.shortPart}
-            <!-- Glasses -->
-            ${glassesMap[variant.glasses || 'none']}
-            <!-- Outfit Accessories -->
-            ${variant.acc ? accessories[variant.acc] : ''}
-          </g>
-        </svg>
-      `;
-    }
-
     function populateCityCrowd() {
       const midContainer = document.getElementById('city-crowd-mid');
       const frontContainer = document.getElementById('city-crowd-front');
       if (!midContainer || !frontContainer) return;
 
       const midCast = [
-        { left: '2%',  h: '72%', hair: 'wavy',      outfit: 'jacket',   glasses: 'none',   smile: true,  sway: 4.4, delay: 0.1 },
-        { left: '10%', h: '76%', hair: 'shortPart', outfit: 'blackTee', glasses: 'square', smile: true,  acc: 'headphones', sway: 5.1, delay: 0.7 },
-        { left: '18%', h: '68%', hair: 'hijab',     outfit: 'sweater',  glasses: 'round',  smile: true,  sway: 4.8, delay: 1.2 },
-        { left: '26%', h: '75%', hair: 'elder',     outfit: 'sweater',  glasses: 'square', smile: true,  facial: 'mustache', sway: 5.5, delay: 0.4 },
-        { left: '34%', h: '71%', hair: 'bun',       outfit: 'striped',  glasses: 'round',  smile: true,  acc: 'coffee', sway: 4.3, delay: 1.6 },
-        { left: '60%', h: '73%', hair: 'bob',       outfit: 'hoodie',   glasses: 'none',   smile: true,  flip: true, sway: 4.6, delay: 0.5 },
-        { left: '68%', h: '77%', hair: 'cap',       outfit: 'jacket',   glasses: 'shades', smile: false, flip: true, acc: 'backpack', sway: 5.0, delay: 1.1 },
-        { left: '76%', h: '70%', hair: 'curls',     outfit: 'blackTee', glasses: 'none',   smile: true,  facial: 'beard', flip: true, sway: 4.2, delay: 0.3 },
-        { left: '84%', h: '75%', hair: 'hijab',     outfit: 'jacket',   glasses: 'none',   smile: true,  flip: true, sway: 5.3, delay: 1.4 },
-        { left: '92%', h: '72%', hair: 'elder',     outfit: 'hoodie',   glasses: 'round',  smile: true,  flip: true, sway: 4.7, delay: 0.8 },
+        { left: '1%',  h: '48%', src: 'assets/crowd_1.png',  flip: false, sway: 4.5, delay: 0.1 },
+        { left: '9%',  h: '50%', src: 'assets/crowd_2.png',  flip: false, sway: 5.1, delay: 0.6 },
+        { left: '17%', h: '47%', src: 'assets/crowd_3.png',  flip: false, sway: 4.8, delay: 1.1 },
+        { left: '25%', h: '51%', src: 'assets/crowd_4.png',  flip: false, sway: 5.4, delay: 0.3 },
+        { left: '34%', h: '49%', src: 'assets/crowd_5.png',  flip: false, sway: 4.3, delay: 1.5 },
+        { left: '59%', h: '50%', src: 'assets/crowd_8.png',  flip: false, sway: 4.7, delay: 0.4 },
+        { left: '67%', h: '52%', src: 'assets/crowd_6.png',  flip: true,  sway: 5.0, delay: 1.0 },
+        { left: '75%', h: '48%', src: 'assets/crowd_9.png',  flip: false, sway: 4.4, delay: 0.2 },
+        { left: '83%', h: '51%', src: 'assets/crowd_10.png', flip: true,  sway: 5.3, delay: 1.3 },
+        { left: '91%', h: '49%', src: 'assets/crowd_7.png',  flip: true,  sway: 4.6, delay: 0.8 },
       ];
 
       const frontCast = [
-        { left: '-1%', h: '64%', hair: 'bun',       outfit: 'blackTee', glasses: 'round',  smile: true,  sway: 5.2, delay: 0.2 },
-        { left: '13%', h: '60%', hair: 'curls',     outfit: 'striped',  glasses: 'none',   smile: true,  acc: 'backpack', sway: 4.6, delay: 1.0 },
-        { left: '29%', h: '56%', hair: 'bob',       outfit: 'sweater',  glasses: 'square', smile: true,  sway: 4.9, delay: 0.6 },
-        { left: '65%', h: '57%', hair: 'shortPart', outfit: 'hoodie',   glasses: 'round',  smile: false, facial: 'beard', flip: true, acc: 'coffee', sway: 4.5, delay: 0.9 },
-        { left: '80%', h: '62%', hair: 'wavy',      outfit: 'blackTee', glasses: 'shades', smile: true,  flip: true, sway: 5.4, delay: 0.3 },
-        { left: '93%', h: '66%', hair: 'cap',       outfit: 'jacket',   glasses: 'none',   smile: true,  flip: true, acc: 'headphones', sway: 4.8, delay: 1.3 },
+        { left: '-1%', h: '56%', src: 'assets/crowd_6.png',  flip: false, sway: 5.2, delay: 0.2 },
+        { left: '12%', h: '54%', src: 'assets/crowd_7.png',  flip: false, sway: 4.6, delay: 0.9 },
+        { left: '27%', h: '52%', src: 'assets/crowd_2.png',  flip: false, sway: 4.9, delay: 0.5 },
+        { left: '64%', h: '53%', src: 'assets/crowd_4.png',  flip: true,  sway: 4.5, delay: 0.8 },
+        { left: '78%', h: '55%', src: 'assets/crowd_3.png',  flip: false, sway: 5.4, delay: 0.3 },
+        { left: '90%', h: '58%', src: 'assets/crowd_10.png', flip: true,  sway: 4.8, delay: 1.2 },
       ];
 
-      midCast.forEach((char) => {
-        const el = document.createElement('div');
-        el.className = 'crowd-char crowd-idle-sway absolute bottom-0 aspect-[100/160] pointer-events-auto';
-        el.style.left = char.left;
-        el.style.height = char.h;
-        el.style.setProperty('--sway-dur', `${char.sway}s`);
-        el.style.setProperty('--sway-delay', `${char.delay}s`);
-        el.innerHTML = buildSketchCharacterSVG(char, '#1A1A20');
-        midContainer.appendChild(el);
-      });
+      function createSpriteEl(char, isFront) {
+        const wrap = document.createElement('div');
+        wrap.className = `crowd-char crowd-idle-sway absolute bottom-0 pointer-events-auto ${isFront ? 'drop-shadow-[0_6px_14px_rgba(10,10,12,0.12)]' : 'opacity-90'}`;
+        wrap.style.left = char.left;
+        wrap.style.height = char.h;
+        wrap.style.setProperty('--sway-dur', `${char.sway}s`);
+        wrap.style.setProperty('--sway-delay', `${char.delay}s`);
 
-      frontCast.forEach((char) => {
-        const el = document.createElement('div');
-        el.className = 'crowd-char crowd-idle-sway absolute bottom-0 aspect-[100/160] pointer-events-auto drop-shadow-[0_4px_10px_rgba(0,0,0,0.08)]';
-        el.style.left = char.left;
-        el.style.height = char.h;
-        el.style.setProperty('--sway-dur', `${char.sway}s`);
-        el.style.setProperty('--sway-delay', `${char.delay}s`);
-        el.innerHTML = buildSketchCharacterSVG(char, '#0A0A0C');
-        frontContainer.appendChild(el);
-      });
+        const img = document.createElement('img');
+        img.src = char.src;
+        img.alt = 'Refined comic ink character';
+        img.loading = 'lazy';
+        img.className = 'h-full w-auto object-contain object-bottom select-none';
+        if (char.flip) img.style.transform = 'scaleX(-1)';
+
+        wrap.appendChild(img);
+        return wrap;
+      }
+
+      midCast.forEach((char) => midContainer.appendChild(createSpriteEl(char, false)));
+      frontCast.forEach((char) => frontContainer.appendChild(createSpriteEl(char, true)));
     }
     populateCityCrowd();
 
@@ -2242,28 +2088,36 @@ RECOGNITION, HONORS & CERTIFICATIONS
       const backWalkers = document.getElementById('city-walkers-back');
       if (!backWalkers) return;
 
+      // Note: crowd_7 faces right naturally; crowd_10 faces slightly left; crowd_6 holds coffee facing right
       const walkers = [
-        { dir: 'right', dur: 34, delay: -4,  bob: 0.68, h: '80%', op: 0.28, hair: 'shortPart', outfit: 'hoodie',   glasses: 'none',   acc: 'backpack' },
-        { dir: 'left',  dur: 39, delay: -14, bob: 0.74, h: '76%', op: 0.34, hair: 'bun',       outfit: 'jacket',   glasses: 'round',  acc: 'coffee', flip: true },
-        { dir: 'right', dur: 44, delay: -22, bob: 0.78, h: '83%', op: 0.25, hair: 'elder',     outfit: 'sweater',  glasses: 'square', facial: 'mustache' },
-        { dir: 'left',  dur: 32, delay: -8,  bob: 0.64, h: '78%', op: 0.32, hair: 'wavy',      outfit: 'blackTee', glasses: 'none',   flip: true },
-        { dir: 'right', dur: 37, delay: -19, bob: 0.71, h: '75%', op: 0.30, hair: 'hijab',     outfit: 'striped',  glasses: 'round' },
-        { dir: 'left',  dur: 42, delay: -29, bob: 0.75, h: '81%', op: 0.27, hair: 'cap',       outfit: 'hoodie',   glasses: 'shades', acc: 'headphones', flip: true },
+        { dir: 'right', dur: 32, delay: -3,  bob: 0.66, h: '44%', op: 0.28, src: 'assets/crowd_7.png',  flip: false },
+        { dir: 'left',  dur: 38, delay: -12, bob: 0.72, h: '43%', op: 0.33, src: 'assets/crowd_10.png', flip: false },
+        { dir: 'right', dur: 42, delay: -21, bob: 0.76, h: '45%', op: 0.26, src: 'assets/crowd_6.png',  flip: false },
+        { dir: 'left',  dur: 35, delay: -7,  bob: 0.64, h: '44%', op: 0.31, src: 'assets/crowd_7.png',  flip: true },
+        { dir: 'right', dur: 40, delay: -17, bob: 0.70, h: '42%', op: 0.29, src: 'assets/crowd_10.png', flip: true },
+        { dir: 'left',  dur: 45, delay: -28, bob: 0.75, h: '45%', op: 0.27, src: 'assets/crowd_6.png',  flip: true },
       ];
 
       walkers.forEach((w) => {
         const track = document.createElement('div');
-        track.className = `${w.dir === 'right' ? 'crowd-walker-right' : 'crowd-walker-left'} absolute bottom-0 aspect-[100/160]`;
+        track.className = `${w.dir === 'right' ? 'crowd-walker-right' : 'crowd-walker-left'} absolute bottom-0`;
         track.style.height = w.h;
         track.style.setProperty('--walk-dur', `${w.dur}s`);
         track.style.setProperty('--walk-delay', `${w.delay}s`);
 
         const bobber = document.createElement('div');
-        bobber.className = 'crowd-step-bob w-full h-full';
+        bobber.className = 'crowd-step-bob h-full w-auto';
         bobber.style.opacity = w.op;
         bobber.style.setProperty('--bob-dur', `${w.bob}s`);
-        bobber.innerHTML = buildSketchCharacterSVG(w, '#52525B');
 
+        const img = document.createElement('img');
+        img.src = w.src;
+        img.alt = 'Walking ink pedestrian';
+        img.loading = 'lazy';
+        img.className = 'h-full w-auto object-contain object-bottom select-none';
+        if (w.flip) img.style.transform = 'scaleX(-1)';
+
+        bobber.appendChild(img);
         track.appendChild(bobber);
         backWalkers.appendChild(track);
       });
