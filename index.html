@@ -1,16 +1,20 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Althaf Ameer | AI & Data Science Engineer</title>
-  <meta name="description" content="Portfolio of Althaf Ameer — AI & Data Science Engineer. Building intelligent systems, turning data into decisions, and engineering ideas into reality.">
+  <meta name="description"
+    content="Portfolio of Althaf Ameer — AI & Data Science Engineer. Building intelligent systems, turning data into decisions, and engineering ideas into reality.">
   <link rel="icon" href="assets/althaf_avatar_isolated.png" type="image/png">
 
   <!-- Google Fonts: Alex Brush (Signature), Fraunces (Chunky editorial display), Plus Jakarta Sans, Space Grotesk, JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,800;0,9..144,900;1,9..144,700;1,9..144,900&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,800;0,9..144,900;1,9..144,700;1,9..144,900&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -66,13 +70,16 @@
     ::-webkit-scrollbar {
       width: 8px;
     }
+
     ::-webkit-scrollbar-track {
       background: #0A0A0C;
     }
+
     ::-webkit-scrollbar-thumb {
       background: #262630;
       border-radius: 4px;
     }
+
     ::-webkit-scrollbar-thumb:hover {
       background: #FA9500;
     }
@@ -96,9 +103,7 @@
 
     /* 3D Depth of Field Effect for Hero Avatar */
     .avatar-depth-field {
-      filter: drop-shadow(0 8px 16px rgba(10, 10, 12, 0.22))
-              drop-shadow(0 24px 48px rgba(10, 10, 12, 0.35))
-              drop-shadow(0 48px 96px rgba(10, 10, 12, 0.45));
+      filter: drop-shadow(0 8px 16px rgba(10, 10, 12, 0.22)) drop-shadow(0 24px 48px rgba(10, 10, 12, 0.35)) drop-shadow(0 48px 96px rgba(10, 10, 12, 0.45));
     }
 
     /* Floating Round Let's Talk CTA Badge */
@@ -106,6 +111,7 @@
       box-shadow: 0 15px 35px -5px rgba(0, 0, 0, 0.28), 0 0 15px rgba(250, 149, 0, 0.25);
       transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
     }
+
     .round-cta-talk:hover {
       transform: translateY(-4px) scale(1.08) rotate(3deg);
       box-shadow: 0 20px 45px -5px rgba(0, 0, 0, 0.38), 0 0 25px rgba(255, 255, 255, 0.4);
@@ -113,13 +119,17 @@
 
     /* Organic Floating Badge Animation */
     @keyframes floatBadge {
-      0%, 100% {
+
+      0%,
+      100% {
         transform: translateY(0) rotate(0deg);
       }
+
       50% {
         transform: translateY(-8px) rotate(1.5deg);
       }
     }
+
     .animate-badge-float {
       animation: floatBadge 4.5s ease-in-out infinite;
     }
@@ -130,6 +140,7 @@
       border: 1px solid rgba(250, 149, 0, 0.14);
       transition: border-color 0.3s ease, box-shadow 0.3s ease;
     }
+
     .bumble-card:hover {
       border-color: rgba(250, 149, 0, 0.45);
       box-shadow: 0 16px 40px -10px rgba(0, 0, 0, 0.9), 0 0 25px rgba(250, 149, 0, 0.12);
@@ -142,6 +153,7 @@
       transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
       will-change: opacity, transform;
     }
+
     .reveal-item.is-revealed {
       opacity: 1;
       transform: translateY(0);
@@ -149,11 +161,13 @@
 
     /* Simple Black Dot Custom Cursor (Desktop Only) */
     @media (hover: hover) and (pointer: fine) {
+
       .custom-cursor-active,
       .custom-cursor-active * {
         cursor: none !important;
       }
     }
+
     #cursor-dot {
       pointer-events: none;
       position: fixed;
@@ -169,6 +183,7 @@
       transition: opacity 0.2s ease, transform 0.15s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.15s ease, border-color 0.15s ease;
       box-shadow: 0 0 3px rgba(0, 0, 0, 0.8), 0 0 6px rgba(255, 255, 255, 0.2);
     }
+
     #cursor-dot.cursor-hover {
       transform: translate(-50%, -50%) scale(1.6);
       background-color: #000000;
@@ -180,41 +195,94 @@
     .city-watermark {
       font-family: 'Plus Jakarta Sans', sans-serif;
       font-weight: 900;
-      letter-spacing: -0.05em;
-      color: rgba(10, 10, 12, 0.065);
+      letter-spacing: -0.04em;
+      color: rgba(10, 10, 12, 0.16);
       user-select: none;
       pointer-events: none;
     }
 
     @keyframes crowdWalkRight {
-      0% { transform: translateX(-18vw); opacity: 0; }
-      6% { opacity: 1; }
-      94% { opacity: 1; }
-      100% { transform: translateX(118vw); opacity: 0; }
+      0% {
+        transform: translateX(-18vw);
+        opacity: 0;
+      }
+
+      6% {
+        opacity: 1;
+      }
+
+      94% {
+        opacity: 1;
+      }
+
+      100% {
+        transform: translateX(118vw);
+        opacity: 0;
+      }
     }
 
     @keyframes crowdWalkLeft {
-      0% { transform: translateX(118vw); opacity: 0; }
-      6% { opacity: 1; }
-      94% { opacity: 1; }
-      100% { transform: translateX(-18vw); opacity: 0; }
+      0% {
+        transform: translateX(118vw);
+        opacity: 0;
+      }
+
+      6% {
+        opacity: 1;
+      }
+
+      94% {
+        opacity: 1;
+      }
+
+      100% {
+        transform: translateX(-18vw);
+        opacity: 0;
+      }
     }
 
     @keyframes crowdStepBob {
-      0%, 100% { transform: translateY(0) rotate(0deg); }
-      25% { transform: translateY(-4px) rotate(-0.8deg); }
-      50% { transform: translateY(0) rotate(0deg); }
-      75% { transform: translateY(-3.5px) rotate(0.8deg); }
+
+      0%,
+      100% {
+        transform: translateY(0) rotate(0deg);
+      }
+
+      25% {
+        transform: translateY(-4px) rotate(-0.8deg);
+      }
+
+      50% {
+        transform: translateY(0) rotate(0deg);
+      }
+
+      75% {
+        transform: translateY(-3.5px) rotate(0.8deg);
+      }
     }
 
     @keyframes crowdIdleSway {
-      0%, 100% { transform: translateY(0) rotate(0deg); }
-      50% { transform: translateY(-3px) rotate(0.9deg); }
+
+      0%,
+      100% {
+        transform: translateY(0) rotate(0deg);
+      }
+
+      50% {
+        transform: translateY(-3px) rotate(0.9deg);
+      }
     }
 
     @keyframes heroSketchBreathe {
-      0%, 100% { transform: translateY(0) scale(1); }
-      50% { transform: translateY(-3px) scale(1.006); }
+
+      0%,
+      100% {
+        transform: translateY(0) scale(1);
+      }
+
+      50% {
+        transform: translateY(-3px) scale(1.006);
+      }
     }
 
     .crowd-walker-right {
@@ -222,26 +290,32 @@
       animation: crowdWalkRight var(--walk-dur, 36s) linear var(--walk-delay, 0s) infinite;
       will-change: transform, opacity;
     }
+
     .crowd-walker-left {
       left: 0;
       animation: crowdWalkLeft var(--walk-dur, 40s) linear var(--walk-delay, 0s) infinite;
       will-change: transform, opacity;
     }
+
     .crowd-step-bob {
       animation: crowdStepBob var(--bob-dur, 0.72s) ease-in-out infinite;
       transform-origin: bottom center;
     }
+
     .crowd-idle-sway {
       animation: crowdIdleSway var(--sway-dur, 4.2s) ease-in-out var(--sway-delay, 0s) infinite;
       transform-origin: bottom center;
     }
+
     .hero-sketch-idle {
       animation: heroSketchBreathe 4.5s ease-in-out infinite;
       transform-origin: bottom center;
     }
+
     #althaf-footer-sketch {
       transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), filter 0.3s ease;
     }
+
     #althaf-footer-sketch:hover {
       filter: drop-shadow(0 12px 26px rgba(250, 149, 0, 0.42));
     }
@@ -287,20 +361,24 @@
   </style>
 </head>
 
-<body class="min-h-screen bg-[#0A0A0C] text-white flex flex-col antialiased selection:bg-[#FA9500] selection:text-[#0A0A0C]">
+<body
+  class="min-h-screen bg-[#0A0A0C] text-white flex flex-col antialiased selection:bg-[#FA9500] selection:text-[#0A0A0C]">
 
   <!-- ========================================================================= -->
   <!-- 1. SMOOTH PRELOADER CURTAIN                                              -->
   <!-- ========================================================================= -->
-  <div id="preloader" class="fixed inset-0 z-[100] bg-[#0A0A0C] flex flex-col items-center justify-center transition-transform duration-700 ease-[cubic-bezier(0.77,0,0.175,1)]">
+  <div id="preloader"
+    class="fixed inset-0 z-[100] bg-[#0A0A0C] flex flex-col items-center justify-center transition-transform duration-700 ease-[cubic-bezier(0.77,0,0.175,1)]">
     <div class="relative flex flex-col items-center space-y-6">
-      
+
       <!-- Glowing Monogram Ring -->
-      <div class="relative w-20 h-20 rounded-2xl bg-[#121216] border border-[#FA9500]/40 flex items-center justify-center shadow-[0_0_35px_rgba(250,149,0,0.25)]">
+      <div
+        class="relative w-20 h-20 rounded-2xl bg-[#121216] border border-[#FA9500]/40 flex items-center justify-center shadow-[0_0_35px_rgba(250,149,0,0.25)]">
         <span class="font-editorial text-3xl font-black text-[#FA9500]">A</span>
-        <div class="absolute inset-0 rounded-2xl border-2 border-[#FA9500] animate-ping opacity-20 pointer-events-none"></div>
+        <div class="absolute inset-0 rounded-2xl border-2 border-[#FA9500] animate-ping opacity-20 pointer-events-none">
+        </div>
       </div>
-      
+
       <!-- Live Progress Percentage -->
       <div class="flex items-baseline space-x-1 font-mono">
         <span id="loader-percent" class="text-3xl font-bold text-white tracking-tight">0</span>
@@ -309,7 +387,8 @@
 
       <!-- Minimal Progress Bar Line -->
       <div class="w-48 h-1 bg-white/10 rounded-full overflow-hidden">
-        <div id="loader-bar" class="h-full bg-gradient-to-r from-[#FA9500] to-yellow-300 w-0 transition-all duration-100 ease-out"></div>
+        <div id="loader-bar"
+          class="h-full bg-gradient-to-r from-[#FA9500] to-yellow-300 w-0 transition-all duration-100 ease-out"></div>
       </div>
 
       <div class="text-[11px] font-tech uppercase tracking-[0.25em] text-neutral-400">
@@ -321,7 +400,9 @@
   <!-- ========================================================================= -->
   <!-- 2. SCROLL READING PROGRESS BAR                                            -->
   <!-- ========================================================================= -->
-  <div id="scroll-progress-bar" class="fixed top-0 left-0 h-[3px] bg-gradient-to-r from-[#FA9500] via-yellow-400 to-[#FA9500] z-[90] w-0 transition-all duration-75 ease-out shadow-[0_0_12px_#FA9500]"></div>
+  <div id="scroll-progress-bar"
+    class="fixed top-0 left-0 h-[3px] bg-gradient-to-r from-[#FA9500] via-yellow-400 to-[#FA9500] z-[90] w-0 transition-all duration-75 ease-out shadow-[0_0_12px_#FA9500]">
+  </div>
 
   <!-- ========================================================================= -->
   <!-- 3. SIMPLE BLACK DOT CUSTOM CURSOR (Desktop Only)                          -->
@@ -331,7 +412,8 @@
   <!-- ========================================================================= -->
   <!-- 4. FLOATING BACK TO TOP BUTTON                                            -->
   <!-- ========================================================================= -->
-  <button id="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Back to top" class="fixed bottom-6 left-6 z-40 p-3.5 rounded-full bg-[#181820]/90 backdrop-blur-md border border-[#FA9500]/30 text-[#FA9500] shadow-[0_0_20px_rgba(0,0,0,0.6)] opacity-0 translate-y-6 pointer-events-none transition-all duration-300 hover:scale-110 hover:border-[#FA9500] group">
+  <button id="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Back to top"
+    class="fixed bottom-6 left-6 z-40 p-3.5 rounded-full bg-[#181820]/90 backdrop-blur-md border border-[#FA9500]/30 text-[#FA9500] shadow-[0_0_20px_rgba(0,0,0,0.6)] opacity-0 translate-y-6 pointer-events-none transition-all duration-300 hover:scale-110 hover:border-[#FA9500] group">
     <i data-lucide="arrow-up" class="w-5 h-5 group-hover:-translate-y-0.5 transition-transform"></i>
   </button>
 
@@ -339,45 +421,61 @@
   <!-- 5. HERO LANDING SPACE: #FA9500 POSTER WITH LEFT-SHIFTED "ALTHAF AMEER."   -->
   <!-- ========================================================================= -->
   <div class="w-full p-3 sm:p-5 md:p-6 lg:p-8">
-    <div id="hero-card" class="relative w-full min-h-[720px] sm:min-h-[760px] lg:min-h-[800px] xl:min-h-[860px] h-[92vh] max-h-[980px] rounded-[24px] sm:rounded-[36px] lg:rounded-[44px] bg-[#FA9500] text-white overflow-hidden shadow-2xl shadow-orange-500/10 flex flex-col justify-between">
+    <div id="hero-card"
+      class="relative w-full min-h-[720px] sm:min-h-[760px] lg:min-h-[800px] xl:min-h-[860px] h-[92vh] max-h-[980px] rounded-[24px] sm:rounded-[36px] lg:rounded-[44px] bg-[#FA9500] text-white overflow-hidden shadow-2xl shadow-orange-500/10 flex flex-col justify-between">
 
       <!-- ========================================================= -->
       <!-- TOP NAVIGATION BAR                                        -->
       <!-- ========================================================= -->
-      <nav class="relative z-30 w-full px-6 sm:px-10 lg:px-14 pt-5 sm:pt-6 pb-2 sm:pb-3 flex items-center justify-between">
-        
+      <nav
+        class="relative z-30 w-full px-6 sm:px-10 lg:px-14 pt-5 sm:pt-6 pb-2 sm:pb-3 flex items-center justify-between">
+
         <!-- Left: Handwritten Signature Brand Name -->
         <a href="#hero-card" class="group flex items-center gap-1 select-none py-1">
-          <span class="signature-font text-3xl sm:text-4xl text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.18)] -rotate-3 group-hover:rotate-0 group-hover:scale-105 transition-all duration-300 tracking-wide font-normal">
+          <span
+            class="signature-font text-3xl sm:text-4xl text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.18)] -rotate-3 group-hover:rotate-0 group-hover:scale-105 transition-all duration-300 tracking-wide font-normal">
             Althaf Ameer
           </span>
         </a>
 
         <!-- Center: Floating Pill Navigation with Dynamic Spotlight Glow & Selection Box -->
-        <div id="nav-pill-wrapper" class="relative hidden md:flex items-center p-1 rounded-full bg-white/20 backdrop-blur-xl border border-white/30 shadow-sm font-sans text-xs font-semibold text-white overflow-hidden">
-          
+        <div id="nav-pill-wrapper"
+          class="relative hidden md:flex items-center p-1 rounded-full bg-white/20 backdrop-blur-xl border border-white/30 shadow-sm font-sans text-xs font-semibold text-white overflow-hidden">
+
           <!-- Circular Shaped Glow that follows cursor -->
-          <div id="nav-circular-glow" class="pointer-events-none absolute w-28 h-28 rounded-full bg-white/40 blur-md -translate-x-1/2 -translate-y-1/2 opacity-0 transition-opacity duration-200"></div>
+          <div id="nav-circular-glow"
+            class="pointer-events-none absolute w-28 h-28 rounded-full bg-white/40 blur-md -translate-x-1/2 -translate-y-1/2 opacity-0 transition-opacity duration-200">
+          </div>
 
           <!-- Sliding Selection Box / Pill Highlight -->
-          <div id="nav-selection-box" class="pointer-events-none absolute rounded-full bg-white shadow-[0_2px_15px_rgba(0,0,0,0.15)] transition-all duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] opacity-0"></div>
+          <div id="nav-selection-box"
+            class="pointer-events-none absolute rounded-full bg-white shadow-[0_2px_15px_rgba(0,0,0,0.15)] transition-all duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] opacity-0">
+          </div>
 
           <!-- Navigation Links -->
-          <a href="#hero-card" class="nav-link-item relative z-10 px-4 py-1.5 rounded-full transition-colors duration-200 text-white">Home</a>
-          <a href="#about" class="nav-link-item relative z-10 px-4 py-1.5 rounded-full transition-colors duration-200 text-white">About Me</a>
-          <a href="#projects" class="nav-link-item relative z-10 px-4 py-1.5 rounded-full transition-colors duration-200 text-white">Projects</a>
-          <a href="#skills" class="nav-link-item relative z-10 px-4 py-1.5 rounded-full transition-colors duration-200 text-white">Skills</a>
-          <a href="#recognition" class="nav-link-item relative z-10 px-4 py-1.5 rounded-full transition-colors duration-200 text-white">Honors</a>
+          <a href="#hero-card"
+            class="nav-link-item relative z-10 px-4 py-1.5 rounded-full transition-colors duration-200 text-white">Home</a>
+          <a href="#about"
+            class="nav-link-item relative z-10 px-4 py-1.5 rounded-full transition-colors duration-200 text-white">About
+            Me</a>
+          <a href="#projects"
+            class="nav-link-item relative z-10 px-4 py-1.5 rounded-full transition-colors duration-200 text-white">Projects</a>
+          <a href="#skills"
+            class="nav-link-item relative z-10 px-4 py-1.5 rounded-full transition-colors duration-200 text-white">Skills</a>
+          <a href="#recognition"
+            class="nav-link-item relative z-10 px-4 py-1.5 rounded-full transition-colors duration-200 text-white">Honors</a>
         </div>
 
         <!-- Right: Crisp White Pill Contact Button -->
         <div class="flex items-center gap-3">
-          <a href="#contact" class="px-6 py-2 rounded-full bg-white text-[#0A0A0C] font-sans font-extrabold text-xs uppercase tracking-wider hover:bg-neutral-100 transition-colors shadow-lg">
+          <a href="#contact"
+            class="px-6 py-2 rounded-full bg-white text-[#0A0A0C] font-sans font-extrabold text-xs uppercase tracking-wider hover:bg-neutral-100 transition-colors shadow-lg">
             CONTACT
           </a>
 
           <!-- Mobile Menu Hamburger -->
-          <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-white hover:bg-white/10 transition-colors" aria-label="Toggle Navigation">
+          <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-white hover:bg-white/10 transition-colors"
+            aria-label="Toggle Navigation">
             <i data-lucide="menu" id="menu-icon-open" class="w-6 h-6"></i>
             <i data-lucide="x" id="menu-icon-close" class="w-6 h-6 hidden"></i>
           </button>
@@ -386,33 +484,39 @@
       </nav>
 
       <!-- Mobile Dropdown Menu -->
-      <div id="mobile-menu" class="hidden md:hidden relative z-40 bg-white/95 backdrop-blur-xl border-b border-black/10 px-6 py-4 space-y-3 font-sans text-sm font-bold text-[#0A0A0C]">
+      <div id="mobile-menu"
+        class="hidden md:hidden relative z-40 bg-white/95 backdrop-blur-xl border-b border-black/10 px-6 py-4 space-y-3 font-sans text-sm font-bold text-[#0A0A0C]">
         <a href="#hero-card" onclick="toggleMobileMenu()" class="block py-1 border-b border-black/5">Home</a>
         <a href="#about" onclick="toggleMobileMenu()" class="block py-1 border-b border-black/5">About Me</a>
         <a href="#projects" onclick="toggleMobileMenu()" class="block py-1 border-b border-black/5">Projects</a>
         <a href="#skills" onclick="toggleMobileMenu()" class="block py-1 border-b border-black/5">Skills</a>
-        <a href="#recognition" onclick="toggleMobileMenu()" class="block py-1 border-b border-black/5">Honors & Certs</a>
+        <a href="#recognition" onclick="toggleMobileMenu()" class="block py-1 border-b border-black/5">Honors &
+          Certs</a>
         <a href="#contact" onclick="toggleMobileMenu()" class="block py-1 text-[#FA9500]">Contact Me</a>
       </div>
 
       <!-- ========================================================================= -->
       <!-- MAIN HERO BODY: VERTICALLY CENTERED LEFT COLUMN + RIGHT ENLARGED AVATAR    -->
       <!-- ========================================================================= -->
-      <div class="relative z-20 w-full flex-1 flex flex-col lg:flex-row items-center justify-between px-6 sm:px-10 lg:px-14 pb-8 sm:pb-12 pt-3 sm:pt-5 min-h-0">
-        
+      <div
+        class="relative z-20 w-full flex-1 flex flex-col lg:flex-row items-center justify-between px-6 sm:px-10 lg:px-14 pb-8 sm:pb-12 pt-3 sm:pt-5 min-h-0">
+
         <!-- LEFT COLUMN: VERTICALLY CENTERED IN THE ORANGE SECTION                    -->
         <!-- Perfectly balanced between the top header signature and the bottom edge  -->
-        <div class="relative z-20 w-full lg:w-[58%] xl:w-[55%] flex flex-col justify-center items-start text-left my-auto space-y-4 sm:space-y-5 lg:space-y-6 pointer-events-auto">
-          
+        <div
+          class="relative z-20 w-full lg:w-[58%] xl:w-[55%] flex flex-col justify-center items-start text-left my-auto space-y-4 sm:space-y-5 lg:space-y-6 pointer-events-auto">
+
           <!-- Top: Giant Stacked Name Display -->
           <div class="select-none pb-1 sm:pb-2">
             <h1 class="giant-name-display flex flex-col items-start text-left">
               <!-- Line 1: Althaf -->
-              <span class="text-[13vw] sm:text-[10vw] lg:text-[7vw] xl:text-[6.5vw] font-black tracking-tight leading-[0.84] text-white drop-shadow-[0_12px_32px_rgba(0,0,0,0.08)] inline-block">
+              <span
+                class="text-[13vw] sm:text-[10vw] lg:text-[7vw] xl:text-[6.5vw] font-black tracking-tight leading-[0.84] text-white drop-shadow-[0_12px_32px_rgba(0,0,0,0.08)] inline-block">
                 Althaf
               </span>
               <!-- Line 2: Ameer. -->
-              <span class="text-[13vw] sm:text-[10vw] lg:text-[7vw] xl:text-[6.5vw] font-black tracking-tight leading-[0.84] text-white drop-shadow-[0_12px_32px_rgba(0,0,0,0.08)] inline-block">
+              <span
+                class="text-[13vw] sm:text-[10vw] lg:text-[7vw] xl:text-[6.5vw] font-black tracking-tight leading-[0.84] text-white drop-shadow-[0_12px_32px_rgba(0,0,0,0.08)] inline-block">
                 Ameer<span class="text-white">.</span>
               </span>
             </h1>
@@ -420,7 +524,8 @@
 
           <!-- Direct Subtitle: Heavy Block-Wise Editorial Headline (2 Lines Per Statement) with spacing -->
           <div class="w-full max-w-2xl lg:max-w-[650px] xl:max-w-[700px] pt-1 sm:pt-2">
-            <h2 class="font-sans font-black text-2xl sm:text-3xl md:text-4xl lg:text-[34px] xl:text-[40px] tracking-tight text-white leading-[1.05] drop-shadow-sm flex flex-col space-y-1.5 sm:space-y-2">
+            <h2
+              class="font-sans font-black text-2xl sm:text-3xl md:text-4xl lg:text-[34px] xl:text-[40px] tracking-tight text-white leading-[1.05] drop-shadow-sm flex flex-col space-y-1.5 sm:space-y-2">
               <span class="inline-block">
                 Building Intelligent<br>Systems.
               </span>
@@ -434,23 +539,30 @@
           </div>
 
           <!-- Bio Paragraph: Expanded Width to Fill Left Space with small gap above -->
-          <p class="font-sans text-xs sm:text-sm lg:text-[14px] xl:text-[15px] font-medium text-white/95 leading-relaxed drop-shadow-sm w-full max-w-2xl lg:max-w-[620px] xl:max-w-[680px] pt-1.5 sm:pt-2.5">
-            Passionate about developing practical AI solutions, intelligent applications, and data-driven systems. Taking ideas beyond experimentation — designing architectures, developing models, and building usable applications that solve real-world problems.
+          <p
+            class="font-sans text-xs sm:text-sm lg:text-[14px] xl:text-[15px] font-medium text-white/95 leading-relaxed drop-shadow-sm w-full max-w-2xl lg:max-w-[620px] xl:max-w-[680px] pt-1.5 sm:pt-2.5">
+            Passionate about developing practical AI solutions, intelligent applications, and data-driven systems.
+            Taking ideas beyond experimentation — designing architectures, developing models, and building usable
+            applications that solve real-world problems.
           </p>
 
           <!-- Stats Row: Expanded Width Across Full Left Block with clean gap -->
-          <div class="flex items-center justify-between sm:justify-start gap-5 sm:gap-10 lg:gap-12 xl:gap-14 pt-3 sm:pt-4 border-t border-white/20 w-full max-w-2xl lg:max-w-[620px] xl:max-w-[680px]">
+          <div
+            class="flex items-center justify-between sm:justify-start gap-5 sm:gap-10 lg:gap-12 xl:gap-14 pt-3 sm:pt-4 border-t border-white/20 w-full max-w-2xl lg:max-w-[620px] xl:max-w-[680px]">
             <div>
               <div class="font-sans font-black text-xl sm:text-2xl lg:text-3xl text-white">4+</div>
-              <div class="text-[10px] sm:text-[11px] font-sans font-semibold text-white/80 uppercase tracking-wider">Anthropic Certs</div>
+              <div class="text-[10px] sm:text-[11px] font-sans font-semibold text-white/80 uppercase tracking-wider">
+                Anthropic Certs</div>
             </div>
             <div>
               <div class="font-sans font-black text-xl sm:text-2xl lg:text-3xl text-white">2nd Prize</div>
-              <div class="text-[10px] sm:text-[11px] font-sans font-semibold text-white/80 uppercase tracking-wider">National Conf</div>
+              <div class="text-[10px] sm:text-[11px] font-sans font-semibold text-white/80 uppercase tracking-wider">
+                National Conf</div>
             </div>
             <div>
               <div class="font-sans font-black text-xl sm:text-2xl lg:text-3xl text-white">13+</div>
-              <div class="text-[10px] sm:text-[11px] font-sans font-semibold text-white/80 uppercase tracking-wider">AI / ML Projects</div>
+              <div class="text-[10px] sm:text-[11px] font-sans font-semibold text-white/80 uppercase tracking-wider">AI
+                / ML Projects</div>
             </div>
           </div>
 
@@ -458,15 +570,21 @@
 
         <!-- RIGHT SIDE: ENLARGED AVATAR CUTOUT WITH 3D DEPTH OF FIELD                 -->
         <!-- Anchored flush to the bottom right, reaching high up under the header     -->
-        <div class="absolute bottom-0 right-0 sm:right-2 lg:right-4 xl:right-8 z-10 flex items-end justify-end pointer-events-none h-[88%] sm:h-[92%] lg:h-[95%] xl:h-[98%] max-w-[50vw] lg:max-w-[540px] xl:max-w-[640px]">
-          
+        <div
+          class="absolute bottom-0 right-0 sm:right-2 lg:right-4 xl:right-8 z-10 flex items-end justify-end pointer-events-none h-[88%] sm:h-[92%] lg:h-[95%] xl:h-[98%] max-w-[50vw] lg:max-w-[540px] xl:max-w-[640px]">
+
           <!-- Depth of Field Ambient Lighting / Subtle Rim Backlight Behind Silhouette -->
-          <div class="absolute w-[360px] sm:w-[460px] h-[360px] sm:h-[460px] -right-10 top-1/4 rounded-full bg-amber-400/20 blur-3xl pointer-events-none -z-10"></div>
-          <div class="absolute w-full h-[60%] bottom-0 right-0 rounded-full bg-black/15 blur-2xl pointer-events-none -z-10"></div>
+          <div
+            class="absolute w-[360px] sm:w-[460px] h-[360px] sm:h-[460px] -right-10 top-1/4 rounded-full bg-amber-400/20 blur-3xl pointer-events-none -z-10">
+          </div>
+          <div
+            class="absolute w-full h-[60%] bottom-0 right-0 rounded-full bg-black/15 blur-2xl pointer-events-none -z-10">
+          </div>
 
           <div class="relative h-full w-auto max-w-full flex items-end justify-end">
             <!-- Cutout with Multi-Stop 3D Depth of Field Directional Shadows -->
-            <img id="avatar-hero-img" src="assets/althaf_avatar_isolated.png" alt="Althaf Ameer 3D Avatar" class="avatar-depth-field h-full w-auto max-h-full object-contain object-bottom select-none pointer-events-none" />
+            <img id="avatar-hero-img" src="assets/althaf_avatar_isolated.png" alt="Althaf Ameer 3D Avatar"
+              class="avatar-depth-field h-full w-auto max-h-full object-contain object-bottom select-none pointer-events-none" />
           </div>
         </div>
 
@@ -479,11 +597,12 @@
   <!-- SECTION 1: ABOUT ME & AREAS OF INTEREST                                   -->
   <!-- ========================================================================= -->
   <section id="about" class="relative z-10 py-24 px-6 sm:px-12 max-w-6xl mx-auto">
-    
+
     <div class="space-y-3 mb-16 reveal-item">
       <div class="flex items-center gap-2">
         <span class="w-3 h-3 rounded-full bg-[#FA9500] shadow-[0_0_12px_#FA9500]"></span>
-        <span class="font-tech text-xs uppercase tracking-[0.25em] text-[#FA9500] font-bold">01 / PHILOSOPHY & CAPABILITIES</span>
+        <span class="font-tech text-xs uppercase tracking-[0.25em] text-[#FA9500] font-bold">01 / PHILOSOPHY &
+          CAPABILITIES</span>
       </div>
       <h2 class="font-editorial italic font-black text-3xl sm:text-5xl tracking-tight text-white">
         About Me
@@ -495,11 +614,14 @@
 
     <!-- Bento Grid with Entrance Reveal -->
     <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-      
+
       <!-- Core Journey & Mission Card -->
-      <div class="bumble-card md:col-span-2 p-8 sm:p-10 rounded-3xl space-y-6 relative overflow-hidden group reveal-item" data-delay="100">
+      <div
+        class="bumble-card md:col-span-2 p-8 sm:p-10 rounded-3xl space-y-6 relative overflow-hidden group reveal-item"
+        data-delay="100">
         <div class="flex items-center justify-between">
-          <span class="font-tech text-xs tracking-widest uppercase text-[#FA9500] font-semibold">Engineering Philosophy</span>
+          <span class="font-tech text-xs tracking-widest uppercase text-[#FA9500] font-semibold">Engineering
+            Philosophy</span>
           <i data-lucide="compass" class="w-5 h-5 text-[#FA9500]"></i>
         </div>
 
@@ -509,26 +631,35 @@
 
         <div class="space-y-4 text-neutral-300 font-sans leading-relaxed text-sm sm:text-base">
           <p>
-            I am a Data Science and Artificial Intelligence Engineering student at APJ Abdul Kalam Technological University (KTU, CE Karunagapally, 2023–2027) passionate about developing practical AI solutions, intelligent applications, and data-driven systems.
+            I am a Data Science and Artificial Intelligence Engineering student at APJ Abdul Kalam Technological
+            University (KTU, CE Karunagapally, 2023–2027) passionate about developing practical AI solutions,
+            intelligent applications, and data-driven systems.
           </p>
           <p>
-            My work involves experimenting with machine learning algorithms, developing intelligent applications, building retrieval-based AI systems, and exploring autonomous AI workflows. I have worked on projects ranging from healthcare prediction and political sentiment analysis to cybersecurity intelligence and document-based AI assistants.
+            My work involves experimenting with machine learning algorithms, developing intelligent applications,
+            building retrieval-based AI systems, and exploring autonomous AI workflows. I have worked on projects
+            ranging from healthcare prediction and political sentiment analysis to cybersecurity intelligence and
+            document-based AI assistants.
           </p>
           <p>
-            I enjoy taking ideas beyond experimentation — designing architectures, developing models, integrating APIs, and building scalable, explainable, and practically useful applications that solve real-world problems.
+            I enjoy taking ideas beyond experimentation — designing architectures, developing models, integrating APIs,
+            and building scalable, explainable, and practically useful applications that solve real-world problems.
           </p>
         </div>
 
         <div class="flex flex-wrap gap-2 pt-2">
-          <span class="px-3.5 py-1.5 rounded-full bg-black/60 border border-[#FA9500]/30 text-xs font-tech text-[#FA9500] flex items-center gap-1.5 hover:scale-105 transition-transform">
+          <span
+            class="px-3.5 py-1.5 rounded-full bg-black/60 border border-[#FA9500]/30 text-xs font-tech text-[#FA9500] flex items-center gap-1.5 hover:scale-105 transition-transform">
             <i data-lucide="graduation-cap" class="w-3.5 h-3.5"></i>
             <span>B.Tech AI & Data Science (KTU)</span>
           </span>
-          <span class="px-3.5 py-1.5 rounded-full bg-black/60 border border-[#FA9500]/30 text-xs font-tech text-[#FA9500] flex items-center gap-1.5 hover:scale-105 transition-transform">
+          <span
+            class="px-3.5 py-1.5 rounded-full bg-black/60 border border-[#FA9500]/30 text-xs font-tech text-[#FA9500] flex items-center gap-1.5 hover:scale-105 transition-transform">
             <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
             <span>Thiruvananthapuram, Kerala</span>
           </span>
-          <span class="px-3.5 py-1.5 rounded-full bg-black/60 border border-[#FA9500]/30 text-xs font-tech text-[#FA9500] flex items-center gap-1.5 hover:scale-105 transition-transform">
+          <span
+            class="px-3.5 py-1.5 rounded-full bg-black/60 border border-[#FA9500]/30 text-xs font-tech text-[#FA9500] flex items-center gap-1.5 hover:scale-105 transition-transform">
             <i data-lucide="award" class="w-3.5 h-3.5"></i>
             <span>DHSE 92.9% Academic Merit</span>
           </span>
@@ -536,17 +667,20 @@
       </div>
 
       <!-- Quick Snapshot Card -->
-      <div class="bumble-card p-8 sm:p-10 rounded-3xl space-y-6 flex flex-col justify-between reveal-item" data-delay="200">
+      <div class="bumble-card p-8 sm:p-10 rounded-3xl space-y-6 flex flex-col justify-between reveal-item"
+        data-delay="200">
         <div class="space-y-4">
           <div class="flex items-center justify-between">
-            <span class="font-tech text-xs tracking-widest uppercase text-[#FA9500] font-semibold">Specialization Focus</span>
+            <span class="font-tech text-xs tracking-widest uppercase text-[#FA9500] font-semibold">Specialization
+              Focus</span>
             <i data-lucide="sparkles" class="w-5 h-5 text-[#FA9500]"></i>
           </div>
           <h3 class="font-editorial text-2xl font-bold text-white">
             Applied Intelligence & Modern AI
           </h3>
           <p class="text-sm font-sans text-neutral-300 leading-relaxed">
-            My interests span Machine Learning, Generative AI, Agentic AI, Natural Language Processing, Computer Vision, and full-stack AI development.
+            My interests span Machine Learning, Generative AI, Agentic AI, Natural Language Processing, Computer Vision,
+            and full-stack AI development.
           </p>
         </div>
 
@@ -564,9 +698,11 @@
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-2">
-          
-          <div class="p-4 rounded-2xl bg-black/40 border border-white/5 hover:border-[#FA9500]/40 transition-all hover:scale-[1.02] flex items-center gap-3">
-            <div class="w-9 h-9 rounded-xl bg-[#FA9500]/10 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500] shrink-0">
+
+          <div
+            class="p-4 rounded-2xl bg-black/40 border border-white/5 hover:border-[#FA9500]/40 transition-all hover:scale-[1.02] flex items-center gap-3">
+            <div
+              class="w-9 h-9 rounded-xl bg-[#FA9500]/10 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500] shrink-0">
               <i data-lucide="brain" class="w-4 h-4"></i>
             </div>
             <div>
@@ -575,8 +711,10 @@
             </div>
           </div>
 
-          <div class="p-4 rounded-2xl bg-black/40 border border-white/5 hover:border-[#FA9500]/40 transition-all hover:scale-[1.02] flex items-center gap-3">
-            <div class="w-9 h-9 rounded-xl bg-[#FA9500]/10 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500] shrink-0">
+          <div
+            class="p-4 rounded-2xl bg-black/40 border border-white/5 hover:border-[#FA9500]/40 transition-all hover:scale-[1.02] flex items-center gap-3">
+            <div
+              class="w-9 h-9 rounded-xl bg-[#FA9500]/10 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500] shrink-0">
               <i data-lucide="sparkle" class="w-4 h-4"></i>
             </div>
             <div>
@@ -585,8 +723,10 @@
             </div>
           </div>
 
-          <div class="p-4 rounded-2xl bg-black/40 border border-white/5 hover:border-[#FA9500]/40 transition-all hover:scale-[1.02] flex items-center gap-3">
-            <div class="w-9 h-9 rounded-xl bg-[#FA9500]/10 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500] shrink-0">
+          <div
+            class="p-4 rounded-2xl bg-black/40 border border-white/5 hover:border-[#FA9500]/40 transition-all hover:scale-[1.02] flex items-center gap-3">
+            <div
+              class="w-9 h-9 rounded-xl bg-[#FA9500]/10 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500] shrink-0">
               <i data-lucide="file-search" class="w-4 h-4"></i>
             </div>
             <div>
@@ -595,8 +735,10 @@
             </div>
           </div>
 
-          <div class="p-4 rounded-2xl bg-black/40 border border-white/5 hover:border-[#FA9500]/40 transition-all hover:scale-[1.02] flex items-center gap-3">
-            <div class="w-9 h-9 rounded-xl bg-[#FA9500]/10 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500] shrink-0">
+          <div
+            class="p-4 rounded-2xl bg-black/40 border border-white/5 hover:border-[#FA9500]/40 transition-all hover:scale-[1.02] flex items-center gap-3">
+            <div
+              class="w-9 h-9 rounded-xl bg-[#FA9500]/10 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500] shrink-0">
               <i data-lucide="workflow" class="w-4 h-4"></i>
             </div>
             <div>
@@ -605,8 +747,10 @@
             </div>
           </div>
 
-          <div class="p-4 rounded-2xl bg-black/40 border border-white/5 hover:border-[#FA9500]/40 transition-all hover:scale-[1.02] flex items-center gap-3">
-            <div class="w-9 h-9 rounded-xl bg-[#FA9500]/10 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500] shrink-0">
+          <div
+            class="p-4 rounded-2xl bg-black/40 border border-white/5 hover:border-[#FA9500]/40 transition-all hover:scale-[1.02] flex items-center gap-3">
+            <div
+              class="w-9 h-9 rounded-xl bg-[#FA9500]/10 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500] shrink-0">
               <i data-lucide="message-square" class="w-4 h-4"></i>
             </div>
             <div>
@@ -615,8 +759,10 @@
             </div>
           </div>
 
-          <div class="p-4 rounded-2xl bg-black/40 border border-white/5 hover:border-[#FA9500]/40 transition-all hover:scale-[1.02] flex items-center gap-3">
-            <div class="w-9 h-9 rounded-xl bg-[#FA9500]/10 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500] shrink-0">
+          <div
+            class="p-4 rounded-2xl bg-black/40 border border-white/5 hover:border-[#FA9500]/40 transition-all hover:scale-[1.02] flex items-center gap-3">
+            <div
+              class="w-9 h-9 rounded-xl bg-[#FA9500]/10 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500] shrink-0">
               <i data-lucide="eye" class="w-4 h-4"></i>
             </div>
             <div>
@@ -625,8 +771,10 @@
             </div>
           </div>
 
-          <div class="p-4 rounded-2xl bg-black/40 border border-white/5 hover:border-[#FA9500]/40 transition-all hover:scale-[1.02] flex items-center gap-3">
-            <div class="w-9 h-9 rounded-xl bg-[#FA9500]/10 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500] shrink-0">
+          <div
+            class="p-4 rounded-2xl bg-black/40 border border-white/5 hover:border-[#FA9500]/40 transition-all hover:scale-[1.02] flex items-center gap-3">
+            <div
+              class="w-9 h-9 rounded-xl bg-[#FA9500]/10 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500] shrink-0">
               <i data-lucide="trending-up" class="w-4 h-4"></i>
             </div>
             <div>
@@ -635,8 +783,10 @@
             </div>
           </div>
 
-          <div class="p-4 rounded-2xl bg-black/40 border border-white/5 hover:border-[#FA9500]/40 transition-all hover:scale-[1.02] flex items-center gap-3">
-            <div class="w-9 h-9 rounded-xl bg-[#FA9500]/10 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500] shrink-0">
+          <div
+            class="p-4 rounded-2xl bg-black/40 border border-white/5 hover:border-[#FA9500]/40 transition-all hover:scale-[1.02] flex items-center gap-3">
+            <div
+              class="w-9 h-9 rounded-xl bg-[#FA9500]/10 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500] shrink-0">
               <i data-lucide="layers" class="w-4 h-4"></i>
             </div>
             <div>
@@ -656,12 +806,13 @@
   <!-- SECTION 2: SELECTED PROJECTS (FEATURED CASE STUDIES)                      -->
   <!-- ========================================================================= -->
   <section id="projects" class="relative z-10 py-24 px-6 sm:px-12 max-w-6xl mx-auto border-t border-white/[0.08]">
-    
+
     <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16 reveal-item">
       <div class="space-y-3">
         <div class="flex items-center gap-2">
           <span class="w-3 h-3 rounded-full bg-[#FA9500] shadow-[0_0_12px_#FA9500]"></span>
-          <span class="font-tech text-xs uppercase tracking-[0.25em] text-[#FA9500] font-bold">02 / SELECTED PROJECTS</span>
+          <span class="font-tech text-xs uppercase tracking-[0.25em] text-[#FA9500] font-bold">02 / SELECTED
+            PROJECTS</span>
         </div>
         <h2 class="font-editorial italic font-black text-3xl sm:text-5xl tracking-tight text-white">
           Featured Engineering Work
@@ -671,7 +822,8 @@
         </p>
       </div>
 
-      <a href="https://github.com/Althaf-althu" target="_blank" class="px-5 py-2.5 rounded-full border border-white/20 hover:border-[#FA9500] text-xs font-sans font-bold uppercase tracking-wider text-neutral-300 hover:text-[#FA9500] transition-colors flex items-center gap-2 shrink-0 self-start md:self-end">
+      <a href="https://github.com/Althaf-althu" target="_blank"
+        class="px-5 py-2.5 rounded-full border border-white/20 hover:border-[#FA9500] text-xs font-sans font-bold uppercase tracking-wider text-neutral-300 hover:text-[#FA9500] transition-colors flex items-center gap-2 shrink-0 self-start md:self-end">
         <span>View GitHub Archive</span>
         <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
       </a>
@@ -679,24 +831,31 @@
 
     <!-- Selected Projects Stack with 3D Motion and Entrance Reveal -->
     <div class="space-y-8">
-      
+
       <!-- Project 1: Autonomous AI Workflow Orchestration Platform -->
       <div class="bumble-card p-8 sm:p-12 rounded-3xl relative overflow-hidden group reveal-item" data-delay="100">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-          
+
           <div class="lg:col-span-7 space-y-5">
             <div class="flex flex-wrap items-center gap-2.5">
-              <span class="px-3 py-1 rounded-full bg-[#FA9500]/10 border border-[#FA9500]/30 text-[11px] font-mono text-[#FA9500] font-semibold">Agentic AI & Autonomy</span>
-              <span class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Workflow DAG</span>
-              <span class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Human-in-the-Loop</span>
+              <span
+                class="px-3 py-1 rounded-full bg-[#FA9500]/10 border border-[#FA9500]/30 text-[11px] font-mono text-[#FA9500] font-semibold">Agentic
+                AI & Autonomy</span>
+              <span
+                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Workflow
+                DAG</span>
+              <span
+                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Human-in-the-Loop</span>
             </div>
 
-            <h3 class="font-editorial text-2xl sm:text-3xl font-bold text-white group-hover:text-[#FA9500] transition-colors">
+            <h3
+              class="font-editorial text-2xl sm:text-3xl font-bold text-white group-hover:text-[#FA9500] transition-colors">
               Autonomous AI Workflow Orchestration Platform
             </h3>
 
             <p class="font-sans text-neutral-300 text-sm sm:text-base leading-relaxed">
-              An AI-powered workflow orchestration system designed to translate natural-language objectives into executable workflows, with task dependencies, execution monitoring, and human approval controls.
+              An AI-powered workflow orchestration system designed to translate natural-language objectives into
+              executable workflows, with task dependencies, execution monitoring, and human approval controls.
             </p>
 
             <div class="grid grid-cols-3 gap-4 pt-2 border-t border-white/[0.08]">
@@ -715,14 +874,16 @@
             </div>
 
             <div class="flex items-center gap-4 pt-2">
-              <a href="https://github.com/Althaf-althu" target="_blank" class="px-6 py-2.5 rounded-full bg-[#FA9500] text-[#0A0A0C] font-sans font-bold text-xs uppercase tracking-wider hover:bg-orange-400 transition-colors flex items-center gap-2">
+              <a href="https://github.com/Althaf-althu" target="_blank"
+                class="px-6 py-2.5 rounded-full bg-[#FA9500] text-[#0A0A0C] font-sans font-bold text-xs uppercase tracking-wider hover:bg-orange-400 transition-colors flex items-center gap-2">
                 <span>View Repository</span>
                 <i data-lucide="github" class="w-4 h-4"></i>
               </a>
             </div>
           </div>
 
-          <div class="lg:col-span-5 p-6 rounded-2xl bg-black/70 border border-white/10 font-mono text-xs text-neutral-300 space-y-3">
+          <div
+            class="lg:col-span-5 p-6 rounded-2xl bg-black/70 border border-white/10 font-mono text-xs text-neutral-300 space-y-3">
             <div class="flex items-center justify-between text-neutral-500 pb-2 border-b border-white/5">
               <span>orchestration_engine.py</span>
               <span class="text-[#FA9500]">● agentic</span>
@@ -744,20 +905,28 @@
       <!-- Project 2: TRINETRA — Cyber Threat Intelligence -->
       <div class="bumble-card p-8 sm:p-12 rounded-3xl relative overflow-hidden group reveal-item" data-delay="200">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-          
+
           <div class="lg:col-span-7 space-y-5">
             <div class="flex flex-wrap items-center gap-2.5">
-              <span class="px-3 py-1 rounded-full bg-[#FA9500]/10 border border-[#FA9500]/30 text-[11px] font-mono text-[#FA9500] font-semibold">Cybersecurity Intelligence</span>
-              <span class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">MITRE ATT&CK</span>
-              <span class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Hackathon Project</span>
+              <span
+                class="px-3 py-1 rounded-full bg-[#FA9500]/10 border border-[#FA9500]/30 text-[11px] font-mono text-[#FA9500] font-semibold">Cybersecurity
+                Intelligence</span>
+              <span
+                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">MITRE
+                ATT&CK</span>
+              <span
+                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Hackathon
+                Project</span>
             </div>
 
-            <h3 class="font-editorial text-2xl sm:text-3xl font-bold text-white group-hover:text-[#FA9500] transition-colors">
+            <h3
+              class="font-editorial text-2xl sm:text-3xl font-bold text-white group-hover:text-[#FA9500] transition-colors">
               TRINETRA — Cyber Threat Intelligence Platform
             </h3>
 
             <p class="font-sans text-neutral-300 text-sm sm:text-base leading-relaxed">
-              A threat intelligence and cybersecurity platform exploring MITRE ATT&CK mapping, IOC analysis, attack-flow generation, and AI-assisted threat investigation developed through collaborative hackathon engineering.
+              A threat intelligence and cybersecurity platform exploring MITRE ATT&CK mapping, IOC analysis, attack-flow
+              generation, and AI-assisted threat investigation developed through collaborative hackathon engineering.
             </p>
 
             <div class="grid grid-cols-3 gap-4 pt-2 border-t border-white/[0.08]">
@@ -776,7 +945,8 @@
             </div>
 
             <div class="flex items-center gap-4 pt-2">
-              <a href="https://github.com/Althaf-althu" target="_blank" class="px-6 py-2.5 rounded-full bg-[#FA9500] text-[#0A0A0C] font-sans font-bold text-xs uppercase tracking-wider hover:bg-orange-400 transition-colors flex items-center gap-2">
+              <a href="https://github.com/Althaf-althu" target="_blank"
+                class="px-6 py-2.5 rounded-full bg-[#FA9500] text-[#0A0A0C] font-sans font-bold text-xs uppercase tracking-wider hover:bg-orange-400 transition-colors flex items-center gap-2">
                 <span>View Threat Engine</span>
                 <i data-lucide="shield" class="w-4 h-4"></i>
               </a>
@@ -807,20 +977,29 @@
       <!-- Project 3: RAG-Based Document Intelligence -->
       <div class="bumble-card p-8 sm:p-12 rounded-3xl relative overflow-hidden group reveal-item" data-delay="300">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-          
+
           <div class="lg:col-span-7 space-y-5">
             <div class="flex flex-wrap items-center gap-2.5">
-              <span class="px-3 py-1 rounded-full bg-[#FA9500]/10 border border-[#FA9500]/30 text-[11px] font-mono text-[#FA9500] font-semibold">Generative AI</span>
-              <span class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Vector Embeddings</span>
-              <span class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Semantic Search</span>
+              <span
+                class="px-3 py-1 rounded-full bg-[#FA9500]/10 border border-[#FA9500]/30 text-[11px] font-mono text-[#FA9500] font-semibold">Generative
+                AI</span>
+              <span
+                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Vector
+                Embeddings</span>
+              <span
+                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Semantic
+                Search</span>
             </div>
 
-            <h3 class="font-editorial text-2xl sm:text-3xl font-bold text-white group-hover:text-[#FA9500] transition-colors">
+            <h3
+              class="font-editorial text-2xl sm:text-3xl font-bold text-white group-hover:text-[#FA9500] transition-colors">
               RAG-Based Document Intelligence System
             </h3>
 
             <p class="font-sans text-neutral-300 text-sm sm:text-base leading-relaxed">
-              A high-precision document question-answering application that combines PDF ingestion, vector embeddings, semantic retrieval, and language models to provide context-aware, verifiable responses without hallucinations.
+              A high-precision document question-answering application that combines PDF ingestion, vector embeddings,
+              semantic retrieval, and language models to provide context-aware, verifiable responses without
+              hallucinations.
             </p>
 
             <div class="grid grid-cols-3 gap-4 pt-2 border-t border-white/[0.08]">
@@ -839,14 +1018,16 @@
             </div>
 
             <div class="flex items-center gap-4 pt-2">
-              <a href="https://github.com/Althaf-althu" target="_blank" class="px-6 py-2.5 rounded-full bg-[#FA9500] text-[#0A0A0C] font-sans font-bold text-xs uppercase tracking-wider hover:bg-orange-400 transition-colors flex items-center gap-2">
+              <a href="https://github.com/Althaf-althu" target="_blank"
+                class="px-6 py-2.5 rounded-full bg-[#FA9500] text-[#0A0A0C] font-sans font-bold text-xs uppercase tracking-wider hover:bg-orange-400 transition-colors flex items-center gap-2">
                 <span>View Architecture</span>
                 <i data-lucide="file-text" class="w-4 h-4"></i>
               </a>
             </div>
           </div>
 
-          <div class="lg:col-span-5 p-6 rounded-2xl bg-black/70 border border-white/10 font-mono text-xs text-neutral-300 space-y-3">
+          <div
+            class="lg:col-span-5 p-6 rounded-2xl bg-black/70 border border-white/10 font-mono text-xs text-neutral-300 space-y-3">
             <div class="flex items-center justify-between text-neutral-500 pb-2 border-b border-white/5">
               <span>rag_pipeline.py</span>
               <span class="text-emerald-400">● embeddings</span>
@@ -869,23 +1050,31 @@ qa_chain = RetrievalQA.from_chain_type(
       <!-- Project 4: MediCascade — AI Disease Prediction (Award Winner) -->
       <div class="bumble-card p-8 sm:p-12 rounded-3xl relative overflow-hidden group reveal-item" data-delay="100">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-          
+
           <div class="lg:col-span-7 space-y-5">
             <div class="flex flex-wrap items-center gap-2.5">
-              <span class="px-3 py-1 rounded-full bg-[#FA9500] text-[#0A0A0C] text-[11px] font-mono font-black flex items-center gap-1.5">
+              <span
+                class="px-3 py-1 rounded-full bg-[#FA9500] text-[#0A0A0C] text-[11px] font-mono font-black flex items-center gap-1.5">
                 <i data-lucide="trophy" class="w-3.5 h-3.5"></i>
                 <span>2nd Prize National Conference</span>
               </span>
-              <span class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Healthcare AI</span>
-              <span class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Predictive ML</span>
+              <span
+                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Healthcare
+                AI</span>
+              <span
+                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Predictive
+                ML</span>
             </div>
 
-            <h3 class="font-editorial text-2xl sm:text-3xl font-bold text-white group-hover:text-[#FA9500] transition-colors">
+            <h3
+              class="font-editorial text-2xl sm:text-3xl font-bold text-white group-hover:text-[#FA9500] transition-colors">
               MediCascade: AI Disease Prediction System
             </h3>
 
             <p class="font-sans text-neutral-300 text-sm sm:text-base leading-relaxed">
-              An AI-powered multi-disease prediction framework exploring machine learning for clinical healthcare applications. Recognized with Second Prize at a national-level conference for its rigorous diagnostic evaluation and high-confidence patient risk stratification.
+              An AI-powered multi-disease prediction framework exploring machine learning for clinical healthcare
+              applications. Recognized with Second Prize at a national-level conference for its rigorous diagnostic
+              evaluation and high-confidence patient risk stratification.
             </p>
 
             <div class="grid grid-cols-3 gap-4 pt-2 border-t border-white/[0.08]">
@@ -904,7 +1093,8 @@ qa_chain = RetrievalQA.from_chain_type(
             </div>
 
             <div class="flex items-center gap-4 pt-2">
-              <a href="https://github.com/Althaf-althu" target="_blank" class="px-6 py-2.5 rounded-full bg-[#FA9500] text-[#0A0A0C] font-sans font-bold text-xs uppercase tracking-wider hover:bg-orange-400 transition-colors flex items-center gap-2">
+              <a href="https://github.com/Althaf-althu" target="_blank"
+                class="px-6 py-2.5 rounded-full bg-[#FA9500] text-[#0A0A0C] font-sans font-bold text-xs uppercase tracking-wider hover:bg-orange-400 transition-colors flex items-center gap-2">
                 <span>View Research Model</span>
                 <i data-lucide="activity" class="w-4 h-4"></i>
               </a>
@@ -935,20 +1125,27 @@ qa_chain = RetrievalQA.from_chain_type(
       <!-- Project 5: Revox — Indian Political Sentiment Analysis -->
       <div class="bumble-card p-8 sm:p-12 rounded-3xl relative overflow-hidden group reveal-item" data-delay="200">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-          
+
           <div class="lg:col-span-7 space-y-5">
             <div class="flex flex-wrap items-center gap-2.5">
-              <span class="px-3 py-1 rounded-full bg-[#FA9500]/10 border border-[#FA9500]/30 text-[11px] font-mono text-[#FA9500] font-semibold">NLP & Sentiment Analysis</span>
-              <span class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Groq LLaMA 3.3</span>
-              <span class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">FastAPI</span>
+              <span
+                class="px-3 py-1 rounded-full bg-[#FA9500]/10 border border-[#FA9500]/30 text-[11px] font-mono text-[#FA9500] font-semibold">NLP
+                & Sentiment Analysis</span>
+              <span
+                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Groq
+                LLaMA 3.3</span>
+              <span
+                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">FastAPI</span>
             </div>
 
-            <h3 class="font-editorial text-2xl sm:text-3xl font-bold text-white group-hover:text-[#FA9500] transition-colors">
+            <h3
+              class="font-editorial text-2xl sm:text-3xl font-bold text-white group-hover:text-[#FA9500] transition-colors">
               Revox: Indian Political Sentiment Analysis
             </h3>
 
             <p class="font-sans text-neutral-300 text-sm sm:text-base leading-relaxed">
-              An NLP-based project focused on analyzing real-time political sentiment using advanced text processing, TF-IDF vectorization, and machine learning techniques across 22+ Indian political entities.
+              An NLP-based project focused on analyzing real-time political sentiment using advanced text processing,
+              TF-IDF vectorization, and machine learning techniques across 22+ Indian political entities.
             </p>
 
             <div class="grid grid-cols-3 gap-4 pt-2 border-t border-white/[0.08]">
@@ -967,14 +1164,16 @@ qa_chain = RetrievalQA.from_chain_type(
             </div>
 
             <div class="flex items-center gap-4 pt-2">
-              <a href="https://github.com/Althaf-althu" target="_blank" class="px-6 py-2.5 rounded-full bg-[#FA9500] text-[#0A0A0C] font-sans font-bold text-xs uppercase tracking-wider hover:bg-orange-400 transition-colors flex items-center gap-2">
+              <a href="https://github.com/Althaf-althu" target="_blank"
+                class="px-6 py-2.5 rounded-full bg-[#FA9500] text-[#0A0A0C] font-sans font-bold text-xs uppercase tracking-wider hover:bg-orange-400 transition-colors flex items-center gap-2">
                 <span>View Sentiment Code</span>
                 <i data-lucide="github" class="w-4 h-4"></i>
               </a>
             </div>
           </div>
 
-          <div class="lg:col-span-5 p-6 rounded-2xl bg-black/70 border border-white/10 font-mono text-xs text-neutral-300 space-y-3">
+          <div
+            class="lg:col-span-5 p-6 rounded-2xl bg-black/70 border border-white/10 font-mono text-xs text-neutral-300 space-y-3">
             <div class="flex items-center justify-between text-neutral-500 pb-2 border-b border-white/5">
               <span>sentiment_model.py</span>
               <span class="text-emerald-400">● live</span>
@@ -997,20 +1196,28 @@ insights = groq_client.chat.completions.create(
       <!-- Project 6: Smart Factory AI -->
       <div class="bumble-card p-8 sm:p-12 rounded-3xl relative overflow-hidden group reveal-item" data-delay="300">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-          
+
           <div class="lg:col-span-7 space-y-5">
             <div class="flex flex-wrap items-center gap-2.5">
-              <span class="px-3 py-1 rounded-full bg-[#FA9500]/10 border border-[#FA9500]/30 text-[11px] font-mono text-[#FA9500] font-semibold">Industrial IoT AI</span>
-              <span class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Temporal Autoencoders</span>
-              <span class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Explainable AI (XAI)</span>
+              <span
+                class="px-3 py-1 rounded-full bg-[#FA9500]/10 border border-[#FA9500]/30 text-[11px] font-mono text-[#FA9500] font-semibold">Industrial
+                IoT AI</span>
+              <span
+                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Temporal
+                Autoencoders</span>
+              <span
+                class="px-3 py-1 rounded-full bg-black/60 border border-white/10 text-[11px] font-mono text-neutral-300">Explainable
+                AI (XAI)</span>
             </div>
 
-            <h3 class="font-editorial text-2xl sm:text-3xl font-bold text-white group-hover:text-[#FA9500] transition-colors">
+            <h3
+              class="font-editorial text-2xl sm:text-3xl font-bold text-white group-hover:text-[#FA9500] transition-colors">
               Smart Factory AI: Predictive Maintenance Framework
             </h3>
 
             <p class="font-sans text-neutral-300 text-sm sm:text-base leading-relaxed">
-              A predictive maintenance framework exploring machine anomaly detection, temporal attention-based autoencoders, explainable AI, and actionable maintenance recommendations for manufacturing infrastructure.
+              A predictive maintenance framework exploring machine anomaly detection, temporal attention-based
+              autoencoders, explainable AI, and actionable maintenance recommendations for manufacturing infrastructure.
             </p>
 
             <div class="grid grid-cols-3 gap-4 pt-2 border-t border-white/[0.08]">
@@ -1029,14 +1236,16 @@ insights = groq_client.chat.completions.create(
             </div>
 
             <div class="flex items-center gap-4 pt-2">
-              <a href="https://github.com/Althaf-althu" target="_blank" class="px-6 py-2.5 rounded-full bg-[#FA9500] text-[#0A0A0C] font-sans font-bold text-xs uppercase tracking-wider hover:bg-orange-400 transition-colors flex items-center gap-2">
+              <a href="https://github.com/Althaf-althu" target="_blank"
+                class="px-6 py-2.5 rounded-full bg-[#FA9500] text-[#0A0A0C] font-sans font-bold text-xs uppercase tracking-wider hover:bg-orange-400 transition-colors flex items-center gap-2">
                 <span>View Factory AI</span>
                 <i data-lucide="cpu" class="w-4 h-4"></i>
               </a>
             </div>
           </div>
 
-          <div class="lg:col-span-5 p-6 rounded-2xl bg-black/70 border border-white/10 space-y-3 font-mono text-xs text-neutral-400">
+          <div
+            class="lg:col-span-5 p-6 rounded-2xl bg-black/70 border border-white/10 space-y-3 font-mono text-xs text-neutral-400">
             <div class="flex items-center justify-between text-neutral-500 pb-2 border-b border-white/5">
               <span>temporal_anomaly.py</span>
               <span class="text-emerald-400">active</span>
@@ -1061,97 +1270,138 @@ insights = groq_client.chat.completions.create(
   <!-- SECTION 4: ADDITIONAL PROJECTS (EXPANDED PORTFOLIO ARCHIVE)               -->
   <!-- ========================================================================= -->
   <section class="relative z-10 py-16 px-6 sm:px-12 max-w-6xl mx-auto border-t border-white/[0.08]">
-    
+
     <div class="space-y-3 mb-12 reveal-item">
-      <span class="font-tech text-xs uppercase tracking-[0.25em] text-[#FA9500] font-bold">ADDITIONAL REPOSITORIES</span>
+      <span class="font-tech text-xs uppercase tracking-[0.25em] text-[#FA9500] font-bold">ADDITIONAL
+        REPOSITORIES</span>
       <h3 class="font-editorial text-2xl sm:text-3xl font-bold text-white">
         More Engineering & Research Projects
       </h3>
     </div>
 
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-      
+
       <!-- 1. Road Damage Detection -->
-      <a href="https://github.com/Althaf-althu" target="_blank" class="bumble-card p-6 rounded-2xl space-y-3 group block reveal-item" data-delay="50">
+      <a href="https://github.com/Althaf-althu" target="_blank"
+        class="bumble-card p-6 rounded-2xl space-y-3 group block reveal-item" data-delay="50">
         <div class="flex items-center justify-between">
-          <span class="px-2.5 py-1 rounded bg-[#FA9500]/10 border border-[#FA9500]/20 text-[11px] font-mono text-[#FA9500]">Computer Vision</span>
-          <i data-lucide="arrow-up-right" class="w-4 h-4 text-neutral-500 group-hover:text-[#FA9500] transition-colors"></i>
+          <span
+            class="px-2.5 py-1 rounded bg-[#FA9500]/10 border border-[#FA9500]/20 text-[11px] font-mono text-[#FA9500]">Computer
+            Vision</span>
+          <i data-lucide="arrow-up-right"
+            class="w-4 h-4 text-neutral-500 group-hover:text-[#FA9500] transition-colors"></i>
         </div>
-        <h4 class="font-editorial text-lg font-bold text-white group-hover:text-[#FA9500] transition-colors">Road Damage Detection</h4>
+        <h4 class="font-editorial text-lg font-bold text-white group-hover:text-[#FA9500] transition-colors">Road Damage
+          Detection</h4>
         <p class="text-xs font-sans text-neutral-400 leading-relaxed">
-          Deep learning object detection model identifying structural potholes, asphalt fissures, and road surface hazards from video feeds.
+          Deep learning object detection model identifying structural potholes, asphalt fissures, and road surface
+          hazards from video feeds.
         </p>
       </a>
 
       <!-- 2. Face Recognition Application -->
-      <a href="https://github.com/Althaf-althu" target="_blank" class="bumble-card p-6 rounded-2xl space-y-3 group block reveal-item" data-delay="100">
+      <a href="https://github.com/Althaf-althu" target="_blank"
+        class="bumble-card p-6 rounded-2xl space-y-3 group block reveal-item" data-delay="100">
         <div class="flex items-center justify-between">
-          <span class="px-2.5 py-1 rounded bg-[#FA9500]/10 border border-[#FA9500]/20 text-[11px] font-mono text-[#FA9500]">TensorFlow.js</span>
-          <i data-lucide="arrow-up-right" class="w-4 h-4 text-neutral-500 group-hover:text-[#FA9500] transition-colors"></i>
+          <span
+            class="px-2.5 py-1 rounded bg-[#FA9500]/10 border border-[#FA9500]/20 text-[11px] font-mono text-[#FA9500]">TensorFlow.js</span>
+          <i data-lucide="arrow-up-right"
+            class="w-4 h-4 text-neutral-500 group-hover:text-[#FA9500] transition-colors"></i>
         </div>
-        <h4 class="font-editorial text-lg font-bold text-white group-hover:text-[#FA9500] transition-colors">Face Recognition Application</h4>
+        <h4 class="font-editorial text-lg font-bold text-white group-hover:text-[#FA9500] transition-colors">Face
+          Recognition Application</h4>
         <p class="text-xs font-sans text-neutral-400 leading-relaxed">
           Real-time, client-side biometrics matching in browser via 68 facial landmarks and zero server data transfer.
         </p>
       </a>
 
       <!-- 3. Document Classification System -->
-      <a href="https://github.com/Althaf-althu" target="_blank" class="bumble-card p-6 rounded-2xl space-y-3 group block reveal-item" data-delay="150">
+      <a href="https://github.com/Althaf-althu" target="_blank"
+        class="bumble-card p-6 rounded-2xl space-y-3 group block reveal-item" data-delay="150">
         <div class="flex items-center justify-between">
-          <span class="px-2.5 py-1 rounded bg-[#FA9500]/10 border border-[#FA9500]/20 text-[11px] font-mono text-[#FA9500]">NLP Classifier</span>
-          <i data-lucide="arrow-up-right" class="w-4 h-4 text-neutral-500 group-hover:text-[#FA9500] transition-colors"></i>
+          <span
+            class="px-2.5 py-1 rounded bg-[#FA9500]/10 border border-[#FA9500]/20 text-[11px] font-mono text-[#FA9500]">NLP
+            Classifier</span>
+          <i data-lucide="arrow-up-right"
+            class="w-4 h-4 text-neutral-500 group-hover:text-[#FA9500] transition-colors"></i>
         </div>
-        <h4 class="font-editorial text-lg font-bold text-white group-hover:text-[#FA9500] transition-colors">Document Classification System</h4>
+        <h4 class="font-editorial text-lg font-bold text-white group-hover:text-[#FA9500] transition-colors">Document
+          Classification System</h4>
         <p class="text-xs font-sans text-neutral-400 leading-relaxed">
           Automated multi-class textual document categorization pipeline utilizing semantic embeddings and scikit-learn.
         </p>
       </a>
 
       <!-- 4. Image Prediction using ResNet50 -->
-      <a href="https://github.com/Althaf-althu" target="_blank" class="bumble-card p-6 rounded-2xl space-y-3 group block reveal-item" data-delay="200">
+      <a href="https://github.com/Althaf-althu" target="_blank"
+        class="bumble-card p-6 rounded-2xl space-y-3 group block reveal-item" data-delay="200">
         <div class="flex items-center justify-between">
-          <span class="px-2.5 py-1 rounded bg-[#FA9500]/10 border border-[#FA9500]/20 text-[11px] font-mono text-[#FA9500]">Deep Learning</span>
-          <i data-lucide="arrow-up-right" class="w-4 h-4 text-neutral-500 group-hover:text-[#FA9500] transition-colors"></i>
+          <span
+            class="px-2.5 py-1 rounded bg-[#FA9500]/10 border border-[#FA9500]/20 text-[11px] font-mono text-[#FA9500]">Deep
+            Learning</span>
+          <i data-lucide="arrow-up-right"
+            class="w-4 h-4 text-neutral-500 group-hover:text-[#FA9500] transition-colors"></i>
         </div>
-        <h4 class="font-editorial text-lg font-bold text-white group-hover:text-[#FA9500] transition-colors">Image Prediction with ResNet50</h4>
+        <h4 class="font-editorial text-lg font-bold text-white group-hover:text-[#FA9500] transition-colors">Image
+          Prediction with ResNet50</h4>
         <p class="text-xs font-sans text-neutral-400 leading-relaxed">
-          Transfer learning architecture using residual networks (ResNet50) for high-accuracy multi-class visual inference.
+          Transfer learning architecture using residual networks (ResNet50) for high-accuracy multi-class visual
+          inference.
         </p>
       </a>
 
       <!-- 5. Customer Churn Prediction -->
-      <a href="https://github.com/Althaf-althu" target="_blank" class="bumble-card p-6 rounded-2xl space-y-3 group block reveal-item" data-delay="250">
+      <a href="https://github.com/Althaf-althu" target="_blank"
+        class="bumble-card p-6 rounded-2xl space-y-3 group block reveal-item" data-delay="250">
         <div class="flex items-center justify-between">
-          <span class="px-2.5 py-1 rounded bg-[#FA9500]/10 border border-[#FA9500]/20 text-[11px] font-mono text-[#FA9500]">Predictive Analytics</span>
-          <i data-lucide="arrow-up-right" class="w-4 h-4 text-neutral-500 group-hover:text-[#FA9500] transition-colors"></i>
+          <span
+            class="px-2.5 py-1 rounded bg-[#FA9500]/10 border border-[#FA9500]/20 text-[11px] font-mono text-[#FA9500]">Predictive
+            Analytics</span>
+          <i data-lucide="arrow-up-right"
+            class="w-4 h-4 text-neutral-500 group-hover:text-[#FA9500] transition-colors"></i>
         </div>
-        <h4 class="font-editorial text-lg font-bold text-white group-hover:text-[#FA9500] transition-colors">Customer Churn Prediction</h4>
+        <h4 class="font-editorial text-lg font-bold text-white group-hover:text-[#FA9500] transition-colors">Customer
+          Churn Prediction</h4>
         <p class="text-xs font-sans text-neutral-400 leading-relaxed">
-          End-to-end churn risk modeling analyzing customer behavioral trends, retention drivers, and attrition probabilities.
+          End-to-end churn risk modeling analyzing customer behavioral trends, retention drivers, and attrition
+          probabilities.
         </p>
       </a>
 
       <!-- 6. Netflix Exploratory Data Analysis -->
-      <a href="https://github.com/Althaf-althu" target="_blank" class="bumble-card p-6 rounded-2xl space-y-3 group block reveal-item" data-delay="300">
+      <a href="https://github.com/Althaf-althu" target="_blank"
+        class="bumble-card p-6 rounded-2xl space-y-3 group block reveal-item" data-delay="300">
         <div class="flex items-center justify-between">
-          <span class="px-2.5 py-1 rounded bg-[#FA9500]/10 border border-[#FA9500]/20 text-[11px] font-mono text-[#FA9500]">EDA & Seaborn</span>
-          <i data-lucide="arrow-up-right" class="w-4 h-4 text-neutral-500 group-hover:text-[#FA9500] transition-colors"></i>
+          <span
+            class="px-2.5 py-1 rounded bg-[#FA9500]/10 border border-[#FA9500]/20 text-[11px] font-mono text-[#FA9500]">EDA
+            & Seaborn</span>
+          <i data-lucide="arrow-up-right"
+            class="w-4 h-4 text-neutral-500 group-hover:text-[#FA9500] transition-colors"></i>
         </div>
-        <h4 class="font-editorial text-lg font-bold text-white group-hover:text-[#FA9500] transition-colors">Netflix Exploratory Data Analysis</h4>
+        <h4 class="font-editorial text-lg font-bold text-white group-hover:text-[#FA9500] transition-colors">Netflix
+          Exploratory Data Analysis</h4>
         <p class="text-xs font-sans text-neutral-400 leading-relaxed">
-          In-depth content distribution analytics, geographical trends, and genre cluster visualization using Pandas and Seaborn.
+          In-depth content distribution analytics, geographical trends, and genre cluster visualization using Pandas and
+          Seaborn.
         </p>
       </a>
 
       <!-- 7. Heart Disease Prediction -->
-      <a href="https://github.com/Althaf-althu" target="_blank" class="bumble-card p-6 rounded-2xl space-y-3 group block md:col-span-2 lg:col-span-3 reveal-item" data-delay="350">
+      <a href="https://github.com/Althaf-althu" target="_blank"
+        class="bumble-card p-6 rounded-2xl space-y-3 group block md:col-span-2 lg:col-span-3 reveal-item"
+        data-delay="350">
         <div class="flex items-center justify-between">
-          <span class="px-2.5 py-1 rounded bg-[#FA9500]/10 border border-[#FA9500]/20 text-[11px] font-mono text-[#FA9500]">Clinical ML</span>
-          <i data-lucide="arrow-up-right" class="w-4 h-4 text-neutral-500 group-hover:text-[#FA9500] transition-colors"></i>
+          <span
+            class="px-2.5 py-1 rounded bg-[#FA9500]/10 border border-[#FA9500]/20 text-[11px] font-mono text-[#FA9500]">Clinical
+            ML</span>
+          <i data-lucide="arrow-up-right"
+            class="w-4 h-4 text-neutral-500 group-hover:text-[#FA9500] transition-colors"></i>
         </div>
-        <h4 class="font-editorial text-lg font-bold text-white group-hover:text-[#FA9500] transition-colors">Heart Disease Prediction Engine</h4>
+        <h4 class="font-editorial text-lg font-bold text-white group-hover:text-[#FA9500] transition-colors">Heart
+          Disease Prediction Engine</h4>
         <p class="text-xs font-sans text-neutral-400 leading-relaxed">
-          Supervised classification pipeline identifying cardiovascular risk indicators from clinical physiological metrics.
+          Supervised classification pipeline identifying cardiovascular risk indicators from clinical physiological
+          metrics.
         </p>
       </a>
 
@@ -1163,179 +1413,247 @@ insights = groq_client.chat.completions.create(
   <!-- SECTION 3: TECHNICAL SKILLS & STACK (FROM GITHUB AUDIT)                   -->
   <!-- ========================================================================= -->
   <section id="skills" class="relative z-10 py-24 px-6 sm:px-12 max-w-6xl mx-auto border-t border-white/[0.08]">
-    
+
     <div class="space-y-3 mb-16 reveal-item">
       <div class="flex items-center gap-2">
         <span class="w-3 h-3 rounded-full bg-[#FA9500] shadow-[0_0_12px_#FA9500]"></span>
-        <span class="font-tech text-xs uppercase tracking-[0.25em] text-[#FA9500] font-bold">03 / TECHNICAL ARSENAL</span>
+        <span class="font-tech text-xs uppercase tracking-[0.25em] text-[#FA9500] font-bold">03 / TECHNICAL
+          ARSENAL</span>
       </div>
       <h2 class="font-editorial italic font-black text-3xl sm:text-5xl tracking-tight text-white">
         Technology Stack
       </h2>
       <p class="font-sans text-neutral-400 text-base max-w-2xl leading-relaxed">
-        A consolidated overview of the programming languages, frameworks, libraries, platforms, and engineering tools represented across my active GitHub projects.
+        A consolidated overview of the programming languages, frameworks, libraries, platforms, and engineering tools
+        represented across my active GitHub projects.
       </p>
     </div>
 
     <!-- 8 Distinct Technology Categories Grid -->
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-      
+
       <!-- 01. Programming Languages -->
       <div class="bumble-card p-6 rounded-2xl space-y-4 reveal-item" data-delay="100">
         <div class="flex items-center justify-between">
-          <div class="w-10 h-10 rounded-xl bg-black/60 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500]">
+          <div
+            class="w-10 h-10 rounded-xl bg-black/60 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500]">
             <i data-lucide="code" class="w-5 h-5"></i>
           </div>
           <span class="text-[10px] font-mono uppercase tracking-wider text-neutral-400">01 / Languages</span>
         </div>
         <h3 class="font-editorial text-lg font-bold text-white">Programming Languages</h3>
         <div class="flex flex-wrap gap-1.5">
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Python</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">JavaScript</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">TypeScript</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">HTML5</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">CSS3</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Python</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">JavaScript</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">TypeScript</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">HTML5</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">CSS3</span>
           <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">R</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-neutral-300">Jupyter</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-neutral-300">Jupyter</span>
         </div>
       </div>
 
       <!-- 02. Frontend Development -->
       <div class="bumble-card p-6 rounded-2xl space-y-4 reveal-item" data-delay="150">
         <div class="flex items-center justify-between">
-          <div class="w-10 h-10 rounded-xl bg-black/60 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500]">
+          <div
+            class="w-10 h-10 rounded-xl bg-black/60 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500]">
             <i data-lucide="layout" class="w-5 h-5"></i>
           </div>
           <span class="text-[10px] font-mono uppercase tracking-wider text-neutral-400">02 / Frontend</span>
         </div>
         <h3 class="font-editorial text-lg font-bold text-white">Frontend Development</h3>
         <div class="flex flex-wrap gap-1.5">
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">React.js</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Next.js</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">TypeScript</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Tailwind CSS</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Vite</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-[#FA9500]">React Flow</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">React.js</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Next.js</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">TypeScript</span>
+          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Tailwind
+            CSS</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Vite</span>
+          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-[#FA9500]">React
+            Flow</span>
         </div>
       </div>
 
       <!-- 03. Backend Development & APIs -->
       <div class="bumble-card p-6 rounded-2xl space-y-4 reveal-item" data-delay="200">
         <div class="flex items-center justify-between">
-          <div class="w-10 h-10 rounded-xl bg-black/60 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500]">
+          <div
+            class="w-10 h-10 rounded-xl bg-black/60 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500]">
             <i data-lucide="server" class="w-5 h-5"></i>
           </div>
           <span class="text-[10px] font-mono uppercase tracking-wider text-neutral-400">03 / Backend</span>
         </div>
         <h3 class="font-editorial text-lg font-bold text-white">Backend & APIs</h3>
         <div class="flex flex-wrap gap-1.5">
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">FastAPI</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Node.js</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Express.js</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Uvicorn</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">REST APIs</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Python</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">FastAPI</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Node.js</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Express.js</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Uvicorn</span>
+          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">REST
+            APIs</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Python</span>
         </div>
       </div>
 
       <!-- 04. AI & Machine Learning -->
       <div class="bumble-card p-6 rounded-2xl space-y-4 reveal-item" data-delay="250">
         <div class="flex items-center justify-between">
-          <div class="w-10 h-10 rounded-xl bg-black/60 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500]">
+          <div
+            class="w-10 h-10 rounded-xl bg-black/60 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500]">
             <i data-lucide="brain" class="w-5 h-5"></i>
           </div>
           <span class="text-[10px] font-mono uppercase tracking-wider text-[#FA9500]">04 / AI & ML</span>
         </div>
         <h3 class="font-editorial text-lg font-bold text-white">AI & Machine Learning</h3>
         <div class="flex flex-wrap gap-1.5">
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">PyTorch</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Scikit-learn</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">TensorFlow.js</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Torchvision</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">ResNet50</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-[#FA9500]">YOLOv8</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-neutral-300">Logistic Reg.</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-neutral-300">Random Forest</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-neutral-300">KNN</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-neutral-300">NLP • TF-IDF</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-neutral-300">VADER</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">PyTorch</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Scikit-learn</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">TensorFlow.js</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Torchvision</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">ResNet50</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-[#FA9500]">YOLOv8</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-neutral-300">Logistic
+            Reg.</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-neutral-300">Random
+            Forest</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-neutral-300">KNN</span>
+          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-neutral-300">NLP
+            • TF-IDF</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-neutral-300">VADER</span>
         </div>
       </div>
 
       <!-- 05. Generative AI & RAG -->
       <div class="bumble-card p-6 rounded-2xl space-y-4 reveal-item" data-delay="300">
         <div class="flex items-center justify-between">
-          <div class="w-10 h-10 rounded-xl bg-black/60 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500]">
+          <div
+            class="w-10 h-10 rounded-xl bg-black/60 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500]">
             <i data-lucide="sparkles" class="w-5 h-5"></i>
           </div>
           <span class="text-[10px] font-mono uppercase tracking-wider text-[#FA9500]">05 / GenAI</span>
         </div>
         <h3 class="font-editorial text-lg font-bold text-white">GenAI & RAG</h3>
         <div class="flex flex-wrap gap-1.5">
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Hugging Face</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Groq</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">OpenRouter</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">LLMs</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">RAG</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-[#FA9500]">ChromaDB</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-neutral-300">Sentence Transformers</span>
+          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Hugging
+            Face</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Groq</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">OpenRouter</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">LLMs</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">RAG</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-[#FA9500]">ChromaDB</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-neutral-300">Sentence
+            Transformers</span>
         </div>
       </div>
 
       <!-- 06. Databases & Data Engineering -->
       <div class="bumble-card p-6 rounded-2xl space-y-4 reveal-item" data-delay="350">
         <div class="flex items-center justify-between">
-          <div class="w-10 h-10 rounded-xl bg-black/60 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500]">
+          <div
+            class="w-10 h-10 rounded-xl bg-black/60 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500]">
             <i data-lucide="database" class="w-5 h-5"></i>
           </div>
           <span class="text-[10px] font-mono uppercase tracking-wider text-neutral-400">06 / Data Eng</span>
         </div>
         <h3 class="font-editorial text-lg font-bold text-white">Databases & Data Eng</h3>
         <div class="flex flex-wrap gap-1.5">
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">PostgreSQL</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-[#FA9500]">PostGIS</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">SQLAlchemy</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Celery</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Pandas</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">NumPy</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">PostgreSQL</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-[#FA9500]">PostGIS</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">SQLAlchemy</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Celery</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Pandas</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">NumPy</span>
         </div>
       </div>
 
       <!-- 07. Data Analytics & Visualization -->
       <div class="bumble-card p-6 rounded-2xl space-y-4 reveal-item" data-delay="400">
         <div class="flex items-center justify-between">
-          <div class="w-10 h-10 rounded-xl bg-black/60 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500]">
+          <div
+            class="w-10 h-10 rounded-xl bg-black/60 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500]">
             <i data-lucide="bar-chart-3" class="w-5 h-5"></i>
           </div>
           <span class="text-[10px] font-mono uppercase tracking-wider text-neutral-400">07 / Analytics</span>
         </div>
         <h3 class="font-editorial text-lg font-bold text-white">Analytics & Viz</h3>
         <div class="flex flex-wrap gap-1.5">
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">R Shiny</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">R Markdown</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Matplotlib</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Seaborn</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-neutral-300">EDA</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-[#FA9500]">Survival Analysis</span>
+          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">R
+            Shiny</span>
+          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">R
+            Markdown</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Matplotlib</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Seaborn</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-neutral-300">EDA</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-[#FA9500]">Survival
+            Analysis</span>
         </div>
       </div>
 
       <!-- 08. Cybersecurity & Geospatial Technologies -->
       <div class="bumble-card p-6 rounded-2xl space-y-4 reveal-item" data-delay="450">
         <div class="flex items-center justify-between">
-          <div class="w-10 h-10 rounded-xl bg-black/60 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500]">
+          <div
+            class="w-10 h-10 rounded-xl bg-black/60 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500]">
             <i data-lucide="shield-check" class="w-5 h-5"></i>
           </div>
           <span class="text-[10px] font-mono uppercase tracking-wider text-[#FA9500]">08 / Sec & Geo</span>
         </div>
         <h3 class="font-editorial text-lg font-bold text-white">Cybersecurity & Geo</h3>
         <div class="flex flex-wrap gap-1.5">
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">MITRE ATT&CK</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">STIX 2.1</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Threat Intel</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">IOC Extraction</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Sigma Rules</span>
-          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-[#FA9500]">Leaflet</span>
+          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">MITRE
+            ATT&CK</span>
+          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">STIX
+            2.1</span>
+          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Threat
+            Intel</span>
+          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">IOC
+            Extraction</span>
+          <span class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-white">Sigma
+            Rules</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-xs font-mono text-[#FA9500]">Leaflet</span>
         </div>
       </div>
 
@@ -1351,7 +1669,8 @@ insights = groq_client.chat.completions.create(
           </div>
           <h3 class="font-editorial text-2xl font-bold text-white">Project Areas Demonstrated</h3>
         </div>
-        <a href="https://github.com/Althaf-althu" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/5 border border-white/10 text-xs font-mono text-neutral-300 hover:text-white hover:border-[#FA9500]/50 transition-colors w-fit">
+        <a href="https://github.com/Althaf-althu" target="_blank"
+          class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/5 border border-white/10 text-xs font-mono text-neutral-300 hover:text-white hover:border-[#FA9500]/50 transition-colors w-fit">
           <i data-lucide="github" class="w-4 h-4"></i>
           <span>15 Repositories Audited</span>
           <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
@@ -1366,7 +1685,8 @@ insights = groq_client.chat.completions.create(
             <h4 class="font-sans font-bold text-sm text-white">AI / ML Applications</h4>
           </div>
           <p class="font-sans text-xs text-neutral-400 leading-relaxed">
-            Image classification, computer vision (YOLOv8, ResNet50), NLP, sentiment analysis, and clinical predictive modeling.
+            Image classification, computer vision (YOLOv8, ResNet50), NLP, sentiment analysis, and clinical predictive
+            modeling.
           </p>
         </div>
 
@@ -1377,7 +1697,8 @@ insights = groq_client.chat.completions.create(
             <h4 class="font-sans font-bold text-sm text-white">Full-Stack Applications</h4>
           </div>
           <p class="font-sans text-xs text-neutral-400 leading-relaxed">
-            React.js and Next.js reactive frontends tightly integrated with high-throughput Python FastAPI and Node.js REST services.
+            React.js and Next.js reactive frontends tightly integrated with high-throughput Python FastAPI and Node.js
+            REST services.
           </p>
         </div>
 
@@ -1388,7 +1709,8 @@ insights = groq_client.chat.completions.create(
             <h4 class="font-sans font-bold text-sm text-white">Generative AI Systems</h4>
           </div>
           <p class="font-sans text-xs text-neutral-400 leading-relaxed">
-            Document-based RAG pipelines (ChromaDB, Sentence Transformers), LLM integrations (Groq, OpenRouter), and autonomous workflow orchestrators.
+            Document-based RAG pipelines (ChromaDB, Sentence Transformers), LLM integrations (Groq, OpenRouter), and
+            autonomous workflow orchestrators.
           </p>
         </div>
 
@@ -1399,7 +1721,8 @@ insights = groq_client.chat.completions.create(
             <h4 class="font-sans font-bold text-sm text-white">Data Science & Analytics</h4>
           </div>
           <p class="font-sans text-xs text-neutral-400 leading-relaxed">
-            Exploratory data analysis (EDA), customer churn prediction, statistical survival modeling, and interactive R Shiny dashboards.
+            Exploratory data analysis (EDA), customer churn prediction, statistical survival modeling, and interactive R
+            Shiny dashboards.
           </p>
         </div>
 
@@ -1410,7 +1733,8 @@ insights = groq_client.chat.completions.create(
             <h4 class="font-sans font-bold text-sm text-white">Cybersecurity & Threat Intelligence</h4>
           </div>
           <p class="font-sans text-xs text-neutral-400 leading-relaxed">
-            Threat intelligence investigation workflows, evidence-grounded MITRE ATT&CK mapping, IOC extraction, Sigma detection rules, and geospatial Leaflet visualizations.
+            Threat intelligence investigation workflows, evidence-grounded MITRE ATT&CK mapping, IOC extraction, Sigma
+            detection rules, and geospatial Leaflet visualizations.
           </p>
         </div>
       </div>
@@ -1422,11 +1746,12 @@ insights = groq_client.chat.completions.create(
   <!-- SECTION 4: RECOGNITION, ACTIVITIES & CERTIFICATIONS                       -->
   <!-- ========================================================================= -->
   <section id="recognition" class="relative z-10 py-24 px-6 sm:px-12 max-w-6xl mx-auto border-t border-white/[0.08]">
-    
+
     <div class="space-y-3 mb-16 reveal-item">
       <div class="flex items-center gap-2">
         <span class="w-3 h-3 rounded-full bg-[#FA9500] shadow-[0_0_12px_#FA9500]"></span>
-        <span class="font-tech text-xs uppercase tracking-[0.25em] text-[#FA9500] font-bold">04 / HONORS & CREDENTIALS</span>
+        <span class="font-tech text-xs uppercase tracking-[0.25em] text-[#FA9500] font-bold">04 / HONORS &
+          CREDENTIALS</span>
       </div>
       <h2 class="font-editorial italic font-black text-3xl sm:text-5xl tracking-tight text-white">
         Recognition & Activities
@@ -1438,7 +1763,7 @@ insights = groq_client.chat.completions.create(
 
     <!-- Honors & Activities Bento -->
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
-      
+
       <!-- 1. National Award -->
       <div class="bumble-card p-7 rounded-2xl space-y-3 border-[#FA9500]/50 reveal-item" data-delay="100">
         <div class="w-10 h-10 rounded-xl bg-[#FA9500] text-[#0A0A0C] flex items-center justify-center font-bold">
@@ -1453,7 +1778,8 @@ insights = groq_client.chat.completions.create(
 
       <!-- 2. BIS Club -->
       <div class="bumble-card p-7 rounded-2xl space-y-3 reveal-item" data-delay="150">
-        <div class="w-10 h-10 rounded-xl bg-black/60 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500]">
+        <div
+          class="w-10 h-10 rounded-xl bg-black/60 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500]">
           <i data-lucide="shield-check" class="w-5 h-5"></i>
         </div>
         <div class="text-[11px] font-mono text-neutral-400 uppercase font-bold">Standards Body</div>
@@ -1465,7 +1791,8 @@ insights = groq_client.chat.completions.create(
 
       <!-- 3. Hackathon Engineering -->
       <div class="bumble-card p-7 rounded-2xl space-y-3 reveal-item" data-delay="200">
-        <div class="w-10 h-10 rounded-xl bg-black/60 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500]">
+        <div
+          class="w-10 h-10 rounded-xl bg-black/60 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500]">
           <i data-lucide="zap" class="w-5 h-5"></i>
         </div>
         <div class="text-[11px] font-mono text-neutral-400 uppercase font-bold">Hackathon</div>
@@ -1477,13 +1804,15 @@ insights = groq_client.chat.completions.create(
 
       <!-- 4. Magazine Editorial -->
       <div class="bumble-card p-7 rounded-2xl space-y-3 reveal-item" data-delay="250">
-        <div class="w-10 h-10 rounded-xl bg-black/60 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500]">
+        <div
+          class="w-10 h-10 rounded-xl bg-black/60 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500]">
           <i data-lucide="book-open" class="w-5 h-5"></i>
         </div>
         <div class="text-[11px] font-mono text-neutral-400 uppercase font-bold">Leadership</div>
         <h4 class="font-editorial text-lg font-bold text-white">College Magazine Editorial</h4>
         <p class="text-xs font-sans text-neutral-300 leading-relaxed">
-          Editorial member responsible for content strategy, article curation, and publication coordination at CE Karunagapally.
+          Editorial member responsible for content strategy, article curation, and publication coordination at CE
+          Karunagapally.
         </p>
       </div>
 
@@ -1492,9 +1821,9 @@ insights = groq_client.chat.completions.create(
     <!-- Verified Anthropic Certifications Grid -->
     <div class="space-y-4">
       <div class="text-xs font-tech text-[#FA9500] uppercase tracking-wider">Accredited Anthropic Credentials</div>
-      
+
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
-        
+
         <!-- Anthropic MCP -->
         <div class="bumble-card p-5 rounded-2xl space-y-2 reveal-item" data-delay="100">
           <div class="flex items-center justify-between text-[11px] font-mono text-neutral-400">
@@ -1544,7 +1873,7 @@ insights = groq_client.chat.completions.create(
   <!-- SECTION 7: LET'S CONNECT & DIRECT CONTACT                                 -->
   <!-- ========================================================================= -->
   <section id="contact" class="relative z-10 py-24 px-6 sm:px-12 max-w-6xl mx-auto border-t border-white/[0.08]">
-    
+
     <div class="space-y-3 mb-16 reveal-item">
       <div class="flex items-center gap-2">
         <span class="w-3 h-3 rounded-full bg-[#FA9500] shadow-[0_0_12px_#FA9500]"></span>
@@ -1559,14 +1888,17 @@ insights = groq_client.chat.completions.create(
     </div>
 
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
-      
+
       <!-- Direct Contact Details (5 Cols) -->
       <div class="lg:col-span-5 space-y-6">
-        
+
         <!-- Interactive Copy Email Card -->
-        <div onclick="copyText('althaf.at.work786@gmail.com', 'email-copy-icon', 'Email address copied!')" class="bumble-card p-6 rounded-2xl flex items-center justify-between group cursor-pointer reveal-item" data-delay="100">
+        <div onclick="copyText('althaf.at.work786@gmail.com', 'email-copy-icon', 'Email address copied!')"
+          class="bumble-card p-6 rounded-2xl flex items-center justify-between group cursor-pointer reveal-item"
+          data-delay="100">
           <div class="flex items-center gap-4">
-            <div class="w-12 h-12 rounded-xl bg-black/60 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500] group-hover:scale-105 transition-transform shrink-0">
+            <div
+              class="w-12 h-12 rounded-xl bg-black/60 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500] group-hover:scale-105 transition-transform shrink-0">
               <i data-lucide="mail" class="w-5 h-5"></i>
             </div>
             <div>
@@ -1582,9 +1914,12 @@ insights = groq_client.chat.completions.create(
         </div>
 
         <!-- Interactive LinkedIn Card -->
-        <a href="https://in.linkedin.com/in/althaf-007-althu" target="_blank" class="bumble-card p-6 rounded-2xl flex items-center justify-between group block reveal-item" data-delay="150">
+        <a href="https://in.linkedin.com/in/althaf-007-althu" target="_blank"
+          class="bumble-card p-6 rounded-2xl flex items-center justify-between group block reveal-item"
+          data-delay="150">
           <div class="flex items-center gap-4">
-            <div class="w-12 h-12 rounded-xl bg-black/60 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500] group-hover:scale-105 transition-transform shrink-0">
+            <div
+              class="w-12 h-12 rounded-xl bg-black/60 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500] group-hover:scale-105 transition-transform shrink-0">
               <i data-lucide="linkedin" class="w-5 h-5"></i>
             </div>
             <div>
@@ -1600,9 +1935,12 @@ insights = groq_client.chat.completions.create(
         </a>
 
         <!-- Interactive GitHub Card -->
-        <a href="https://github.com/Althaf-althu" target="_blank" class="bumble-card p-6 rounded-2xl flex items-center justify-between group block reveal-item" data-delay="200">
+        <a href="https://github.com/Althaf-althu" target="_blank"
+          class="bumble-card p-6 rounded-2xl flex items-center justify-between group block reveal-item"
+          data-delay="200">
           <div class="flex items-center gap-4">
-            <div class="w-12 h-12 rounded-xl bg-black/60 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500] group-hover:scale-105 transition-transform shrink-0">
+            <div
+              class="w-12 h-12 rounded-xl bg-black/60 border border-[#FA9500]/30 flex items-center justify-center text-[#FA9500] group-hover:scale-105 transition-transform shrink-0">
               <i data-lucide="github" class="w-5 h-5"></i>
             </div>
             <div>
@@ -1619,7 +1957,8 @@ insights = groq_client.chat.completions.create(
 
         <!-- Resume Download -->
         <div class="pt-2 reveal-item" data-delay="250">
-          <button onclick="downloadResume()" class="w-full p-4 rounded-xl bg-[#FA9500] hover:bg-orange-400 text-[#0A0A0C] flex items-center justify-center gap-2 font-sans font-black text-xs uppercase tracking-widest transition-all shadow-lg shadow-orange-500/10 hover:scale-[1.01] active:scale-95">
+          <button onclick="downloadResume()"
+            class="w-full p-4 rounded-xl bg-[#FA9500] hover:bg-orange-400 text-[#0A0A0C] flex items-center justify-center gap-2 font-sans font-black text-xs uppercase tracking-widest transition-all shadow-lg shadow-orange-500/10 hover:scale-[1.01] active:scale-95">
             <i data-lucide="download" class="w-4 h-4"></i>
             <span>Download Official Resume (.txt)</span>
           </button>
@@ -1637,21 +1976,29 @@ insights = groq_client.chat.completions.create(
 
           <form onsubmit="handleContactSubmit(event)" class="space-y-5">
             <div>
-              <label class="block font-sans text-xs uppercase tracking-wider text-[#FA9500] font-bold mb-2">Your Name</label>
-              <input type="text" id="form-name" required placeholder="Dr. Sarah Chen / Alex Mercer" class="w-full px-4 py-3.5 rounded-xl bg-black/60 border border-white/10 focus:border-[#FA9500] focus:outline-none text-white text-sm placeholder-neutral-600 transition-colors">
+              <label class="block font-sans text-xs uppercase tracking-wider text-[#FA9500] font-bold mb-2">Your
+                Name</label>
+              <input type="text" id="form-name" required placeholder="Dr. Sarah Chen / Alex Mercer"
+                class="w-full px-4 py-3.5 rounded-xl bg-black/60 border border-white/10 focus:border-[#FA9500] focus:outline-none text-white text-sm placeholder-neutral-600 transition-colors">
             </div>
 
             <div>
-              <label class="block font-sans text-xs uppercase tracking-wider text-[#FA9500] font-bold mb-2">Your Email</label>
-              <input type="email" id="form-email" required placeholder="collaborator@organization.com" class="w-full px-4 py-3.5 rounded-xl bg-black/60 border border-white/10 focus:border-[#FA9500] focus:outline-none text-white text-sm placeholder-neutral-600 transition-colors">
+              <label class="block font-sans text-xs uppercase tracking-wider text-[#FA9500] font-bold mb-2">Your
+                Email</label>
+              <input type="email" id="form-email" required placeholder="collaborator@organization.com"
+                class="w-full px-4 py-3.5 rounded-xl bg-black/60 border border-white/10 focus:border-[#FA9500] focus:outline-none text-white text-sm placeholder-neutral-600 transition-colors">
             </div>
 
             <div>
-              <label class="block font-sans text-xs uppercase tracking-wider text-[#FA9500] font-bold mb-2">Project or Inquiry Details</label>
-              <textarea id="form-message" rows="4" required placeholder="Hi Althaf, let's collaborate on an autonomous AI / RAG system..." class="w-full px-4 py-3.5 rounded-xl bg-black/60 border border-white/10 focus:border-[#FA9500] focus:outline-none text-white text-sm placeholder-neutral-600 transition-colors resize-none"></textarea>
+              <label class="block font-sans text-xs uppercase tracking-wider text-[#FA9500] font-bold mb-2">Project or
+                Inquiry Details</label>
+              <textarea id="form-message" rows="4" required
+                placeholder="Hi Althaf, let's collaborate on an autonomous AI / RAG system..."
+                class="w-full px-4 py-3.5 rounded-xl bg-black/60 border border-white/10 focus:border-[#FA9500] focus:outline-none text-white text-sm placeholder-neutral-600 transition-colors resize-none"></textarea>
             </div>
 
-            <button type="submit" class="w-full py-4 rounded-xl bg-[#FA9500] hover:bg-orange-400 text-[#0A0A0C] font-sans font-black text-xs uppercase tracking-[0.2em] flex items-center justify-center gap-2 transition-all shadow-lg shadow-orange-500/10 hover:scale-[1.01] active:scale-95">
+            <button type="submit"
+              class="w-full py-4 rounded-xl bg-[#FA9500] hover:bg-orange-400 text-[#0A0A0C] font-sans font-black text-xs uppercase tracking-[0.2em] flex items-center justify-center gap-2 transition-all shadow-lg shadow-orange-500/10 hover:scale-[1.01] active:scale-95">
               <span>SEND INQUIRY</span>
               <i data-lucide="send" class="w-4 h-4"></i>
             </button>
@@ -1666,25 +2013,29 @@ insights = groq_client.chat.completions.create(
   <!-- ========================================================================= -->
   <!-- ANIMATED INK-SKETCH CITY FOOTER BANNER (ABOVE ORIGINAL FOOTER)            -->
   <!-- ========================================================================= -->
-  <section id="city-footer" aria-label="Illustrated Footer Banner" class="relative z-10 w-full border-t border-white/[0.08] bg-[#0A0A0C] overflow-hidden">
-    
+  <section id="city-footer" aria-label="Illustrated Footer Banner"
+    class="relative z-10 w-full border-t border-white/[0.08] bg-[#0A0A0C] overflow-hidden">
+
     <!-- Editorial Bar Above Illustration -->
     <div class="max-w-6xl mx-auto px-6 sm:px-12 py-8 sm:py-10 flex items-center justify-between gap-4">
       <h2 class="font-sans font-bold text-2xl sm:text-3xl tracking-tight text-white">
         See you around.
       </h2>
-      <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="group inline-flex items-center gap-2 text-xs sm:text-sm font-mono text-neutral-400 hover:text-[#FA9500] transition-colors">
+      <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
+        class="group inline-flex items-center gap-2 text-xs sm:text-sm font-mono text-neutral-400 hover:text-[#FA9500] transition-colors">
         <span>Back to top</span>
         <i data-lucide="arrow-up" class="w-4 h-4 group-hover:-translate-y-0.5 transition-transform"></i>
       </button>
     </div>
 
     <!-- Panoramic White Ink-Sketch Canvas Strip -->
-    <div id="city-panorama" class="relative w-full h-[300px] sm:h-[360px] lg:h-[410px] bg-white text-[#0A0A0C] overflow-hidden select-none border-y border-black/10">
-      
-      <!-- Layer 0: Giant Pale Watermark Behind Crowd -->
-      <div class="absolute inset-0 flex items-center justify-center pointer-events-none overflow-hidden z-0">
-        <span class="city-watermark text-[22vw] sm:text-[18vw] lg:text-[15.5vw] leading-none tracking-tighter uppercase">
+    <div id="city-panorama"
+      class="relative w-full h-[300px] sm:h-[360px] lg:h-[410px] bg-white text-[#0A0A0C] overflow-hidden select-none border-y border-black/10">
+
+      <!-- Layer 0: Giant Visible Watermark Behind Althaf & Crowd -->
+      <div class="absolute inset-0 flex items-start justify-center pt-5 sm:pt-7 lg:pt-8 pointer-events-none overflow-hidden z-0">
+        <span
+          class="city-watermark text-[20vw] sm:text-[16.5vw] lg:text-[13.5vw] leading-[0.88] tracking-tighter uppercase">
           ALTHAF.
         </span>
       </div>
@@ -1720,7 +2071,8 @@ insights = groq_client.chat.completions.create(
       <div id="city-crowd-front" class="absolute inset-0 pointer-events-none z-30" data-parallax="1.35"></div>
 
       <!-- Subtle Corner Credit Pill -->
-      <div class="absolute bottom-2.5 right-4 z-40 px-2.5 py-1 rounded-full bg-white/90 border border-black/10 text-[10px] font-mono text-neutral-500 tracking-wider uppercase shadow-sm">
+      <div
+        class="absolute bottom-2.5 right-4 z-40 px-2.5 py-1 rounded-full bg-white/90 border border-black/10 text-[10px] font-mono text-neutral-500 tracking-wider uppercase shadow-sm">
         Sketched from portrait • Living Footer
       </div>
 
@@ -1732,9 +2084,10 @@ insights = groq_client.chat.completions.create(
   <!-- ========================================================================= -->
   <footer class="relative z-10 border-t border-white/[0.08] py-12 px-6 sm:px-12 bg-[#0A0A0C]">
     <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6">
-      
+
       <div class="flex items-center gap-3">
-        <span class="w-7 h-7 rounded-lg bg-[#FA9500] flex items-center justify-center font-sans font-black text-xs text-[#0A0A0C]">
+        <span
+          class="w-7 h-7 rounded-lg bg-[#FA9500] flex items-center justify-center font-sans font-black text-xs text-[#0A0A0C]">
           A
         </span>
         <span class="font-sans text-xs text-neutral-400">
@@ -1748,8 +2101,10 @@ insights = groq_client.chat.completions.create(
         <a href="#projects" class="hover:text-[#FA9500] transition-colors">Projects</a>
         <a href="#skills" class="hover:text-[#FA9500] transition-colors">Skills</a>
         <a href="#recognition" class="hover:text-[#FA9500] transition-colors">Honors</a>
-        <a href="https://github.com/Althaf-althu" target="_blank" class="hover:text-[#FA9500] transition-colors">GitHub</a>
-        <a href="https://in.linkedin.com/in/althaf-007-althu" target="_blank" class="hover:text-[#FA9500] transition-colors">LinkedIn</a>
+        <a href="https://github.com/Althaf-althu" target="_blank"
+          class="hover:text-[#FA9500] transition-colors">GitHub</a>
+        <a href="https://in.linkedin.com/in/althaf-007-althu" target="_blank"
+          class="hover:text-[#FA9500] transition-colors">LinkedIn</a>
       </div>
 
     </div>
@@ -1758,8 +2113,10 @@ insights = groq_client.chat.completions.create(
   <!-- ========================================================================= -->
   <!-- TOAST NOTIFICATION                                                        -->
   <!-- ========================================================================= -->
-  <div id="toast" class="fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
-    <div class="bg-[#181820] text-white px-5 py-3 rounded-full text-xs font-sans font-bold tracking-wider uppercase border border-[#FA9500]/40 shadow-[0_0_25px_rgba(250,149,0,0.3)] flex items-center gap-2.5">
+  <div id="toast"
+    class="fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+    <div
+      class="bg-[#181820] text-white px-5 py-3 rounded-full text-xs font-sans font-bold tracking-wider uppercase border border-[#FA9500]/40 shadow-[0_0_25px_rgba(250,149,0,0.3)] flex items-center gap-2.5">
       <i data-lucide="check-circle" class="w-4 h-4 text-[#FA9500]"></i>
       <span id="toast-text">Action completed successfully</span>
     </div>
@@ -2087,25 +2444,25 @@ RECOGNITION, HONORS & CERTIFICATIONS
       if (!midContainer || !frontContainer) return;
 
       const midCast = [
-        { left: '1%',  h: '48%', src: 'assets/crowd_1.png',  flip: false, sway: 4.5, delay: 0.1 },
-        { left: '9%',  h: '50%', src: 'assets/crowd_2.png',  flip: false, sway: 5.1, delay: 0.6 },
-        { left: '17%', h: '47%', src: 'assets/crowd_3.png',  flip: false, sway: 4.8, delay: 1.1 },
-        { left: '25%', h: '51%', src: 'assets/crowd_4.png',  flip: false, sway: 5.4, delay: 0.3 },
-        { left: '34%', h: '49%', src: 'assets/crowd_5.png',  flip: false, sway: 4.3, delay: 1.5 },
-        { left: '59%', h: '50%', src: 'assets/crowd_8.png',  flip: false, sway: 4.7, delay: 0.4 },
-        { left: '67%', h: '52%', src: 'assets/crowd_6.png',  flip: true,  sway: 5.0, delay: 1.0 },
-        { left: '75%', h: '48%', src: 'assets/crowd_9.png',  flip: false, sway: 4.4, delay: 0.2 },
-        { left: '83%', h: '51%', src: 'assets/crowd_10.png', flip: true,  sway: 5.3, delay: 1.3 },
-        { left: '91%', h: '49%', src: 'assets/crowd_7.png',  flip: true,  sway: 4.6, delay: 0.8 },
+        { left: '1%', h: '48%', src: 'assets/crowd_1.png', flip: false, sway: 4.5, delay: 0.1 },
+        { left: '9%', h: '50%', src: 'assets/crowd_2.png', flip: false, sway: 5.1, delay: 0.6 },
+        { left: '17%', h: '47%', src: 'assets/crowd_3.png', flip: false, sway: 4.8, delay: 1.1 },
+        { left: '25%', h: '51%', src: 'assets/crowd_4.png', flip: false, sway: 5.4, delay: 0.3 },
+        { left: '34%', h: '49%', src: 'assets/crowd_5.png', flip: false, sway: 4.3, delay: 1.5 },
+        { left: '59%', h: '50%', src: 'assets/crowd_8.png', flip: false, sway: 4.7, delay: 0.4 },
+        { left: '67%', h: '52%', src: 'assets/crowd_6.png', flip: true, sway: 5.0, delay: 1.0 },
+        { left: '75%', h: '48%', src: 'assets/crowd_9.png', flip: false, sway: 4.4, delay: 0.2 },
+        { left: '83%', h: '51%', src: 'assets/crowd_10.png', flip: true, sway: 5.3, delay: 1.3 },
+        { left: '91%', h: '49%', src: 'assets/crowd_7.png', flip: true, sway: 4.6, delay: 0.8 },
       ];
 
       const frontCast = [
-        { left: '-1%', h: '56%', src: 'assets/crowd_6.png',  flip: false, sway: 5.2, delay: 0.2 },
-        { left: '12%', h: '54%', src: 'assets/crowd_7.png',  flip: false, sway: 4.6, delay: 0.9 },
-        { left: '27%', h: '52%', src: 'assets/crowd_2.png',  flip: false, sway: 4.9, delay: 0.5 },
-        { left: '64%', h: '53%', src: 'assets/crowd_4.png',  flip: true,  sway: 4.5, delay: 0.8 },
-        { left: '78%', h: '55%', src: 'assets/crowd_3.png',  flip: false, sway: 5.4, delay: 0.3 },
-        { left: '90%', h: '58%', src: 'assets/crowd_10.png', flip: true,  sway: 4.8, delay: 1.2 },
+        { left: '-1%', h: '56%', src: 'assets/crowd_6.png', flip: false, sway: 5.2, delay: 0.2 },
+        { left: '12%', h: '54%', src: 'assets/crowd_7.png', flip: false, sway: 4.6, delay: 0.9 },
+        { left: '27%', h: '52%', src: 'assets/crowd_2.png', flip: false, sway: 4.9, delay: 0.5 },
+        { left: '64%', h: '53%', src: 'assets/crowd_4.png', flip: true, sway: 4.5, delay: 0.8 },
+        { left: '78%', h: '55%', src: 'assets/crowd_3.png', flip: false, sway: 5.4, delay: 0.3 },
+        { left: '90%', h: '58%', src: 'assets/crowd_10.png', flip: true, sway: 4.8, delay: 1.2 },
       ];
 
       function createSpriteEl(char, isFront) {
@@ -2141,12 +2498,12 @@ RECOGNITION, HONORS & CERTIFICATIONS
 
       // Note: crowd_7 faces right naturally; crowd_10 faces slightly left; crowd_6 holds coffee facing right
       const walkers = [
-        { dir: 'right', dur: 32, delay: -3,  bob: 0.66, h: '44%', op: 0.28, src: 'assets/crowd_7.png',  flip: false },
-        { dir: 'left',  dur: 38, delay: -12, bob: 0.72, h: '43%', op: 0.33, src: 'assets/crowd_10.png', flip: false },
-        { dir: 'right', dur: 42, delay: -21, bob: 0.76, h: '45%', op: 0.26, src: 'assets/crowd_6.png',  flip: false },
-        { dir: 'left',  dur: 35, delay: -7,  bob: 0.64, h: '44%', op: 0.31, src: 'assets/crowd_7.png',  flip: true },
+        { dir: 'right', dur: 32, delay: -3, bob: 0.66, h: '44%', op: 0.28, src: 'assets/crowd_7.png', flip: false },
+        { dir: 'left', dur: 38, delay: -12, bob: 0.72, h: '43%', op: 0.33, src: 'assets/crowd_10.png', flip: false },
+        { dir: 'right', dur: 42, delay: -21, bob: 0.76, h: '45%', op: 0.26, src: 'assets/crowd_6.png', flip: false },
+        { dir: 'left', dur: 35, delay: -7, bob: 0.64, h: '44%', op: 0.31, src: 'assets/crowd_7.png', flip: true },
         { dir: 'right', dur: 40, delay: -17, bob: 0.70, h: '42%', op: 0.29, src: 'assets/crowd_10.png', flip: true },
-        { dir: 'left',  dur: 45, delay: -28, bob: 0.75, h: '45%', op: 0.27, src: 'assets/crowd_6.png',  flip: true },
+        { dir: 'left', dur: 45, delay: -28, bob: 0.75, h: '45%', op: 0.27, src: 'assets/crowd_6.png', flip: true },
       ];
 
       walkers.forEach((w) => {
@@ -2263,4 +2620,5 @@ RECOGNITION, HONORS & CERTIFICATIONS
     initAlthafGreetingBubble();
   </script>
 </body>
+
 </html>
