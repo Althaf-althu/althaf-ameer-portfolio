@@ -1,0 +1,20 @@
+# Python virtual environment
+.venv/
+__pycache__/
+
+# macOS & editor artifacts
+.DS_Store
+*.swp
+*.swo
+
+# Local HTML backups
+*.backup.html
+
+# Unused intermediate avatar & resume drafts (not referenced by index.html)
+assets/Althaf_Ameer_Resume.pdf
+assets/althaf_avatar.jpg
+assets/althaf_avatar_cleaned.png
+assets/althaf_avatar_cropped.png
+assets/althaf_avatar_isolated.jpg
+assets/althaf_avatar_transparent.png
+assets/althaf_hoodie_avatar.jpg
