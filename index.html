@@ -1698,10 +1698,22 @@ insights = groq_client.chat.completions.create(
       <!-- Layer 3: Center Main Character — Front-Facing Tailored Suit Althaf Ink Sketch -->
       <div class="absolute inset-x-0 bottom-0 h-[94%] sm:h-[96%] flex items-end justify-center pointer-events-none z-20" data-parallax="1.0">
         <img
+          id="althaf-footer-sketch"
           src="assets/althaf_sketch_character.png"
           alt="Althaf Ameer Front-Facing Suit Ink Sketch"
-          class="hero-sketch-idle crowd-char h-full w-auto max-w-[70vw] object-contain object-bottom drop-shadow-[0_10px_24px_rgba(10,10,12,0.14)] pointer-events-auto"
+          class="hero-sketch-idle h-full w-auto max-w-[70vw] object-contain object-bottom drop-shadow-[0_10px_24px_rgba(10,10,12,0.14)] pointer-events-auto cursor-pointer"
         />
+      </div>
+
+      <!-- Comic Speech Bubble for Althaf Main Character Hover (Hidden on other crowd chars) -->
+      <div id="althaf-speech-bubble" role="status" aria-live="polite" class="absolute top-3 sm:top-5 left-[calc(50%+54px)] sm:left-[calc(50%+78px)] z-40 max-w-[200px] sm:max-w-[250px] px-3.5 py-2.5 rounded-2xl">
+        <div class="flex items-center gap-1.5 mb-1">
+          <span class="w-1.5 h-1.5 rounded-full bg-[#FA9500]"></span>
+          <span id="althaf-speech-lang" class="font-mono text-[9px] font-bold uppercase tracking-widest text-neutral-500">ENGLISH</span>
+        </div>
+        <p id="althaf-speech-text" class="font-sans text-xs sm:text-[13px] font-bold leading-snug text-[#0A0A0C]">
+          Hi, what can I do for you?
+        </p>
       </div>
 
       <!-- Layer 4: Foreground Busts & Walkers -->
@@ -2098,7 +2110,7 @@ RECOGNITION, HONORS & CERTIFICATIONS
 
       function createSpriteEl(char, isFront) {
         const wrap = document.createElement('div');
-        wrap.className = `crowd-char crowd-idle-sway absolute bottom-0 pointer-events-auto ${isFront ? 'drop-shadow-[0_6px_14px_rgba(10,10,12,0.12)]' : 'opacity-90'}`;
+        wrap.className = `crowd-idle-sway absolute bottom-0 pointer-events-none ${isFront ? 'drop-shadow-[0_6px_14px_rgba(10,10,12,0.12)]' : 'opacity-90'}`;
         wrap.style.left = char.left;
         wrap.style.height = char.h;
         wrap.style.setProperty('--sway-dur', `${char.sway}s`);
@@ -2187,6 +2199,68 @@ RECOGNITION, HONORS & CERTIFICATIONS
       });
     }
     initCityParallax();
+
+    // -------------------------------------------------------------
+    // 15. ALTHAF FOOTER SKETCH MULTILINGUAL HOVER GREETING BUBBLE
+    // Only triggers on Althaf's main character; starts with English on 1st hover,
+    // then cycles through world & Indian languages on each subsequent hover.
+    // -------------------------------------------------------------
+    function initAlthafGreetingBubble() {
+      const heroSketch = document.getElementById('althaf-footer-sketch');
+      const bubble = document.getElementById('althaf-speech-bubble');
+      const langBadge = document.getElementById('althaf-speech-lang');
+      const speechText = document.getElementById('althaf-speech-text');
+      const dot = document.getElementById('cursor-dot');
+      if (!heroSketch || !bubble || !langBadge || !speechText) return;
+
+      const greetings = [
+        { lang: 'English',    text: 'Hi, what can I do for you?', dir: 'ltr' },
+        { lang: 'Malayalam',  text: 'ഹായ്, എനിക്ക് നിങ്ങൾക്കായി എന്ത് ചെയ്യാൻ കഴിയും?', dir: 'ltr' },
+        { lang: 'Hindi',      text: 'हाय, मैं आपकी क्या मदद कर सकता हूँ?', dir: 'ltr' },
+        { lang: 'Arabic',     text: 'مرحباً، كيف يمكنني مساعدتك؟', dir: 'rtl' },
+        { lang: 'Spanish',    text: '¡Hola! ¿En qué puedo ayudarte?', dir: 'ltr' },
+        { lang: 'French',     text: 'Salut, que puis-je faire pour vous ?', dir: 'ltr' },
+        { lang: 'Japanese',   text: 'こんにちは、何かお手伝いできますか？', dir: 'ltr' },
+        { lang: 'Tamil',      text: 'ஹாய், நான் உங்களுக்கு என்ன செய்ய முடியும்?', dir: 'ltr' },
+        { lang: 'German',     text: 'Hallo, was kann ich für Sie tun?', dir: 'ltr' },
+        { lang: 'Korean',     text: '안녕하세요, 무엇을 도와드릴까요?', dir: 'ltr' },
+        { lang: 'Italian',    text: 'Ciao, cosa posso fare per te?', dir: 'ltr' },
+        { lang: 'Portuguese', text: 'Olá, o que posso fazer por você?', dir: 'ltr' },
+        { lang: 'Mandarin',   text: '你好，有什么我可以帮你的吗？', dir: 'ltr' },
+        { lang: 'Russian',    text: 'Привет, чем я могу вам помочь?', dir: 'ltr' },
+      ];
+
+      let hoverIndex = 0;
+
+      function showNextGreeting() {
+        const entry = greetings[hoverIndex % greetings.length];
+        langBadge.textContent = entry.lang.toUpperCase();
+        speechText.textContent = entry.text;
+        speechText.dir = entry.dir;
+        bubble.classList.add('speech-visible');
+        hoverIndex = (hoverIndex + 1) % greetings.length;
+      }
+
+      heroSketch.addEventListener('mouseenter', () => {
+        showNextGreeting();
+        if (dot) dot.classList.add('cursor-hover');
+      });
+
+      heroSketch.addEventListener('mouseleave', () => {
+        bubble.classList.remove('speech-visible');
+        if (dot) dot.classList.remove('cursor-hover');
+      });
+
+      // Touch / click support for mobile & tablets
+      heroSketch.addEventListener('click', () => {
+        if (bubble.classList.contains('speech-visible') && window.matchMedia('(hover: none)').matches) {
+          bubble.classList.remove('speech-visible');
+        } else {
+          showNextGreeting();
+        }
+      });
+    }
+    initAlthafGreetingBubble();
   </script>
 </body>
 </html>
